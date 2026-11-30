@@ -27,23 +27,74 @@ function sync(){const r=document.documentElement.dataset.ewRoom,v=document.docum
 function reload(){let r='archive',v='std';try{r=localStorage.getItem(ROOM)||r;v=localStorage.getItem(VISION)||v}catch(e){}apply(r,v);dayGate();sync()}
 addEventListener('storage',e=>{if(e.key===ROOM||e.key===VISION||e.key===null)reload()});addEventListener('pageshow',e=>{if(e.persisted)reload()});
 const native=$('#drawer'),nativeBurger=$('#burger');
-if(native&&nativeBurger&&native.classList.contains('drawer')){if(!native.querySelector('[data-ew-access]')){const h=native.querySelector('.dhead');h.insertAdjacentHTML('afterend',access());wireAccess(native)}document.documentElement.dataset.ewHubV2='native';return}
 let hubParent=false;try{const pd=window.parent!==window&&window.parent.document;hubParent=!!(pd&&pd.querySelector('#drawer.drawer')&&pd.querySelector('#burger'))}catch(e){}
 if(hubParent){document.documentElement.dataset.ewHubV2='framed';return}
 ['[data-nav-toggle]','[data-nav-drawer]','#menuToggle','#siteDrawer','.nav-toggle'].forEach(s=>document.querySelectorAll(s).forEach(x=>x.remove()));document.body.classList.remove('nav-open');
+
 const R=[
-['HOME','Candidate Home','The Weld campaign front door.','index.html','HTML'],['HOME','Blueprint','Policy architecture and mechanisms.','blueprint-build/blueprint-preview.html','APP'],['HOME','Explorers','Research and exploration surfaces.','explorers-build/explorers-preview.html','APP'],
-['POLICY','White Papers','Standalone reading room.','white-papers-build/white-papers-reading-room.html','LIVE'],['POLICY','Know Your Rights','Official-source civic verification.','rights-build/know-your-rights.html','LIVE'],['POLICY','Presidential Address','The Architecture of Survival.','address-build/address-preview.html','LIVE'],
-['RESEARCH','Gate Closing','Participation audit and research ledger.','gate-closing-build/gate-closing-preview.html','LIVE'],['RESEARCH','Perfect Storm','Research corpus and reading-room branch.','perfect-storm-build/','LIVE'],['RESEARCH','Live Ticker / Data Gates','Current ticker surface.','ticker-build/ticker-preview.html','LIVE'],['RESEARCH','Receipts / Source Integrity','Provenance and corrections.','source-integrity-build/source-integrity-preview.html','LIVE'],
-['SYSTEMS','Pain Point Resolver','Forum and resolver surface.','ppr-build/ppr-forum.html','LIVE'],['SYSTEMS','Prior Site Builds','Preserved earlier builds.','prior-sites/index.html','ARCHIVE'],
-['FORGE','Signal Control','Forge front door.','lokivelli-hub/pages/signal-control.html','HTML'],['FORGE','Public Signal Cross-Seed','Public cross-seed build.','lokivelli-hub/pages/public-signal.html','HTML'],['FORGE','Warning Hub','Field manual and explorers.','lokivelli-hub/pages/warning-hub.html','APP'],['FORGE','Industrial Dossiers','Dossier files and clauses.','lokivelli-hub/pages/dossiers.html','APP'],['FORGE','Containment Gate','Termux key-gate preview.','lokivelli-hub/pages/containment-gate.html','APP'],['FORGE','Smartass Mouth','Reply-voice guide.','lokivelli-hub/pages/smartass-mouth.html','APP']
+['CORE','HOME','Candidate Home','The Weld campaign front door.','index.html','HTML'],
+['CORE','HOME','Blueprint','Policy architecture and mechanisms.','blueprint-build/blueprint-preview.html','APP'],
+['CORE','HOME','Explorers','Research and exploration surfaces.','explorers-build/explorers-preview.html','APP'],
+['POLICY','POLICY','White Papers','Standalone reading room.','white-papers-build/white-papers-reading-room.html','LIVE'],
+['POLICY','POLICY','Know Your Rights','Official-source civic verification.','rights-build/know-your-rights.html','LIVE'],
+['POLICY','POLICY','Presidential Address','The Architecture of Survival.','address-build/address-preview.html','LIVE'],
+['RESEARCH','RESEARCH','Gate Closing','Participation audit and research ledger.','gate-closing-build/gate-closing-preview.html','LIVE'],
+['RESEARCH','RESEARCH','Perfect Storm','Research corpus and reading-room branch.','perfect-storm-build/','LIVE'],
+['RESEARCH','RESEARCH','Live Ticker / Data Gates','Current ticker surface.','ticker-build/ticker-preview.html','LIVE'],
+['RESEARCH','RESEARCH','Receipts / Source Integrity','Provenance and corrections.','source-integrity-build/source-integrity-preview.html','LIVE'],
+['SYSTEMS','SYSTEMS','Pain Point Resolver','Forum and resolver surface.','ppr-build/ppr-forum.html','LIVE'],
+['SYSTEMS','SYSTEMS','Prior Site Builds','Preserved earlier builds.','prior-sites/index.html','ARCHIVE'],
+['FORGE','HOME','Signal Control','Forge front door: releases, manifesto, network links.','lokivelli-hub/pages/signal-control.html','HTML'],
+['FORGE','HOME','Public Signal Cross-Seed','Self-contained public cross-seed build (R3-1).','lokivelli-hub/pages/public-signal.html','HTML'],
+['FORGE','SYSTEMS','Warning Hub','Warning system, field manual, explorers, favorites.','lokivelli-hub/pages/warning-hub.html','APP'],
+['FORGE','SYSTEMS','Industrial Dossiers','Warning plate, five dossier files, NDA clauses.','lokivelli-hub/pages/dossiers.html','APP'],
+['FORGE','SYSTEMS','Containment Gate','Termux key-gate demo. Preview only, no real auth.','lokivelli-hub/pages/containment-gate.html','APP'],
+['FORGE','VOICE','Smartass Mouth','Reply-voice guide with tagged examples.','lokivelli-hub/pages/smartass-mouth.html','APP']
 ];
-const norm=x=>x===''||x.endsWith('/')?x+'index.html':x,clean=norm(location.pathname.replace(/^\/+EARLYWINE-PRESIDENTIAL-BLUEPRINT\//,'').replace(/^\//,''));
+const norm=x=>x===''||x.endsWith('/')?x+'index.html':x;
+const clean=norm(location.pathname.replace(/^\/+EARLYWINE-PRESIDENTIAL-BLUEPRINT\//,'').replace(/^\//,''));
+const TABS=['CORE','POLICY','RESEARCH','SYSTEMS','FORGE'];
+const current=R.find(r=>clean===norm(r[4])||(r[4].endsWith('/')&&clean.startsWith(r[4])));
+const initialTab=native?'FORGE':(current?current[0]:'CORE');
+
 const PM=[['perfect-storm-build/','header button.lg\\:hidden[aria-expanded]','Page sections','This page’s own section menu.']].find(m=>clean.startsWith(m[0]));
 if(PM){const ps=document.createElement('style');ps.dataset.ewPageMenuStyle='true';ps.textContent=PM[1]+'{display:none!important}@media(min-width:1024px){[data-ew-page-menu],[data-ew-page-menu-g]{display:none!important}}';document.head.appendChild(ps)}
-let h='<div class="ew2-h"><b>⌁ THE HUB</b><p>Every page keeps its own code and styles. One navigation system across the whole site.</p></div>'+access()+(PM?'<div class="ew2-g" data-ew-page-menu-g>THIS PAGE</div><button type="button" class="ew2-i" data-ew-page-menu><span class="ew2-n">▸</span><span><span class="ew2-t">'+PM[2]+'</span><span class="ew2-x">'+PM[3]+'</span></span><span class="ew2-k">PAGE</span></button>':''),g='',n=0;for(const r of R){if(r[0]!==g){g=r[0];h+='<div class="ew2-g">'+g+'</div>'}n++;const active=clean===norm(r[3])||(r[3].endsWith('/')&&clean.startsWith(r[3]));h+='<a class="ew2-i" href="'+ROOT+r[3]+'"'+(active?' aria-current="page"':'')+'><span class="ew2-n">'+String(n).padStart(2,'0')+'</span><span><span class="ew2-t">'+r[1]+'</span><span class="ew2-x">'+r[2]+'</span></span><span class="ew2-k">'+r[4]+'</span></a>'}h+='<div class="ew2-f"><a href="https://github.com/lokivelli316" target="_blank" rel="noopener">GitHub ↗</a> · <a href="https://x.com/Lokivelli316" target="_blank" rel="noopener">X ↗</a></div>';
-const shell=document.createElement('div');shell.dataset.ewHubV2='true';const scrim=document.createElement('div');scrim.className='ew2-s';scrim.dataset.open='false';const drawer=document.createElement('nav');drawer.className='ew2-d';drawer.dataset.open='false';drawer.setAttribute('aria-label','Universal site navigation');drawer.innerHTML=h;const b=document.createElement('button');b.className='ew2-b';b.type='button';b.setAttribute('aria-label','Open site navigation');b.setAttribute('aria-expanded','false');b.innerHTML='<i aria-hidden="true"></i>';shell.append(scrim,drawer,b);document.body.appendChild(shell);wireAccess(drawer);
+
+function routeCard(r,index){
+  const active=clean===norm(r[4])||(r[4].endsWith('/')&&clean.startsWith(r[4]));
+  return '<a class="ew2-i" href="'+ROOT+r[4]+'"'+(active?' aria-current="page"':'')+'><span class="ew2-n">'+String(index).padStart(2,'0')+'</span><span><span class="ew2-t">'+r[2]+'</span><span class="ew2-x">'+r[3]+'</span></span><span class="ew2-k">'+r[5]+'</span></a>';
+}
+let h='<div class="ew2-h"><b>⌁ THE HUB</b><p>Every page keeps its own code and styles. Pick a tab, then pick a surface.</p></div>';
+h+='<div class="ew2-tabs" role="tablist" aria-label="Hub sections">'+TABS.map(t=>'<button type="button" class="ew2-tab" role="tab" data-ew-tab="'+t+'" aria-selected="'+(t===initialTab)+'">'+t+'</button>').join('')+'</div>';
+for(const tab of TABS){
+  const rows=R.filter(r=>r[0]===tab);
+  h+='<section class="ew2-panel" data-ew-panel="'+tab+'" role="tabpanel"'+(tab===initialTab?'':' hidden')+'>';
+  let subgroup='',i=0;
+  if(PM&&tab==='RESEARCH')h+='<div class="ew2-g" data-ew-page-menu-g>THIS PAGE</div><button type="button" class="ew2-i" data-ew-page-menu><span class="ew2-n">▸</span><span><span class="ew2-t">'+PM[2]+'</span><span class="ew2-x">'+PM[3]+'</span></span><span class="ew2-k">PAGE</span></button>';
+  for(const r of rows){
+    if(tab==='FORGE'&&r[1]!==subgroup){subgroup=r[1];h+='<div class="ew2-g">'+subgroup+'</div>'}
+    i++;h+=routeCard(r,i);
+  }
+  h+='</section>';
+}
+h+=access()+'<div class="ew2-f"><a href="https://github.com/lokivelli316" target="_blank" rel="noopener">GitHub ↗</a> · <a href="https://x.com/Lokivelli316" target="_blank" rel="noopener">X ↗</a> · <a href="https://lokivelli316.github.io/" target="_blank" rel="noopener">Site ↗</a></div>';
+
+function wireTabs(root){
+  const tabs=[...root.querySelectorAll('[data-ew-tab]')],panels=[...root.querySelectorAll('[data-ew-panel]')];
+  const select=name=>{tabs.forEach(t=>t.setAttribute('aria-selected',String(t.dataset.ewTab===name)));panels.forEach(p=>p.hidden=p.dataset.ewPanel!==name)};
+  tabs.forEach(t=>t.onclick=()=>select(t.dataset.ewTab));
+  select(initialTab);
+}
+
+if(native&&nativeBurger&&native.classList.contains('drawer')){
+  native.innerHTML=h;
+  wireTabs(native);wireAccess(native);sync();
+  document.documentElement.dataset.ewHubV2='native';
+  return;
+}
+
+const shell=document.createElement('div');shell.dataset.ewHubV2='true';const scrim=document.createElement('div');scrim.className='ew2-s';scrim.dataset.open='false';const drawer=document.createElement('nav');drawer.className='ew2-d';drawer.dataset.open='false';drawer.setAttribute('aria-label','Universal site navigation');drawer.innerHTML=h;const b=document.createElement('button');b.className='ew2-b';b.type='button';b.setAttribute('aria-label','Open site navigation');b.setAttribute('aria-expanded','false');b.innerHTML='<i aria-hidden="true"></i>';shell.append(scrim,drawer,b);document.body.appendChild(shell);wireTabs(drawer);wireAccess(drawer);sync();
 const dockBurger=()=>{b.style.top='';const r=b.getBoundingClientRect(),base=r.top,step=Math.max(50,r.height+8),interactive=[...document.querySelectorAll('a,button,input,select,textarea,[role="button"],[role="tab"],[tabindex]')].filter(el=>!shell.contains(el)&&el!==b&&!el.hidden&&el.getAttribute('aria-hidden')!=='true');const hit=top=>interactive.some(el=>{const cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||cs.pointerEvents==='none'||+cs.opacity<.15)return false;const x=el.getBoundingClientRect();if(x.width<2||x.height<2)return false;return !(x.right<=r.left||x.left>=r.right||x.bottom<=top||x.top>=top+r.height)});let top=base;for(let i=0;i<5&&hit(top);i++)top=base+step*(i+1);if(top!==base)b.style.top=top+'px'};requestAnimationFrame(dockBurger);addEventListener('load',dockBurger,{once:true});addEventListener('resize',()=>requestAnimationFrame(dockBurger));setTimeout(dockBurger,400);
 let last=null;const set=o=>{if(o)last=document.activeElement;drawer.dataset.open=scrim.dataset.open=String(o);b.setAttribute('aria-expanded',String(o));b.setAttribute('aria-label',o?'Close site navigation':'Open site navigation');document.documentElement.classList.toggle('ew2-open',o);if(o){const a=drawer.querySelector('[aria-current=page]')||drawer.querySelector('.ew2-i');if(a)setTimeout(()=>a.focus(),30)}else if(last&&last.focus)last.focus()};b.onclick=()=>set(drawer.dataset.open!=='true');scrim.onclick=()=>set(false);drawer.onclick=e=>{if(e.target.closest('a'))set(false)};document.addEventListener('keydown',e=>{if(e.key==='Escape'&&drawer.dataset.open==='true')set(false)});
-if(PM){const pt=()=>document.querySelector(PM[1]);drawer.querySelector('[data-ew-page-menu]').onclick=()=>{set(false);setTimeout(()=>{const t=pt();if(t)t.click()},60)};document.addEventListener('keydown',e=>{const t=pt();if(e.key==='Escape'&&drawer.dataset.open!=='true'&&t&&t.getAttribute('aria-expanded')==='true')t.click()})}
+if(PM){const pt=()=>document.querySelector(PM[1]),pm=drawer.querySelector('[data-ew-page-menu]');if(pm)pm.onclick=()=>{set(false);setTimeout(()=>{const t=pt();if(t)t.click()},60)};document.addEventListener('keydown',e=>{const t=pt();if(e.key==='Escape'&&drawer.dataset.open!=='true'&&t&&t.getAttribute('aria-expanded')==='true')t.click()})}
 })();

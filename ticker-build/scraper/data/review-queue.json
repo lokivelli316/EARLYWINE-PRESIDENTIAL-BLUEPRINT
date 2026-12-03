@@ -1175,6 +1175,163 @@
      "context": "HTML meta tag"
     }
    ]
+  },
+  {
+   "review_id": "REV-000046",
+   "fetch_id": "FETCH-001188",
+   "source_id": "arxiv-blog-feed",
+   "source_url": "https://blog.arxiv.org/feed/",
+   "entity_id": "ENT-ARXIV",
+   "mechanism_id": "MECH-PUBLICATION",
+   "reason": "CHANGE_NEEDS_REVIEW",
+   "created_at": "2026-12-03T12:33:51.277Z",
+   "status": "OPEN",
+   "why": [
+    "broad feed: all changes go to human review by config"
+   ],
+   "added": [
+    "Wed, 25 Nov 2026 17:54:03 +0000 | Attention Authors: Temporary changes to announcement schedule due to end-of-year holidays | https://blog.arxiv.org/2026/11/25/holiday-announcement-schedule/"
+   ],
+   "removed": [
+    "Tue, 28 Jul 2026 14:15:33 +0000 | Remembering Ralph Wijers | https://blog.arxiv.org/2026/07/28/remembering-ralph-wijers/"
+   ],
+   "ratio": 0.1,
+   "date_candidates": []
+  },
+  {
+   "review_id": "REV-000047",
+   "fetch_id": "FETCH-001196",
+   "source_id": "eu-regulatory-framework-ai",
+   "source_url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+   "entity_id": "ENT-EUAIACT",
+   "mechanism_id": "MECH-PROVENANCE",
+   "reason": "CHANGE_NEEDS_REVIEW",
+   "created_at": "2026-12-03T12:34:40.671Z",
+   "status": "OPEN",
+   "why": [
+    "flapping: changed in ≥2 of the last 3 OK fetches"
+   ],
+   "added": [
+    "Prohibition 9 was introduced as a part of the AI Omnibus and it is applicable from 02 December 2026.",
+    "Follow us",
+    "DigitalEU on Mastodon",
+    "DigitalEU on LinkedIn",
+    "DigitalEU on Facebook",
+    "DigitalEU on YouTube",
+    "DigitalEU on Instagram",
+    "DigitalEU on X",
+    "02 December 2026",
+    "EU ban on AI ‘nudification' apps starts to apply",
+    "Press release",
+    "The enforcement of the AI Act is shared between the AI Office, the European Data Protection...",
+    "27 November 2026"
+   ],
+   "removed": [
+    "Prohibition 9 comes into effect in December 2026 and was introduced as a part of the AI Omnibus.",
+    "Digibyte",
+    "13 October 2026",
+    "EU and Ukraine deepen cooperation on cyber security at 5th Cyber Dialogue",
+    "The enforcement of the AI Act is shared between the European Commission’s AI Office, the European...",
+    "19 October 2026"
+   ],
+   "ratio": 0.036893203883495145,
+   "date_candidates": [
+    {
+     "field": "text:starting",
+     "value": "2 December 2027",
+     "context": "atic processes (e.g. AI solutions to prepare court rulings) ⏎ Starting on 2 December 2027, high-risk AI systems will be subject to strict obligations"
+    }
+   ]
+  },
+  {
+   "review_id": "REV-000048",
+   "fetch_id": "FETCH-001198",
+   "source_id": "hf-stabilityai-stable-audio",
+   "source_url": "https://huggingface.co/api/models?author=stabilityai&search=stable-audio&full=true",
+   "entity_id": "ENT-STABILITY",
+   "mechanism_id": "MECH-DISTRIBUTION",
+   "reason": "CHANGE_NEEDS_REVIEW",
+   "created_at": "2026-12-03T12:34:52.739Z",
+   "status": "OPEN",
+   "why": [
+    "flapping: changed in ≥2 of the last 3 OK fetches",
+    "reorder only: same lines, different order (e.g. API result ordering) — no content change"
+   ],
+   "added": [],
+   "removed": [],
+   "ratio": 0,
+   "date_candidates": []
+  },
+  {
+   "review_id": "REV-000049",
+   "fetch_id": "FETCH-001202",
+   "source_id": "spotify-newsroom-home",
+   "source_url": "https://newsroom.spotify.com/",
+   "entity_id": "ENT-SPOTIFY",
+   "mechanism_id": null,
+   "reason": "CHANGE_NEEDS_REVIEW",
+   "created_at": "2026-12-03T12:35:28.880Z",
+   "status": "OPEN",
+   "why": [
+    "flapping: changed in ≥2 of the last 3 OK fetches",
+    "broad feed: all changes go to human review by config"
+   ],
+   "added": [
+    "2026 Wrapped",
+    "2026 Wrapped",
+    "Bad Bunny Is Spotify’s Global Top Artist for a Record Fifth Time",
+    "2026 Wrapped Is Here",
+    "The Top Artists, Songwriters, Producers, Songs, Albums, Podcasts, and Audiobooks of 2026",
+    "Game On: Wrapped Party Is Back for 2026",
+    "KATSEYE Is Spotify’s First Global Breakthrough Artist",
+    "Meet Your Musical Match With Audio Twin",
+    "Get to Know Your Listening Identity With Two New Wrapped Features: Sound Status and Listening Place",
+    "2026 Wrapped Explained: How Your Listening Shapes Your Stories",
+    "2026 Wrapped Celebrates the People Behind the Music, Stories, and Moments of the Year",
+    "KATSEYE Is Spotify’s First Global Breakthrough Artist",
+    "Game On: Wrapped Party Is Back for 2026",
+    "The Top Artists, Songwriters, Producers, Songs, Albums, Podcasts, and Audiobooks of 2026",
+    "Here’s Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet",
+    "Casa Spotify Miami Marks the First Permanent ‘Casa Spotify’ in the US",
+    "The 20-Year Mixtape: Spotify Employees on the Music Behind Two Decades of Life and Work"
+   ],
+   "removed": [
+    "2025 Wrapped",
+    "2025 Wrapped",
+    "Families Celebrate ‘Gruffalo Granny’ with Author Julia Donaldson in London",
+    "Spotify and the ARIAs Celebrate 40 Years of Australia’s Biggest Night in Music",
+    "Take Your Shoes Off and Stay a While at the ‘Friends Keep Secrets’ Dinner Party",
+    "Spotify Brings Audiobook Creation Tools to 21 New Markets, Now With Spanish-Language Support",
+    "Spotify Expands Our Commitment to Music Industry Mental Health With New Recovery Support",
+    "Spotify’s Creator Milestone Awards Get a Refresh to Celebrate Podcast Success",
+    "Watch IVE’s Comeback Performance Videos From the Spotify DIVE ACADEMY",
+    "Pedro Pascal and Tony Gilroy on the Music From ‘Behemoth!’",
+    "‘The Toast’ Hosts Jackie and Claudia Oshry Want to Make Pop Culture Feel Like the Group Chat",
+    "NBA Star Shai Gilgeous-Alexander Brings the Heat as Spotify’s First Guest Editor",
+    "Three New Ways to Shape What You See on Spotify Home",
+    "From RADAR to the Latin Grammys: Five Artists, Then and Now",
+    "Make Spotify’s DJ Your Own With New Voices and Even More Control",
+    "Scholastic’s Catalog Is Now Available on Audiobooks in Premium",
+    "Gwyneth Paltrow’s New Video Podcast ‘The goop Guide’ Is Coming to Spotify"
+   ],
+   "ratio": 0.1118421052631579,
+   "date_candidates": [
+    {
+     "field": "jsonld:dateModified",
+     "value": "2026-12-02T19:49:10+00:00",
+     "context": "JSON-LD"
+    },
+    {
+     "field": "jsonld:datePublished",
+     "value": "2024-09-12T18:37:47+00:00",
+     "context": "JSON-LD"
+    },
+    {
+     "field": "meta:article:modified_time",
+     "value": "2026-12-02T19:49:10+00:00",
+     "context": "HTML meta tag"
+    }
+   ]
   }
  ]
 }

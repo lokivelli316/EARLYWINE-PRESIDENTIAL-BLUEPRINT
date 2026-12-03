@@ -1,6 +1,6 @@
 /* GATE CLOSING — SEALED EVIDENCE JOURNAL (gc-journal/1)
- * GENERATED deterministically from the journal JSON. Last scraper row: FETCH-001175 @ 2026-11-24T23:09:09.166Z.
- * DO NOT EDIT BY HAND. Append via the engine (appendEvent). Hash chain: 69 events, head 51e9a473be5b90677cac4aa9b67241ed956b1d8eaa807f8b8a27759b3d21efd4
+ * GENERATED deterministically from the journal JSON. Last scraper row: FETCH-001201 @ 2026-12-03T12:35:16.875Z.
+ * DO NOT EDIT BY HAND. Append via the engine (appendEvent). Hash chain: 71 events, head 84c7da74de8328cf7183ca2efdc45696fa8ee9cdbe3b31da554139449a6b7a08
  * Live feed twin: gate-closing-journal.json (same content; the board polls it).
  * Verify any event: sha256(canonical({prev: prev_hash, event: <event without content_hash/prev_hash>})) — see engine.eventHashInput.
  */
@@ -976,6 +976,30 @@ window.GC_JOURNAL = {
    "hash": "80bb97d5e5561f94806b74a6286330aba9dd24ef383b62660dc690197623fbfd",
    "snapshot": "snapshots/eu-regulatory-framework-ai/80bb97d5e5561f94806b74a6286330aba9dd24ef383b62660dc690197623fbfd.html",
    "note": "Automated capture. normalized_sha256 c814e857f9e79f8066b673cc6d31fe8b43695c04df9292e197ed21ac914a0cc4 · extractor gc-extract/1.0.0. Snapshot is in ticker-build/scraper/data/."
+  },
+  {
+   "id": "SRC-AUTO-FETCH-001200",
+   "type": "observed-url",
+   "title": "Spotify Newsroom — AI Persona badges (2026-08-11) — automated snapshot FETCH-001200",
+   "url": "https://newsroom.spotify.com/2026-08-11/ai-persona-badges-transparency/",
+   "published": null,
+   "retrieved": "2026-12-03T12:35:04.869Z",
+   "retrieved_by": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+   "hash": "254f99a5cfd32b89f10a7653bfe7443ae409bd9583ae2b5cdf2866f68e24e8c4",
+   "snapshot": "snapshots/spotify-ai-persona-20260811/254f99a5cfd32b89f10a7653bfe7443ae409bd9583ae2b5cdf2866f68e24e8c4.html",
+   "note": "Automated capture. normalized_sha256 d79096fc7e9dd59447238cfaa0d0a870022ce8a75aabfc5af2f371d51ad8ba26 · extractor gc-extract/1.0.0. Snapshot is in ticker-build/scraper/data/."
+  },
+  {
+   "id": "SRC-AUTO-FETCH-001201",
+   "type": "observed-url",
+   "title": "Spotify Newsroom — One Year In: Human Artistry (2026-10-20) — automated snapshot FETCH-001201",
+   "url": "https://newsroom.spotify.com/2026-10-20/prioritizing-human-artistry/",
+   "published": null,
+   "retrieved": "2026-12-03T12:35:16.875Z",
+   "retrieved_by": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+   "hash": "1e53edbfe7a00acd0329055774f74f5f81a0f05015bc2bc96ff7a5d911cbf732",
+   "snapshot": "snapshots/spotify-human-artistry-20261020/1e53edbfe7a00acd0329055774f74f5f81a0f05015bc2bc96ff7a5d911cbf732.html",
+   "note": "Automated capture. normalized_sha256 65b33a604aeb637e6c3cc5f278d407d3cd755676a1d02f4cb7be71b5d7e26d98 · extractor gc-extract/1.0.0. Snapshot is in ticker-build/scraper/data/."
   }
  ],
  "claims": [
@@ -3739,6 +3763,112 @@ window.GC_JOURNAL = {
    "seq": 69,
    "prev_hash": "45c6f74a4c1bd07986f040c51d185236de6a06bfc230a100fe60116da9b4aa5d",
    "content_hash": "51e9a473be5b90677cac4aa9b67241ed956b1d8eaa807f8b8a27759b3d21efd4"
+  },
+  {
+   "event_id": "EVT-0070",
+   "kind": "observation",
+   "title": "AUTO: Spotify Newsroom — AI Persona badges (2026-08-11) changed (+2 / −2 lines)",
+   "entity_id": "ENT-SPOTIFY",
+   "mechanism_id": "MECH-IDENTITY",
+   "market": "Music",
+   "date": null,
+   "date_precision": null,
+   "flags": [
+    "NEEDS_HUMAN_DATE",
+    "AUTO_SCRAPED"
+   ],
+   "observed_at": "2026-12-03T12:35:04.869Z",
+   "posted_at": "2026-12-03",
+   "direction": "open",
+   "source_refs": [
+    "SRC-AUTO-FETCH-001200"
+   ],
+   "counterevidence_refs": [],
+   "claim_refs": [],
+   "prediction_refs": [],
+   "fetch_id": "FETCH-001200",
+   "date_candidates": [
+    {
+     "field": "jsonld:datePublished",
+     "value": "2026-08-11T13:00:51+00:00",
+     "context": "JSON-LD",
+     "kind": "document-date (NOT the event date)"
+    },
+    {
+     "field": "meta:article:published_time",
+     "value": "2026-08-11T13:00:51+00:00",
+     "context": "HTML meta tag",
+     "kind": "document-date (NOT the event date)"
+    }
+   ],
+   "proposed_by": {
+    "actor": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+    "role": "model"
+   },
+   "audit_status": "PROPOSED",
+   "note": "Automated hash change on a watched source. This is NOT evidence of direction and carries no date: a human must read the snapshot, decide what (if anything) happened, and when. Dates found in the document are listed in date_candidates as DOCUMENT dates only.\n+ 2026 Wrapped\n+ 2026 Wrapped\n− 2025 Wrapped\n− 2025 Wrapped",
+   "seq": 70,
+   "prev_hash": "51e9a473be5b90677cac4aa9b67241ed956b1d8eaa807f8b8a27759b3d21efd4",
+   "content_hash": "05c50d0b68653daadabb898c133535e065c5861e16f0a1d62ae3b3aed8cab3f4"
+  },
+  {
+   "event_id": "EVT-0071",
+   "kind": "observation",
+   "title": "AUTO: Spotify Newsroom — One Year In: Human Artistry (2026-10-20) changed (+2 / −2 lines)",
+   "entity_id": "ENT-SPOTIFY",
+   "mechanism_id": "MECH-DISCOVERY",
+   "market": "Music",
+   "date": null,
+   "date_precision": null,
+   "flags": [
+    "NEEDS_HUMAN_DATE",
+    "AUTO_SCRAPED"
+   ],
+   "observed_at": "2026-12-03T12:35:16.875Z",
+   "posted_at": "2026-12-03",
+   "direction": "open",
+   "source_refs": [
+    "SRC-AUTO-FETCH-001201"
+   ],
+   "counterevidence_refs": [],
+   "claim_refs": [],
+   "prediction_refs": [],
+   "fetch_id": "FETCH-001201",
+   "date_candidates": [
+    {
+     "field": "jsonld:dateModified",
+     "value": "2026-11-18T17:19:49+00:00",
+     "context": "JSON-LD",
+     "kind": "document-date (NOT the event date)"
+    },
+    {
+     "field": "jsonld:datePublished",
+     "value": "2026-10-20T11:57:54+00:00",
+     "context": "JSON-LD",
+     "kind": "document-date (NOT the event date)"
+    },
+    {
+     "field": "meta:article:modified_time",
+     "value": "2026-11-18T17:19:49+00:00",
+     "context": "HTML meta tag",
+     "kind": "document-date (NOT the event date)"
+    },
+    {
+     "field": "meta:article:published_time",
+     "value": "2026-10-20T11:57:54+00:00",
+     "context": "HTML meta tag",
+     "kind": "document-date (NOT the event date)"
+    }
+   ],
+   "proposed_by": {
+    "actor": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+    "role": "model"
+   },
+   "audit_status": "PROPOSED",
+   "note": "Automated hash change on a watched source. This is NOT evidence of direction and carries no date: a human must read the snapshot, decide what (if anything) happened, and when. Dates found in the document are listed in date_candidates as DOCUMENT dates only.\n+ 2026 Wrapped\n+ 2026 Wrapped\n− 2025 Wrapped\n− 2025 Wrapped",
+   "seq": 71,
+   "prev_hash": "05c50d0b68653daadabb898c133535e065c5861e16f0a1d62ae3b3aed8cab3f4",
+   "content_hash": "84c7da74de8328cf7183ca2efdc45696fa8ee9cdbe3b31da554139449a6b7a08"
   }
  ]
 };

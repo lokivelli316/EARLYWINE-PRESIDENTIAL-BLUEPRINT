@@ -7,6 +7,7 @@ on:
       - '**/*.html'
       - '!assets/**'
       - '!perfect-storm-build/**'
+      - '!ticker-build/scraper/data/**'
       - 'assets/js/hamburger-everywhere.js'
       - 'assets/js/data-registry.js'
       - 'assets/js/site-shell.js'
@@ -31,6 +32,7 @@ jobs:
           for p in Path('.').rglob('*.html'):
               if '.git' in p.parts or p in excluded: continue
               if p.parts and p.parts[0] in protected: continue
+              if p.is_relative_to('ticker-build/scraper/data'): continue
               s=p.read_text(encoding='utf-8')
               if marker in s: continue
               if '</body>' not in s.lower(): continue
@@ -49,6 +51,7 @@ jobs:
           for p in Path('.').rglob('*.html'):
               if '.git' in p.parts or p==Path('index.html'): continue
               if p.parts and p.parts[0] in protected: continue
+              if p.is_relative_to('ticker-build/scraper/data'): continue
               s=p.read_text(encoding='utf-8')
               if '</body>' in s.lower() and 'data-ew-hamburger-graft' not in s: missing.append(str(p))
           if missing:
@@ -60,6 +63,6 @@ jobs:
           if git diff --quiet; then echo 'No changes needed'; exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- '*.html' ':(exclude)assets/**' ':(exclude)perfect-storm-build/**'
+          git add -- '*.html' ':(exclude)assets/**' ':(exclude)perfect-storm-build/**' ':(exclude)ticker-build/scraper/data/**'
           git commit -m 'feat: every subpage gets a hamburger [skip ci]'
           git push

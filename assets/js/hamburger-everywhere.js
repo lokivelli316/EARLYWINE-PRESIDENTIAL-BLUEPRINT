@@ -8,8 +8,11 @@ function wireTickerDoors(){const local=document.querySelector('.local-nav[aria-l
 wirePromotedRoutes();
 wireTickerDoors();
 if (document.querySelector('script[data-ew-hub-v2-loader]')) return;
-const script = document.createElement('script');
-script.src = ROOT + 'assets/js/hub-navigation-v2.js';
-script.dataset.ewHubV2Loader = 'true';
-document.head.appendChild(script);
+for (const file of ['reader-display.js','hub-navigation-v2.js']) {
+  const script = document.createElement('script');
+  script.async = false;
+  script.src = ROOT + 'assets/js/' + file + '?reader=20261203';
+  script.dataset.ewHubV2Loader = 'true';
+  document.head.appendChild(script);
+}
 })();

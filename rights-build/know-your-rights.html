@@ -24,7 +24,7 @@ const payload=[
 const bytes=Uint8Array.from(atob(payload),c=>c.charCodeAt(0));
 const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
 const html=await new Response(stream).text();
-document.open();document.write(html);document.close();
+const graft='<script data-ew-hamburger-graft src="/EARLYWINE-PRESIDENTIAL-BLUEPRINT/assets/js/hamburger-everywhere.js" defer><\/script>';const out=html.includes('data-ew-hamburger-graft')?html:html.replace(/<\/body>/i,graft+'</body>');document.open();document.write(out);document.close();
 })().catch(err=>{document.getElementById('boot').textContent='Unable to load frozen production surface.';console.error(err)});
 </script><script data-ew-hamburger-graft src="/EARLYWINE-PRESIDENTIAL-BLUEPRINT/assets/js/hamburger-everywhere.js" defer></script>
 </body></html>

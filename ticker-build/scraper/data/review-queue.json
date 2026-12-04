@@ -1387,6 +1387,105 @@
      "context": "HTML meta tag"
     }
    ]
+  },
+  {
+   "review_id": "REV-000052",
+   "fetch_id": "FETCH-001232",
+   "source_id": "arxiv-docs-commits",
+   "source_url": "https://api.github.com/repos/arXiv/arxiv-docs/commits?per_page=30",
+   "entity_id": "ENT-ARXIV",
+   "mechanism_id": "MECH-PUBLICATION",
+   "reason": "CHANGE_NEEDS_REVIEW",
+   "created_at": "2026-12-04T21:31:41.048Z",
+   "status": "OPEN",
+   "why": [
+    "broad feed: all changes go to human review by config"
+   ],
+   "added": [
+    "sha=cec7952fa617e44e7de20de898a00ec09e422db0 | commit.committer.date=2026-12-04T16:06:55Z | commit.message=Merge pull request #1588 from arXiv/submission-rate-time-zone",
+    "sha=1a0178f2e717ce76182211d2e632c8b18b9ae9d1 | commit.committer.date=2026-12-04T13:53:41Z | commit.message=time zone"
+   ],
+   "removed": [
+    "sha=73ba9a53e26f058a4ccc4022782e36ac88b4e396 | commit.committer.date=2026-10-16T14:56:39Z | commit.message=Merge pull request #1565 from arXiv/develop",
+    "sha=1d8720f01562a64074add8b2bbc0468cf27aac0d | commit.committer.date=2026-10-15T19:52:09Z | commit.message=Merge pull request #1564 from arXiv/arxivce-4536-update-Board-Directors-Page"
+   ],
+   "ratio": 0.06666666666666667,
+   "date_candidates": []
+  },
+  {
+   "review_id": "REV-000053",
+   "fetch_id": "FETCH-001238",
+   "source_id": "eu-regulatory-framework-ai",
+   "source_url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+   "entity_id": "ENT-EUAIACT",
+   "mechanism_id": "MECH-PROVENANCE",
+   "reason": "CHANGE_NEEDS_REVIEW",
+   "created_at": "2026-12-04T21:32:17.974Z",
+   "status": "OPEN",
+   "why": [
+    "flapping: changed in ≥2 of the last 3 OK fetches"
+   ],
+   "added": [
+    "04 December 2026",
+    "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
+    "04-12-2026",
+    "European cities set out ambitions for autonomous mobility under ADACities",
+    "The AI Act Whistleblower Tool empowers insiders working with AI systems to securely submit a report..."
+   ],
+   "removed": [
+    "14 October 2026",
+    "Digital Talent EU Days 2026: Building the skills for Europe's digital future",
+    "15-07-2026",
+    "AI Office publishes frontier AI expert findings on EU competitiveness, sovereignty and security",
+    "The AI Act Whistleblower Tool empowers individuals to securely submit a report and contribute..."
+   ],
+   "ratio": 0.019157088122605363,
+   "date_candidates": [
+    {
+     "field": "text:starting",
+     "value": "2 December 2027",
+     "context": "atic processes (e.g. AI solutions to prepare court rulings) ⏎ Starting on 2 December 2027, high-risk AI systems will be subject to strict obligations"
+    }
+   ]
+  },
+  {
+   "review_id": "REV-000054",
+   "fetch_id": "FETCH-001244",
+   "source_id": "spotify-newsroom-home",
+   "source_url": "https://newsroom.spotify.com/",
+   "entity_id": "ENT-SPOTIFY",
+   "mechanism_id": null,
+   "reason": "CHANGE_NEEDS_REVIEW",
+   "created_at": "2026-12-04T21:33:06.076Z",
+   "status": "OPEN",
+   "why": [
+    "flapping: changed in ≥2 of the last 3 OK fetches",
+    "broad feed: all changes go to human review by config"
+   ],
+   "added": [
+    "Meet Your Musical Match With Audio Twin"
+   ],
+   "removed": [
+    "Game On: Wrapped Party Is Back for 2026"
+   ],
+   "ratio": 0.006578947368421052,
+   "date_candidates": [
+    {
+     "field": "jsonld:dateModified",
+     "value": "2026-12-04T19:33:46+00:00",
+     "context": "JSON-LD"
+    },
+    {
+     "field": "jsonld:datePublished",
+     "value": "2024-09-12T18:37:47+00:00",
+     "context": "JSON-LD"
+    },
+    {
+     "field": "meta:article:modified_time",
+     "value": "2026-12-04T19:33:46+00:00",
+     "context": "HTML meta tag"
+    }
+   ]
   }
  ]
 }

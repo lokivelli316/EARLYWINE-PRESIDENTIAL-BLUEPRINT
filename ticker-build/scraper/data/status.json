@@ -1,10 +1,10 @@
 {
  "schema": "gc-scraper-status/1",
- "generated_from_row": "FETCH-001291",
- "day": "2026-12-05",
+ "generated_from_row": "FETCH-001312",
+ "day": "2026-12-06",
  "digest": {
   "sources_checked": 12,
-  "fetches": 24,
+  "fetches": 12,
   "changed": 0,
   "queued_for_review": 0,
   "auto_events_proposed": 0,
@@ -12,8 +12,8 @@
   "dark_sources": []
  },
  "open_review": 54,
- "manifest_rows": 1291,
- "manifest_head": "2497b234d3c46109dba110258b964561dbcc74cb7731cfd91b1fd703f4ff8a5a",
+ "manifest_rows": 1312,
+ "manifest_head": "808f6c616ca7a78c37b87f346b2f751b3668d3af9545e497d900c6daa46eb788",
  "sources": [
   {
    "id": "spotify-newsroom-home",
@@ -21,8 +21,8 @@
    "enabled": true,
    "tos": "CLEARED",
    "last_health": "OK",
-   "last_fetch_id": "FETCH-001286",
-   "last_ok_at": "2026-12-05T21:23:14.336Z",
+   "last_fetch_id": "FETCH-001307",
+   "last_ok_at": "2026-12-06T09:01:03.949Z",
    "consecutive_bad": 0,
    "dark": false
   },
@@ -32,8 +32,8 @@
    "enabled": true,
    "tos": "CLEARED",
    "last_health": "OK",
-   "last_fetch_id": "FETCH-001284",
-   "last_ok_at": "2026-12-05T21:22:50.330Z",
+   "last_fetch_id": "FETCH-001305",
+   "last_ok_at": "2026-12-06T09:00:39.937Z",
    "consecutive_bad": 0,
    "dark": false
   },
@@ -43,8 +43,8 @@
    "enabled": true,
    "tos": "CLEARED",
    "last_health": "OK",
-   "last_fetch_id": "FETCH-001285",
-   "last_ok_at": "2026-12-05T21:23:02.335Z",
+   "last_fetch_id": "FETCH-001306",
+   "last_ok_at": "2026-12-06T09:00:51.943Z",
    "consecutive_bad": 0,
    "dark": false
   },
@@ -54,8 +54,8 @@
    "enabled": true,
    "tos": "CLEARED",
    "last_health": "OK",
-   "last_fetch_id": "FETCH-001274",
-   "last_ok_at": "2026-12-05T21:21:49.662Z",
+   "last_fetch_id": "FETCH-001295",
+   "last_ok_at": "2026-12-06T08:59:38.117Z",
    "consecutive_bad": 0,
    "dark": false
   },
@@ -65,8 +65,8 @@
    "enabled": true,
    "tos": "CLEARED",
    "last_health": "OK",
-   "last_fetch_id": "FETCH-001276",
-   "last_ok_at": "2026-12-05T21:22:02.015Z",
+   "last_fetch_id": "FETCH-001297",
+   "last_ok_at": "2026-12-06T08:59:50.627Z",
    "consecutive_bad": 0,
    "dark": false
   },
@@ -76,8 +76,8 @@
    "enabled": true,
    "tos": "CLEARED",
    "last_health": "OK",
-   "last_fetch_id": "FETCH-001272",
-   "last_ok_at": "2026-12-05T21:21:37.586Z",
+   "last_fetch_id": "FETCH-001293",
+   "last_ok_at": "2026-12-06T08:59:26.051Z",
    "consecutive_bad": 0,
    "dark": false
   },
@@ -87,8 +87,8 @@
    "enabled": true,
    "tos": "CLEARED",
    "last_health": "OK",
-   "last_fetch_id": "FETCH-001288",
-   "last_ok_at": "2026-12-05T21:23:26.483Z",
+   "last_fetch_id": "FETCH-001309",
+   "last_ok_at": "2026-12-06T09:01:16.134Z",
    "consecutive_bad": 0,
    "dark": false
   },
@@ -98,8 +98,8 @@
    "enabled": true,
    "tos": "CLEARED",
    "last_health": "OK",
-   "last_fetch_id": "FETCH-001291",
-   "last_ok_at": "2026-12-05T21:23:50.860Z",
+   "last_fetch_id": "FETCH-001312",
+   "last_ok_at": "2026-12-06T09:01:40.692Z",
    "consecutive_bad": 0,
    "dark": false
   },
@@ -109,8 +109,8 @@
    "enabled": true,
    "tos": "CLEARED",
    "last_health": "OK",
-   "last_fetch_id": "FETCH-001290",
-   "last_ok_at": "2026-12-05T21:23:38.854Z",
+   "last_fetch_id": "FETCH-001311",
+   "last_ok_at": "2026-12-06T09:01:28.690Z",
    "consecutive_bad": 0,
    "dark": false
   },
@@ -120,8 +120,8 @@
    "enabled": true,
    "tos": "CLEARED",
    "last_health": "OK",
-   "last_fetch_id": "FETCH-001282",
-   "last_ok_at": "2026-12-05T21:22:38.286Z",
+   "last_fetch_id": "FETCH-001303",
+   "last_ok_at": "2026-12-06T09:00:27.844Z",
    "consecutive_bad": 0,
    "dark": false
   },
@@ -131,8 +131,8 @@
    "enabled": true,
    "tos": "CLEARED",
    "last_health": "OK",
-   "last_fetch_id": "FETCH-001278",
-   "last_ok_at": "2026-12-05T21:22:14.104Z",
+   "last_fetch_id": "FETCH-001299",
+   "last_ok_at": "2026-12-06T09:00:02.945Z",
    "consecutive_bad": 0,
    "dark": false
   },
@@ -142,8 +142,8 @@
    "enabled": true,
    "tos": "CLEARED",
    "last_health": "OK",
-   "last_fetch_id": "FETCH-001280",
-   "last_ok_at": "2026-12-05T21:22:26.250Z",
+   "last_fetch_id": "FETCH-001301",
+   "last_ok_at": "2026-12-06T09:00:15.652Z",
    "consecutive_bad": 0,
    "dark": false
   },

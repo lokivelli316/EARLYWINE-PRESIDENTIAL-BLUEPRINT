@@ -994,6 +994,30 @@
    "hash": "1e53edbfe7a00acd0329055774f74f5f81a0f05015bc2bc96ff7a5d911cbf732",
    "snapshot": "snapshots/spotify-human-artistry-20261020/1e53edbfe7a00acd0329055774f74f5f81a0f05015bc2bc96ff7a5d911cbf732.html",
    "note": "Automated capture. normalized_sha256 65b33a604aeb637e6c3cc5f278d407d3cd755676a1d02f4cb7be71b5d7e26d98 · extractor gc-extract/1.0.0. Snapshot is in ticker-build/scraper/data/."
+  },
+  {
+   "id": "SRC-AUTO-FETCH-001381",
+   "type": "observed-url",
+   "title": "arXiv — moderation help page — automated snapshot FETCH-001381",
+   "url": "https://info.arxiv.org/help/moderation/index.html",
+   "published": null,
+   "retrieved": "2026-12-08T19:38:59.990Z",
+   "retrieved_by": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+   "hash": "25e171170333f56c82ed887223f76c965bba8f9ae4f9f12fd1459eca4b4b77cf",
+   "snapshot": "snapshots/arxiv-moderation-help/25e171170333f56c82ed887223f76c965bba8f9ae4f9f12fd1459eca4b4b77cf.html",
+   "note": "Automated capture. normalized_sha256 a0544cb4d7395dd3e1f3bf6dbdd0e73a80dc0c1a744de23d79e9ef7674c8986e · extractor gc-extract/1.0.0. Snapshot is in ticker-build/scraper/data/."
+  },
+  {
+   "id": "SRC-AUTO-FETCH-001383",
+   "type": "observed-url",
+   "title": "EU AI Act Service Desk — Article 50 — automated snapshot FETCH-001383",
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+   "published": null,
+   "retrieved": "2026-12-08T19:39:12.187Z",
+   "retrieved_by": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+   "hash": "3412ea108bb7bae4488c114d8a6c90bfe168bff01a0af81a938a76894cb6ba5e",
+   "snapshot": "snapshots/eu-ai-act-article-50/3412ea108bb7bae4488c114d8a6c90bfe168bff01a0af81a938a76894cb6ba5e.html",
+   "note": "Automated capture. normalized_sha256 95d94d01547c171c1038a8abe91e0a8965fef931c380f8c569383298b4a2fea3 · extractor gc-extract/1.0.0. Snapshot is in ticker-build/scraper/data/."
   }
  ],
  "claims": [
@@ -3863,6 +3887,74 @@
    "seq": 71,
    "prev_hash": "05c50d0b68653daadabb898c133535e065c5861e16f0a1d62ae3b3aed8cab3f4",
    "content_hash": "84c7da74de8328cf7183ca2efdc45696fa8ee9cdbe3b31da554139449a6b7a08"
+  },
+  {
+   "event_id": "EVT-0072",
+   "kind": "observation",
+   "title": "AUTO: arXiv — moderation help page changed (+1 / −1 lines)",
+   "entity_id": "ENT-ARXIV",
+   "mechanism_id": "MECH-PUBLICATION",
+   "market": "Scholarly",
+   "date": null,
+   "date_precision": null,
+   "flags": [
+    "NEEDS_HUMAN_DATE",
+    "AUTO_SCRAPED"
+   ],
+   "observed_at": "2026-12-08T19:38:59.990Z",
+   "posted_at": "2026-12-08",
+   "direction": "open",
+   "source_refs": [
+    "SRC-AUTO-FETCH-001381"
+   ],
+   "counterevidence_refs": [],
+   "claim_refs": [],
+   "prediction_refs": [],
+   "fetch_id": "FETCH-001381",
+   "date_candidates": [],
+   "proposed_by": {
+    "actor": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+    "role": "model"
+   },
+   "audit_status": "PROPOSED",
+   "note": "Automated hash change on a watched source. This is NOT evidence of direction and carries no date: a human must read the snapshot, decide what (if anything) happened, and when. Dates found in the document are listed in date_candidates as DOCUMENT dates only.\n+ Each author may submit up to two new submissions per calendar month based on the UTC time zone. There is a limit of three new active submissions at a time. For replacements , there is a one per week r…\n− Each author may submit up to two new submissions per calendar month with a limit of three active submissions. For replacements , there is a one per week rate limit after version 5.",
+   "seq": 72,
+   "prev_hash": "84c7da74de8328cf7183ca2efdc45696fa8ee9cdbe3b31da554139449a6b7a08",
+   "content_hash": "5237f342b6c3f680951ea5d73d74cb6bfe642f16a1777367e2876d19ef460bf1"
+  },
+  {
+   "event_id": "EVT-0073",
+   "kind": "observation",
+   "title": "AUTO: EU AI Act Service Desk — Article 50 changed (+0 / −1 lines)",
+   "entity_id": "ENT-EUAIACT",
+   "mechanism_id": "MECH-PROVENANCE",
+   "market": "Cross-cutting",
+   "date": null,
+   "date_precision": null,
+   "flags": [
+    "NEEDS_HUMAN_DATE",
+    "AUTO_SCRAPED"
+   ],
+   "observed_at": "2026-12-08T19:39:12.187Z",
+   "posted_at": "2026-12-08",
+   "direction": "open",
+   "source_refs": [
+    "SRC-AUTO-FETCH-001383"
+   ],
+   "counterevidence_refs": [],
+   "claim_refs": [],
+   "prediction_refs": [],
+   "fetch_id": "FETCH-001383",
+   "date_candidates": [],
+   "proposed_by": {
+    "actor": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+    "role": "model"
+   },
+   "audit_status": "PROPOSED",
+   "note": "Automated hash change on a watched source. This is NOT evidence of direction and carries no date: a human must read the snapshot, decide what (if anything) happened, and when. Dates found in the document are listed in date_candidates as DOCUMENT dates only.\n− Digital Omnibus Disclaimer",
+   "seq": 73,
+   "prev_hash": "5237f342b6c3f680951ea5d73d74cb6bfe642f16a1777367e2876d19ef460bf1",
+   "content_hash": "409660e6216fc1360119cd840281f38133999df5d75f9addd369cbbaa31d6a9b"
   }
  ]
 }

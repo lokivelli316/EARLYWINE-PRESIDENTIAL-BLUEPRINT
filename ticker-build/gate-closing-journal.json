@@ -1018,6 +1018,18 @@
    "hash": "3412ea108bb7bae4488c114d8a6c90bfe168bff01a0af81a938a76894cb6ba5e",
    "snapshot": "snapshots/eu-ai-act-article-50/3412ea108bb7bae4488c114d8a6c90bfe168bff01a0af81a938a76894cb6ba5e.html",
    "note": "Automated capture. normalized_sha256 95d94d01547c171c1038a8abe91e0a8965fef931c380f8c569383298b4a2fea3 · extractor gc-extract/1.0.0. Snapshot is in ticker-build/scraper/data/."
+  },
+  {
+   "id": "SRC-AUTO-FETCH-001406",
+   "type": "observed-url",
+   "title": "European Commission — Regulatory framework on AI — automated snapshot FETCH-001406",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+   "published": null,
+   "retrieved": "2026-12-09T12:59:28.413Z",
+   "retrieved_by": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+   "hash": "701737bab4d3387f1b745fd9fcae56c5ea4d9ebb5584a1c5bc1e1bfc34192c0f",
+   "snapshot": "snapshots/eu-regulatory-framework-ai/701737bab4d3387f1b745fd9fcae56c5ea4d9ebb5584a1c5bc1e1bfc34192c0f.html",
+   "note": "Automated capture. normalized_sha256 9c3e553e667d4752b62fa166ff04a4fe72a0998bf3651a9ec8b8d24e1feda12b · extractor gc-extract/1.0.0. Snapshot is in ticker-build/scraper/data/."
   }
  ],
  "claims": [
@@ -3955,6 +3967,47 @@
    "seq": 73,
    "prev_hash": "5237f342b6c3f680951ea5d73d74cb6bfe642f16a1777367e2876d19ef460bf1",
    "content_hash": "409660e6216fc1360119cd840281f38133999df5d75f9addd369cbbaa31d6a9b"
+  },
+  {
+   "event_id": "EVT-0074",
+   "kind": "observation",
+   "title": "AUTO: European Commission — Regulatory framework on AI changed (+2 / −2 lines)",
+   "entity_id": "ENT-EUAIACT",
+   "mechanism_id": "MECH-PROVENANCE",
+   "market": "Cross-cutting",
+   "date": null,
+   "date_precision": null,
+   "flags": [
+    "NEEDS_HUMAN_DATE",
+    "AUTO_SCRAPED"
+   ],
+   "observed_at": "2026-12-09T12:59:28.413Z",
+   "posted_at": "2026-12-09",
+   "direction": "open",
+   "source_refs": [
+    "SRC-AUTO-FETCH-001406"
+   ],
+   "counterevidence_refs": [],
+   "claim_refs": [],
+   "prediction_refs": [],
+   "fetch_id": "FETCH-001406",
+   "date_candidates": [
+    {
+     "field": "text:starting",
+     "value": "2 December 2027",
+     "context": "atic processes (e.g. AI solutions to prepare court rulings) ⏎ Starting on 2 December 2027, high-risk AI systems will be subject to strict obligations",
+     "kind": "document-date (NOT the event date)"
+    }
+   ],
+   "proposed_by": {
+    "actor": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+    "role": "model"
+   },
+   "audit_status": "PROPOSED",
+   "note": "Automated hash change on a watched source. This is NOT evidence of direction and carries no date: a human must read the snapshot, decide what (if anything) happened, and when. Dates found in the document are listed in date_candidates as DOCUMENT dates only.\n+ 09-12-2026\n+ A report evaluates manipulation risks by AI models\n− 29-09-2026\n− Study on the EU's strategic digital technologies for the next EU research & innovation programme",
+   "seq": 74,
+   "prev_hash": "409660e6216fc1360119cd840281f38133999df5d75f9addd369cbbaa31d6a9b",
+   "content_hash": "068ba1db77ae9c20ea1a053a756d72cdfa40ffb67789fbf2a9a25aed8ba2b851"
   }
  ]
 }

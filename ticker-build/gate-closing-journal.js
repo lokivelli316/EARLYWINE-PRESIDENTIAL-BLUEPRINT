@@ -1,6 +1,6 @@
 /* GATE CLOSING — SEALED EVIDENCE JOURNAL (gc-journal/1)
- * GENERATED deterministically from the journal JSON. Last scraper row: FETCH-001406 @ 2026-12-09T12:59:28.413Z.
- * DO NOT EDIT BY HAND. Append via the engine (appendEvent). Hash chain: 74 events, head 068ba1db77ae9c20ea1a053a756d72cdfa40ffb67789fbf2a9a25aed8ba2b851
+ * GENERATED deterministically from the journal JSON. Last scraper row: FETCH-001469 @ 2026-12-11T16:37:13.061Z.
+ * DO NOT EDIT BY HAND. Append via the engine (appendEvent). Hash chain: 75 events, head 52dbb9b258a24c83441186b53fa24e994a726f85faf9194fcf146680855e77f0
  * Live feed twin: gate-closing-journal.json (same content; the board polls it).
  * Verify any event: sha256(canonical({prev: prev_hash, event: <event without content_hash/prev_hash>})) — see engine.eventHashInput.
  */
@@ -1036,6 +1036,18 @@ window.GC_JOURNAL = {
    "hash": "701737bab4d3387f1b745fd9fcae56c5ea4d9ebb5584a1c5bc1e1bfc34192c0f",
    "snapshot": "snapshots/eu-regulatory-framework-ai/701737bab4d3387f1b745fd9fcae56c5ea4d9ebb5584a1c5bc1e1bfc34192c0f.html",
    "note": "Automated capture. normalized_sha256 9c3e553e667d4752b62fa166ff04a4fe72a0998bf3651a9ec8b8d24e1feda12b · extractor gc-extract/1.0.0. Snapshot is in ticker-build/scraper/data/."
+  },
+  {
+   "id": "SRC-AUTO-FETCH-001469",
+   "type": "observed-url",
+   "title": "European Commission — Regulatory framework on AI — automated snapshot FETCH-001469",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+   "published": null,
+   "retrieved": "2026-12-11T16:37:13.061Z",
+   "retrieved_by": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+   "hash": "269e01a735969e3e651feb46099e0e04ba783307d3f76eb48256f12bfd937f87",
+   "snapshot": "snapshots/eu-regulatory-framework-ai/269e01a735969e3e651feb46099e0e04ba783307d3f76eb48256f12bfd937f87.html",
+   "note": "Automated capture. normalized_sha256 77b134b342c41acf0cb46a854815e2dd5ffe08368efb95312d6f0734bcbd02b4 · extractor gc-extract/1.0.0. Snapshot is in ticker-build/scraper/data/."
   }
  ],
  "claims": [
@@ -4014,6 +4026,47 @@ window.GC_JOURNAL = {
    "seq": 74,
    "prev_hash": "409660e6216fc1360119cd840281f38133999df5d75f9addd369cbbaa31d6a9b",
    "content_hash": "068ba1db77ae9c20ea1a053a756d72cdfa40ffb67789fbf2a9a25aed8ba2b851"
+  },
+  {
+   "event_id": "EVT-0075",
+   "kind": "observation",
+   "title": "AUTO: European Commission — Regulatory framework on AI changed (+3 / −3 lines)",
+   "entity_id": "ENT-EUAIACT",
+   "mechanism_id": "MECH-PROVENANCE",
+   "market": "Cross-cutting",
+   "date": null,
+   "date_precision": null,
+   "flags": [
+    "NEEDS_HUMAN_DATE",
+    "AUTO_SCRAPED"
+   ],
+   "observed_at": "2026-12-11T16:37:13.061Z",
+   "posted_at": "2026-12-11",
+   "direction": "open",
+   "source_refs": [
+    "SRC-AUTO-FETCH-001469"
+   ],
+   "counterevidence_refs": [],
+   "claim_refs": [],
+   "prediction_refs": [],
+   "fetch_id": "FETCH-001469",
+   "date_candidates": [
+    {
+     "field": "text:starting",
+     "value": "2 December 2027",
+     "context": "atic processes (e.g. AI solutions to prepare court rulings) ⏎ Starting on 2 December 2027, high-risk AI systems will be subject to strict obligations",
+     "kind": "document-date (NOT the event date)"
+    }
+   ],
+   "proposed_by": {
+    "actor": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+    "role": "model"
+   },
+   "audit_status": "PROPOSED",
+   "note": "Automated hash change on a watched source. This is NOT evidence of direction and carries no date: a human must read the snapshot, decide what (if anything) happened, and when. Dates found in the document are listed in date_candidates as DOCUMENT dates only.\n+ 11 December 2026\n+ Commission launches challenge on AI-powered cybersecurity\n+ Press release\n− Digibyte\n− 30 October 2026\n− First Virtual Worlds Partnership Annual Forum to take place in Valencia",
+   "seq": 75,
+   "prev_hash": "068ba1db77ae9c20ea1a053a756d72cdfa40ffb67789fbf2a9a25aed8ba2b851",
+   "content_hash": "52dbb9b258a24c83441186b53fa24e994a726f85faf9194fcf146680855e77f0"
   }
  ]
 };

@@ -1698,6 +1698,71 @@
    "removed": [],
    "ratio": 0,
    "date_candidates": []
+  },
+  {
+   "review_id": "REV-000062",
+   "fetch_id": "FETCH-001471",
+   "source_id": "hf-stabilityai-stable-audio",
+   "source_url": "https://huggingface.co/api/models?author=stabilityai&search=stable-audio&full=true",
+   "entity_id": "ENT-STABILITY",
+   "mechanism_id": "MECH-DISTRIBUTION",
+   "reason": "CHANGE_NEEDS_REVIEW",
+   "created_at": "2026-12-11T16:37:25.111Z",
+   "status": "OPEN",
+   "why": [
+    "reorder only: same lines, different order (e.g. API result ordering) — no content change"
+   ],
+   "added": [],
+   "removed": [],
+   "ratio": 0,
+   "date_candidates": []
+  },
+  {
+   "review_id": "REV-000063",
+   "fetch_id": "FETCH-001475",
+   "source_id": "spotify-newsroom-home",
+   "source_url": "https://newsroom.spotify.com/",
+   "entity_id": "ENT-SPOTIFY",
+   "mechanism_id": null,
+   "reason": "CHANGE_NEEDS_REVIEW",
+   "created_at": "2026-12-11T16:38:01.161Z",
+   "status": "OPEN",
+   "why": [
+    "flapping: changed in ≥2 of the last 3 OK fetches",
+    "broad feed: all changes go to human review by config"
+   ],
+   "added": [
+    "Inside the Music of ‘Dune: Part Three’ With Hans Zimmer",
+    "Spotify Editors Share the Audiobooks They Can’t Wait to Stream",
+    "2026 Wrapped",
+    "Your Most Personal Soundtrack Yet",
+    "Every play, every episode, every chapter—2026 Wrapped is your most personal soundtrack yet. It’s your invitation to explore your audio identity, see what sets you apart, and uncover the threads that tie it all together."
+   ],
+   "removed": [
+    "2026 Wrapped Is Here",
+    "Time to Play Fair",
+    "Fighting for a Fair and Open Internet",
+    "We believe companies should be able to compete to the very best of their abilities for the hearts and minds of consumers. And that consumers should have access to all the information they need to make better, more affordable choices for them and their families. Visit Time to Play Fair to learn more.",
+    "Creators Brought Their Podcasts to Life at Spotify’s Fan Experience in Brazil"
+   ],
+   "ratio": 0.03289473684210526,
+   "date_candidates": [
+    {
+     "field": "jsonld:dateModified",
+     "value": "2026-12-11T15:18:25+00:00",
+     "context": "JSON-LD"
+    },
+    {
+     "field": "jsonld:datePublished",
+     "value": "2024-09-12T18:37:47+00:00",
+     "context": "JSON-LD"
+    },
+    {
+     "field": "meta:article:modified_time",
+     "value": "2026-12-11T15:18:25+00:00",
+     "context": "HTML meta tag"
+    }
+   ]
   }
  ]
 }

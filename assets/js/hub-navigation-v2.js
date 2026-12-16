@@ -41,7 +41,7 @@ const R=[
 ['FORGE','HOME','Public Signal Cross-Seed','Self-contained public cross-seed build (R3-1).','lokivelli-hub/pages/public-signal.html','HTML'],
 ['FORGE','SYSTEMS','Warning Hub','Warning system, field manual, explorers, favorites.','lokivelli-hub/pages/warning-hub.html','APP'],
 ['FORGE','SYSTEMS','Industrial Dossiers','Warning plate, five dossier files, NDA clauses.','lokivelli-hub/pages/dossiers.html','APP'],
-['FORGE','SYSTEMS','Containment Gate','Termux key-gate demo. Preview only, no real auth.','lokivelli-hub/pages/containment-gate.html','APP'],
+['FORGE','SYSTEMS','Containment Gate','Public containment tab. Open access; local Termux auth is demonstration-only.','lokivelli-hub/pages/containment-gate.html','APP'],
 ['FORGE','VOICE','Smartass Mouth','Reply-voice guide with tagged examples.','lokivelli-hub/pages/smartass-mouth.html','APP']
 ];
 const norm=x=>x===''||x.endsWith('/')?x+'index.html':x;

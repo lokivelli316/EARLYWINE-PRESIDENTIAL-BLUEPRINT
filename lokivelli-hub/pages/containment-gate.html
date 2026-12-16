@@ -1599,6 +1599,146 @@ details>summary::-webkit-details-marker{
     display: inline;
   }
 }
+
+/* === 2026-12-16 MOBILE / TOUCH REPAIR ===
+   Keep visual assets readable instead of using them as a text carpet.
+   The normal <=900px rule is retained; coarse-pointer devices also get
+   the touch layout when their browser advertises a wider desktop viewport. */
+@media (max-width: 900px), (hover: none) and (pointer: coarse) {
+  html,
+  body,
+  #root {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: hidden;
+  }
+
+  body {
+    background: #080b0c;
+  }
+
+  header {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    padding: 12px !important;
+  }
+
+  header > div {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  header > div:last-child {
+    text-align: left !important;
+  }
+
+  main {
+    width: 100% !important;
+    max-width: none !important;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+
+  .hero-grid,
+  .stack {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* HERO: artwork gets its own lane; copy no longer sits on the image. */
+  .hero-grid > div:first-child {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    grid-template-rows: auto auto !important;
+    min-height: 0 !important;
+    height: auto !important;
+    overflow: hidden !important;
+    background: #080b0c !important;
+  }
+
+  .hero-grid > div:first-child > img {
+    position: relative !important;
+    inset: auto !important;
+    grid-row: 1 !important;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9;
+    object-fit: contain !important;
+    object-position: center !important;
+    background: #000 !important;
+  }
+
+  .hero-grid > div:first-child > div:nth-child(2) {
+    display: none !important;
+  }
+
+  .hero-grid > div:first-child > div:nth-child(3) {
+    position: relative !important;
+    grid-row: 2 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 14px !important;
+    justify-content: flex-start !important;
+    background: #0d1113 !important;
+    border-top: 2px solid #ffce17;
+  }
+
+  .hero-grid > div:first-child h1 {
+    font-size: clamp(30px, 10vw, 44px) !important;
+    line-height: 0.92 !important;
+    overflow-wrap: anywhere;
+  }
+
+  /* Gate state cards: stop five-column desktop density from surviving on touch. */
+  [role="status"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  [role="status"] > div:nth-child(4) {
+    grid-column: 1 / -1 !important;
+  }
+
+  /* Login row must stay vertical on touch even if a desktop viewport is advertised. */
+  #login-form > div:first-of-type {
+    flex-direction: column !important;
+  }
+
+  #login-form button[type="submit"] {
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 52px;
+  }
+
+  #login-form button[type="submit"] + button {
+    width: 100% !important;
+    min-height: 48px;
+  }
+
+  #login-form input,
+  #login-form button {
+    touch-action: manipulation;
+  }
+
+  /* Side plates / strips are production assets. Show the whole asset, do not crop text. */
+  .stack aside img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    background: #000 !important;
+  }
+
+  .stack aside figure img {
+    aspect-ratio: auto !important;
+  }
+
+  footer {
+    padding-bottom: max(12px, env(safe-area-inset-bottom));
+  }
+}
+
 </style>
 </head>
 <body>

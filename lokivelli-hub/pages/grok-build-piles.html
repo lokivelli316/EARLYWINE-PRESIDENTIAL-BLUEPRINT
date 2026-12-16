@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07100e">
+<title>Grok Build Piles · Finalization Ledger</title>
+<style>
+:root{
+  --bg:#07100e;--panel:#0f1916;--panel2:#14221d;--line:#29483d;
+  --ink:#effbf5;--dim:#9bb6aa;--green:#9df55c;--orange:#ff7a18;
+  --yellow:#ffd21c;--cyan:#38d9cb;--red:#ff4b3e;
+  --mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;
+  --sans:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{background:var(--bg);color:var(--ink)}
+body{margin:0;background:
+ radial-gradient(circle at 80% 0,#0d2a22 0,transparent 34rem),
+ linear-gradient(180deg,#07100e,#050908 80%);
+ font-family:var(--sans);min-height:100vh}
+a{color:var(--cyan)}
+.wrap{width:min(1120px,100%);margin:auto;padding:76px 18px 56px}
+.eyebrow{font:900 11px var(--mono);letter-spacing:.18em;color:var(--orange);text-transform:uppercase}
+h1{font:900 clamp(32px,7vw,72px)/.96 var(--sans);margin:10px 0 16px;letter-spacing:-.035em;max-width:900px}
+.lede{font-size:clamp(16px,2.7vw,22px);line-height:1.5;color:var(--dim);max-width:850px;margin:0 0 24px}
+.statusbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:26px 0}
+.status{border:1px solid var(--line);background:rgba(15,25,22,.92);padding:16px;border-radius:14px;min-height:108px}
+.status b{display:block;font:900 11px var(--mono);letter-spacing:.12em;margin-bottom:9px}
+.status strong{display:block;font-size:20px;line-height:1.1}
+.status small{display:block;color:var(--dim);margin-top:7px;line-height:1.35}
+.pending{border-color:#7b6410}.pending b{color:var(--yellow)}
+.known{border-color:#315f33}.known b{color:var(--green)}
+.boundary{border-color:#7b342d}.boundary b{color:var(--red)}
+section{margin-top:18px;border:1px solid var(--line);background:rgba(15,25,22,.86);border-radius:16px;overflow:hidden}
+section>header{padding:15px 18px;border-bottom:1px solid var(--line);background:#0b1412}
+section>header h2{margin:0;font:900 14px var(--mono);letter-spacing:.1em;color:var(--yellow)}
+.body{padding:18px}
+.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}
+.card{border:1px solid var(--line);background:var(--panel2);border-radius:12px;padding:15px;min-width:0}
+.card h3{margin:0 0 9px;font-size:17px}
+.card p{margin:0;color:var(--dim);line-height:1.55}
+.code{font:12px/1.6 var(--mono);overflow-wrap:anywhere;color:#d9f3e8}
+.flag{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;padding:6px 9px;margin:4px 5px 4px 0;font:800 10px var(--mono);letter-spacing:.08em}
+.flag.good{color:var(--green);border-color:#315f33}.flag.wait{color:var(--yellow);border-color:#7b6410}.flag.no{color:var(--red);border-color:#7b342d}
+ol{margin:0;padding-left:21px}.body li{margin:8px 0;color:var(--dim);line-height:1.48}.body li strong{color:var(--ink)}
+.receipt{display:grid;grid-template-columns:180px 1fr;gap:8px 16px;font:12px/1.55 var(--mono)}
+.receipt dt{color:var(--dim)}.receipt dd{margin:0;overflow-wrap:anywhere}
+footer{margin-top:22px;padding-top:18px;border-top:1px dashed var(--line);font:11px/1.6 var(--mono);color:var(--dim)}
+@media(max-width:720px){
+ .wrap{padding:74px 12px 42px}
+ .statusbar,.grid{grid-template-columns:1fr}
+ .status{min-height:0}
+ .receipt{grid-template-columns:1fr}
+ .receipt dt{margin-top:8px}
+ section>header,.body{padding:14px}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="eyebrow">Lokivelli // Forge · Public status surface</div>
+  <h1>Grok Build Piles<br>Finalization Ledger</h1>
+  <p class="lede">A public receipt for what exists, what is still missing, and what must not be mislabeled as complete. The recovered handoff is preserved. The complete piles required to finalize the Grok build are still pending.</p>
+
+  <div class="statusbar">
+    <div class="status known"><b>KNOWN</b><strong>Recovered handoff exists</strong><small>A recovery ZIP is preserved in Sol Memoria with checksum identity.</small></div>
+    <div class="status pending"><b>PENDING</b><strong>Complete build piles</strong><small>The operator is still waiting for the full pile set needed to finish the Grok build.</small></div>
+    <div class="status boundary"><b>NOT CLAIMED</b><strong>Build finalized</strong><small>No recovery artifact, partial pile, or status message may be promoted to final completion without the full inputs and verification.</small></div>
+  </div>
+
+  <section>
+    <header><h2>01 · CURRENT STATE</h2></header>
+    <div class="body grid">
+      <div class="card">
+        <h3>Recovered artifact</h3>
+        <p class="code">GROK_SOCIAL_SURFACE_HANDOFF_RECOVERED_2026-12-16__SHA256_5625a947158dca9e8d018a071d3b39b61d2cb40ded968ffb17c2f493a2c1651f.zip</p>
+        <p style="margin-top:10px">This is evidence of a recovered handoff package. It is <strong style="color:var(--ink)">not</strong> certification that the full Grok build piles were delivered.</p>
+      </div>
+      <div class="card">
+        <h3>Finalization gate</h3>
+        <span class="flag good">RECOVERY PRESERVED</span>
+        <span class="flag wait">COMPLETE PILES PENDING</span>
+        <span class="flag no">FINAL ≠ VERIFIED</span>
+        <p style="margin-top:10px">Finalization stays open until the complete intended pile set is present, inspectable, and independently verified against the build target.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <header><h2>02 · WHAT STILL HAS TO HAPPEN</h2></header>
+    <div class="body">
+      <ol>
+        <li><strong>Recover or deliver the complete pile set.</strong> Partial recovery does not satisfy the target.</li>
+        <li><strong>Inventory every pile.</strong> Filenames, sizes, hashes, source lineage, and intended role must be visible.</li>
+        <li><strong>Separate recovered originals from reconstructed replacements.</strong> Repackaged material must remain labeled as repackaged.</li>
+        <li><strong>Run the Grok build against the complete inputs.</strong> No “close enough” substitution.</li>
+        <li><strong>Verify the final artifact.</strong> Completion means build output plus evidence that the intended inputs were actually consumed and the expected surfaces exist.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <header><h2>03 · COMPLAINT / RELIABILITY CONTEXT</h2></header>
+    <div class="body grid">
+      <div class="card">
+        <h3>Why this tab exists</h3>
+        <p>During the December 16 session, repeated stalls and generic failure banners occurred while work involving handoff recovery and site repair was active. Those platform symptoms are recorded separately from the Grok pile state so one failure mode does not get used to explain another without evidence.</p>
+      </div>
+      <div class="card">
+        <h3>Evidence boundary</h3>
+        <p>Observed stalls, recovered files, GitHub commits, deployment receipts, and missing deliverables are separate facts. Root cause remains unassigned unless a source actually establishes it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <header><h2>04 · PUBLIC RECEIPT</h2></header>
+    <div class="body">
+      <dl class="receipt">
+        <dt>STATE</dt><dd>OPEN / WAITING ON COMPLETE GROK BUILD PILES</dd>
+        <dt>RECOVERED</dt><dd>One Grok social-surface handoff recovery ZIP identified in Sol Memoria</dd>
+        <dt>FINAL BUILD</dt><dd>NOT CERTIFIED COMPLETE</dd>
+        <dt>RULE</dt><dd>Underpromise. Overbuild. Fix forever. Complete means verified.</dd>
+        <dt>DATE</dt><dd>2026-12-16</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer>
+    This page is a status and accountability surface. It intentionally distinguishes KNOWN evidence, pending work, and claims that have not been verified.
+  </footer>
+</main>
+<script data-ew-hamburger-graft src="/EARLYWINE-PRESIDENTIAL-BLUEPRINT/assets/js/hamburger-everywhere.js" defer></script>
+</body>
+</html>

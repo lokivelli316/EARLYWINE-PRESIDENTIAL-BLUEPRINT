@@ -42,6 +42,7 @@ const R=[
 ['FORGE','SYSTEMS','Warning Hub','Warning system, field manual, explorers, favorites.','lokivelli-hub/pages/warning-hub.html','APP'],
 ['FORGE','SYSTEMS','Industrial Dossiers','Warning plate, five dossier files, NDA clauses.','lokivelli-hub/pages/dossiers.html','APP'],
 ['FORGE','SYSTEMS','Containment Gate','Public containment tab. Open access; local Termux auth is demonstration-only.','lokivelli-hub/pages/containment-gate.html','APP'],
+['FORGE','SYSTEMS','Grok Build Piles','Recovered handoff preserved; complete Grok build piles still pending finalization.','lokivelli-hub/pages/grok-build-piles.html','LIVE'],
 ['FORGE','VOICE','Smartass Mouth','Reply-voice guide with tagged examples.','lokivelli-hub/pages/smartass-mouth.html','APP']
 ];
 const norm=x=>x===''||x.endsWith('/')?x+'index.html':x;

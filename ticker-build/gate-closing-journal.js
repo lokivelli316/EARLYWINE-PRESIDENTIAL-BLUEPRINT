@@ -1,6 +1,6 @@
 /* GATE CLOSING — SEALED EVIDENCE JOURNAL (gc-journal/1)
- * GENERATED deterministically from the journal JSON. Last scraper row: FETCH-001635 @ 2026-12-17T07:26:05.185Z.
- * DO NOT EDIT BY HAND. Append via the engine (appendEvent). Hash chain: 78 events, head 813c8b283b65eb804ab43c6b40f257a54c737d37a2c04e54327c6150b3e5adc5
+ * GENERATED deterministically from the journal JSON. Last scraper row: FETCH-001671 @ 2026-12-17T17:10:43.324Z.
+ * DO NOT EDIT BY HAND. Append via the engine (appendEvent). Hash chain: 81 events, head 6ed0ce73b67d8e0be60f578bf318f12bac4cf47bd3670ef5432252de7ec1307e
  * Live feed twin: gate-closing-journal.json (same content; the board polls it).
  * Verify any event: sha256(canonical({prev: prev_hash, event: <event without content_hash/prev_hash>})) — see engine.eventHashInput.
  */
@@ -1084,6 +1084,42 @@ window.GC_JOURNAL = {
    "hash": "3ad565c2a8e462b411fa788a9e2bd46ff3e56538ed9b66ef4243632c3aba71a9",
    "snapshot": "snapshots/eu-ai-act-article-50/3ad565c2a8e462b411fa788a9e2bd46ff3e56538ed9b66ef4243632c3aba71a9.html",
    "note": "Automated capture. normalized_sha256 179838f4229abf4c3cda8e40b550ab309a6bbe6305f35871c5740fcef2b09dce · extractor gc-extract/1.0.0. Snapshot is in ticker-build/scraper/data/."
+  },
+  {
+   "id": "SRC-AUTO-FETCH-001659",
+   "type": "observed-url",
+   "title": "European Commission — Regulatory framework on AI — automated snapshot FETCH-001659",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+   "published": null,
+   "retrieved": "2026-12-17T17:08:54.874Z",
+   "retrieved_by": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+   "hash": "0b7ea8a186e5d0a56e8fe769d534f663a50ccecfd49335e45fc65135b57b95b2",
+   "snapshot": "snapshots/eu-regulatory-framework-ai/0b7ea8a186e5d0a56e8fe769d534f663a50ccecfd49335e45fc65135b57b95b2.html",
+   "note": "Automated capture. normalized_sha256 409b2c8f17be0c39ddf78e616c8fb220bfc1dbae3dd5ee6aac61838b2d169db6 · extractor gc-extract/1.1.0. Snapshot is in ticker-build/scraper/data/."
+  },
+  {
+   "id": "SRC-AUTO-FETCH-001670",
+   "type": "observed-url",
+   "title": "Spotify Newsroom — AI Persona badges (2026-08-11) — automated snapshot FETCH-001670",
+   "url": "https://newsroom.spotify.com/2026-08-11/ai-persona-badges-transparency/",
+   "published": null,
+   "retrieved": "2026-12-17T17:10:31.318Z",
+   "retrieved_by": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+   "hash": "a3871a778eec9fcb03b572b97c99542190c737f00a8bd60cfa7b6e4411ee032f",
+   "snapshot": "snapshots/spotify-ai-persona-20260811/a3871a778eec9fcb03b572b97c99542190c737f00a8bd60cfa7b6e4411ee032f.html",
+   "note": "Automated capture. normalized_sha256 0114a726f954ef7b07ca253d18db5999e43a8588f5525a2b95a4f24e7a0ac084 · extractor gc-extract/1.1.0. Snapshot is in ticker-build/scraper/data/."
+  },
+  {
+   "id": "SRC-AUTO-FETCH-001671",
+   "type": "observed-url",
+   "title": "Spotify Newsroom — One Year In: Human Artistry (2026-10-20) — automated snapshot FETCH-001671",
+   "url": "https://newsroom.spotify.com/2026-10-20/prioritizing-human-artistry/",
+   "published": null,
+   "retrieved": "2026-12-17T17:10:43.324Z",
+   "retrieved_by": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+   "hash": "b856b9441f9d93347f7d892d774eeaa50b80b901d460dd18baae2c73834997eb",
+   "snapshot": "snapshots/spotify-human-artistry-20261020/b856b9441f9d93347f7d892d774eeaa50b80b901d460dd18baae2c73834997eb.html",
+   "note": "Automated capture. normalized_sha256 b0a3cf5fc32fc3e251c9c8542851d7130f3dd434963c2e2e4b9c140a5216ee88 · extractor gc-extract/1.1.0. Snapshot is in ticker-build/scraper/data/."
   }
  ],
  "claims": [
@@ -4205,6 +4241,153 @@ window.GC_JOURNAL = {
    "seq": 78,
    "prev_hash": "a3e98dae6ce7de2fea83ef942c890983d7f6b58cc64a1c3d5a7661beec5776c2",
    "content_hash": "813c8b283b65eb804ab43c6b40f257a54c737d37a2c04e54327c6150b3e5adc5"
+  },
+  {
+   "event_id": "EVT-0079",
+   "kind": "observation",
+   "title": "AUTO: European Commission — Regulatory framework on AI changed (+0 / −156 lines)",
+   "entity_id": "ENT-EUAIACT",
+   "mechanism_id": "MECH-PROVENANCE",
+   "market": "Cross-cutting",
+   "date": null,
+   "date_precision": null,
+   "flags": [
+    "NEEDS_HUMAN_DATE",
+    "AUTO_SCRAPED"
+   ],
+   "observed_at": "2026-12-17T17:08:54.874Z",
+   "posted_at": "2026-12-17",
+   "direction": "open",
+   "source_refs": [
+    "SRC-AUTO-FETCH-001659"
+   ],
+   "counterevidence_refs": [],
+   "claim_refs": [],
+   "prediction_refs": [],
+   "fetch_id": "FETCH-001659",
+   "date_candidates": [
+    {
+     "field": "text:starting",
+     "value": "2 December 2027",
+     "context": "atic processes (e.g. AI solutions to prepare court rulings) ⏎ Starting on 2 December 2027, high-risk AI systems will be subject to strict obligations",
+     "kind": "document-date (NOT the event date)"
+    }
+   ],
+   "proposed_by": {
+    "actor": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+    "role": "model"
+   },
+   "audit_status": "PROPOSED",
+   "note": "Automated hash change on a watched source. This is NOT evidence of direction and carries no date: a human must read the snapshot, decide what (if anything) happened, and when. Dates found in the document are listed in date_candidates as DOCUMENT dates only.\n− Skip to main content\n− en\n− Select your language\n− Close\n− bg български\n− es español\n− cs čeština\n− da dansk",
+   "seq": 79,
+   "prev_hash": "813c8b283b65eb804ab43c6b40f257a54c737d37a2c04e54327c6150b3e5adc5",
+   "content_hash": "be728b0fcce8bc365f0e79bf79ec2cbaa90a912bf82b4931db56d6feb99a07df"
+  },
+  {
+   "event_id": "EVT-0080",
+   "kind": "observation",
+   "title": "AUTO: Spotify Newsroom — AI Persona badges (2026-08-11) changed (+0 / −2 lines)",
+   "entity_id": "ENT-SPOTIFY",
+   "mechanism_id": "MECH-IDENTITY",
+   "market": "Music",
+   "date": null,
+   "date_precision": null,
+   "flags": [
+    "NEEDS_HUMAN_DATE",
+    "AUTO_SCRAPED"
+   ],
+   "observed_at": "2026-12-17T17:10:31.318Z",
+   "posted_at": "2026-12-17",
+   "direction": "open",
+   "source_refs": [
+    "SRC-AUTO-FETCH-001670"
+   ],
+   "counterevidence_refs": [],
+   "claim_refs": [],
+   "prediction_refs": [],
+   "fetch_id": "FETCH-001670",
+   "date_candidates": [
+    {
+     "field": "jsonld:datePublished",
+     "value": "2026-08-11T13:00:51+00:00",
+     "context": "JSON-LD",
+     "kind": "document-date (NOT the event date)"
+    },
+    {
+     "field": "meta:article:published_time",
+     "value": "2026-08-11T13:00:51+00:00",
+     "context": "HTML meta tag",
+     "kind": "document-date (NOT the event date)"
+    }
+   ],
+   "proposed_by": {
+    "actor": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+    "role": "model"
+   },
+   "audit_status": "PROPOSED",
+   "note": "Automated hash change on a watched source. This is NOT evidence of direction and carries no date: a human must read the snapshot, decide what (if anything) happened, and when. Dates found in the document are listed in date_candidates as DOCUMENT dates only.\n− 2026 Wrapped\n− 2026 Wrapped",
+   "seq": 80,
+   "prev_hash": "be728b0fcce8bc365f0e79bf79ec2cbaa90a912bf82b4931db56d6feb99a07df",
+   "content_hash": "9a3b5e034df41c5a5bd8d68afdff20ebd896077bf15a1451abecacbb13657640"
+  },
+  {
+   "event_id": "EVT-0081",
+   "kind": "observation",
+   "title": "AUTO: Spotify Newsroom — One Year In: Human Artistry (2026-10-20) changed (+0 / −2 lines)",
+   "entity_id": "ENT-SPOTIFY",
+   "mechanism_id": "MECH-DISCOVERY",
+   "market": "Music",
+   "date": null,
+   "date_precision": null,
+   "flags": [
+    "NEEDS_HUMAN_DATE",
+    "AUTO_SCRAPED"
+   ],
+   "observed_at": "2026-12-17T17:10:43.324Z",
+   "posted_at": "2026-12-17",
+   "direction": "open",
+   "source_refs": [
+    "SRC-AUTO-FETCH-001671"
+   ],
+   "counterevidence_refs": [],
+   "claim_refs": [],
+   "prediction_refs": [],
+   "fetch_id": "FETCH-001671",
+   "date_candidates": [
+    {
+     "field": "jsonld:dateModified",
+     "value": "2026-11-18T17:19:49+00:00",
+     "context": "JSON-LD",
+     "kind": "document-date (NOT the event date)"
+    },
+    {
+     "field": "jsonld:datePublished",
+     "value": "2026-10-20T11:57:54+00:00",
+     "context": "JSON-LD",
+     "kind": "document-date (NOT the event date)"
+    },
+    {
+     "field": "meta:article:modified_time",
+     "value": "2026-11-18T17:19:49+00:00",
+     "context": "HTML meta tag",
+     "kind": "document-date (NOT the event date)"
+    },
+    {
+     "field": "meta:article:published_time",
+     "value": "2026-10-20T11:57:54+00:00",
+     "context": "HTML meta tag",
+     "kind": "document-date (NOT the event date)"
+    }
+   ],
+   "proposed_by": {
+    "actor": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+    "role": "model"
+   },
+   "audit_status": "PROPOSED",
+   "note": "Automated hash change on a watched source. This is NOT evidence of direction and carries no date: a human must read the snapshot, decide what (if anything) happened, and when. Dates found in the document are listed in date_candidates as DOCUMENT dates only.\n− 2026 Wrapped\n− 2026 Wrapped",
+   "seq": 81,
+   "prev_hash": "9a3b5e034df41c5a5bd8d68afdff20ebd896077bf15a1451abecacbb13657640",
+   "content_hash": "6ed0ce73b67d8e0be60f578bf318f12bac4cf47bd3670ef5432252de7ec1307e"
   }
  ]
 };

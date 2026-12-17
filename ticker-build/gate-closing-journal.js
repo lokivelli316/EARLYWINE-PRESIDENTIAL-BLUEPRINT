@@ -1,6 +1,6 @@
 /* GATE CLOSING — SEALED EVIDENCE JOURNAL (gc-journal/1)
- * GENERATED deterministically from the journal JSON. Last scraper row: FETCH-001572 @ 2026-12-15T14:44:34.048Z.
- * DO NOT EDIT BY HAND. Append via the engine (appendEvent). Hash chain: 77 events, head a3e98dae6ce7de2fea83ef942c890983d7f6b58cc64a1c3d5a7661beec5776c2
+ * GENERATED deterministically from the journal JSON. Last scraper row: FETCH-001635 @ 2026-12-17T07:26:05.185Z.
+ * DO NOT EDIT BY HAND. Append via the engine (appendEvent). Hash chain: 78 events, head 813c8b283b65eb804ab43c6b40f257a54c737d37a2c04e54327c6150b3e5adc5
  * Live feed twin: gate-closing-journal.json (same content; the board polls it).
  * Verify any event: sha256(canonical({prev: prev_hash, event: <event without content_hash/prev_hash>})) — see engine.eventHashInput.
  */
@@ -1072,6 +1072,18 @@ window.GC_JOURNAL = {
    "hash": "e788ce4e3c02a9de81cbd62a1368ac502074eb1a084e9d6b6ecd354e819e1c91",
    "snapshot": "snapshots/eu-ai-act-article-50/e788ce4e3c02a9de81cbd62a1368ac502074eb1a084e9d6b6ecd354e819e1c91.html",
    "note": "Automated capture. normalized_sha256 95d94d01547c171c1038a8abe91e0a8965fef931c380f8c569383298b4a2fea3 · extractor gc-extract/1.0.0. Snapshot is in ticker-build/scraper/data/."
+  },
+  {
+   "id": "SRC-AUTO-FETCH-001635",
+   "type": "observed-url",
+   "title": "EU AI Act Service Desk — Article 50 — automated snapshot FETCH-001635",
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+   "published": null,
+   "retrieved": "2026-12-17T07:26:05.185Z",
+   "retrieved_by": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+   "hash": "3ad565c2a8e462b411fa788a9e2bd46ff3e56538ed9b66ef4243632c3aba71a9",
+   "snapshot": "snapshots/eu-ai-act-article-50/3ad565c2a8e462b411fa788a9e2bd46ff3e56538ed9b66ef4243632c3aba71a9.html",
+   "note": "Automated capture. normalized_sha256 179838f4229abf4c3cda8e40b550ab309a6bbe6305f35871c5740fcef2b09dce · extractor gc-extract/1.0.0. Snapshot is in ticker-build/scraper/data/."
   }
  ],
  "claims": [
@@ -4159,6 +4171,40 @@ window.GC_JOURNAL = {
    "seq": 77,
    "prev_hash": "30b02524bb929dcb77991fca86c4d7daaee4134a978ae423c4fbf77078a2d000",
    "content_hash": "a3e98dae6ce7de2fea83ef942c890983d7f6b58cc64a1c3d5a7661beec5776c2"
+  },
+  {
+   "event_id": "EVT-0078",
+   "kind": "observation",
+   "title": "AUTO: EU AI Act Service Desk — Article 50 changed (+2 / −0 lines)",
+   "entity_id": "ENT-EUAIACT",
+   "mechanism_id": "MECH-PROVENANCE",
+   "market": "Cross-cutting",
+   "date": null,
+   "date_precision": null,
+   "flags": [
+    "NEEDS_HUMAN_DATE",
+    "AUTO_SCRAPED"
+   ],
+   "observed_at": "2026-12-17T07:26:05.185Z",
+   "posted_at": "2026-12-17",
+   "direction": "open",
+   "source_refs": [
+    "SRC-AUTO-FETCH-001635"
+   ],
+   "counterevidence_refs": [],
+   "claim_refs": [],
+   "prediction_refs": [],
+   "fetch_id": "FETCH-001635",
+   "date_candidates": [],
+   "proposed_by": {
+    "actor": "gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",
+    "role": "model"
+   },
+   "audit_status": "PROPOSED",
+   "note": "Automated hash change on a watched source. This is NOT evidence of direction and carries no date: a human must read the snapshot, decide what (if anything) happened, and when. Dates found in the document are listed in date_candidates as DOCUMENT dates only.\n+ This site is managed by:\n+ Directorate-General for Communications Networks, Content and Technology",
+   "seq": 78,
+   "prev_hash": "a3e98dae6ce7de2fea83ef942c890983d7f6b58cc64a1c3d5a7661beec5776c2",
+   "content_hash": "813c8b283b65eb804ab43c6b40f257a54c737d37a2c04e54327c6150b3e5adc5"
   }
  ]
 };

@@ -2134,6 +2134,32 @@
      "context": "HTML meta tag"
     }
    ]
+  },
+  {
+   "review_id": "REV-000076",
+   "fetch_id": "FETCH-001739",
+   "source_id": "zenodo-faq-ai-content",
+   "source_url": "https://support.zenodo.org/help/en-gb/2-content/141-what-content-is-not-suitable-for-zenodo",
+   "entity_id": "ENT-ZENODO",
+   "mechanism_id": "MECH-PUBLICATION",
+   "reason": "CHANGE_NEEDS_REVIEW",
+   "created_at": "2026-12-17T22:59:09.222Z",
+   "status": "OPEN",
+   "why": [
+    "warnings: NO_CLOSING_HTML_TAG"
+   ],
+   "added": [
+    "please contact us through our support form for explicit permission.",
+    "Published 17/12/2026 21:07"
+   ],
+   "removed": [
+    "please contact us on support for explicit permission.",
+    "Please contact us on our support line",
+    "if you are in doubt whether a specific use of Zenodo is within scope.",
+    "Published 27/04/2026 23:35"
+   ],
+   "ratio": 0.024193548387096774,
+   "date_candidates": []
   }
  ]
 }

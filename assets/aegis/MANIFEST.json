@@ -33,8 +33,8 @@
    "sha256": "3a7c4016d18f1dec97070675b6da745d29a8424b2122958cc47219919067b152"
   },
   "plates/plates.json": {
-   "bytes": 211,
-   "sha256": "ac559465af68b44f79b06b237d4e5faff4e44777a81a5e5482eb9bc1ff1bebb1"
+   "bytes": 3814,
+   "sha256": "250f819990f25754a04d2f05bd5cab617d2b92bc7c219e14b4ac60c417550a70"
   },
   "systems/01.html": {
    "bytes": 118572,
@@ -149,5 +149,14 @@
    "sha256": "44b5b237dd56f9de96296609a5cb6e068df95e74824abf507a6ccc3fa14fec5c"
   }
  },
- "note": "SHA-256 of every file published under assets/aegis. Systems, explorers and workstation are unmodified copies from the operator packages."
+ "note": "SHA-256 of every file published under assets/aegis. Systems, explorers and workstation are unmodified copies from the operator packages.",
+ "external_plate_sources": {
+  "provider": "Higgsfield",
+  "count": 11,
+  "scope": [
+   "Smart Roads",
+   "Underground Data Centers"
+  ],
+  "note": "Remote source URLs and Higgsfield generation IDs are recorded in plates/plates.json. Household and other AEGIS image families are intentionally excluded."
+ }
 }

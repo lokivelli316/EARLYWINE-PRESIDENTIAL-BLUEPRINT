@@ -1,10 +1,87 @@
 [
- {
-  "file": "leg-01-original-eight-view-regeneration-pack-01.webp",
-  "title": "Canonical stack and L0 opacity layer, master cutaway",
-  "system": "02",
-  "state": "TEST RENDER",
-  "w": 2688,
-  "h": 1520
- }
+  {
+    "file": "leg-01-original-eight-view-regeneration-pack-01.webp",
+    "title": "Canonical stack and L0 opacity layer, master cutaway",
+    "system": "02",
+    "state": "TEST RENDER",
+    "w": 2688,
+    "h": 1520
+  },
+  {
+    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Kw0oH67ErFjtg8oa4DyFJ7t2en/hf_20261205_135045_7e08240c-ff79-483f-a699-961ae97bd3f0.png",
+    "title": "Smart Roads — system paths",
+    "system": "02",
+    "state": "HIGGSFIELD RENDER",
+    "generation": "7e08240c-ff79-483f-a699-961ae97bd3f0"
+  },
+  {
+    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Kw0oH67ErFjtg8oa4DyFJ7t2en/hf_20261205_132926_fe1bd65d-2a08-4e8e-a647-719228eeb912.png",
+    "title": "Smart Roads — optical and mounting details",
+    "system": "02",
+    "state": "HIGGSFIELD RENDER",
+    "generation": "fe1bd65d-2a08-4e8e-a647-719228eeb912"
+  },
+  {
+    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Kw0oH67ErFjtg8oa4DyFJ7t2en/hf_20261205_132211_e6552dbc-65f2-42ac-9b1e-dbc6491c85f7.png",
+    "title": "Smart Roads — canonical 17 elements, individually exploded",
+    "system": "02",
+    "state": "HIGGSFIELD RENDER",
+    "generation": "e6552dbc-65f2-42ac-9b1e-dbc6491c85f7"
+  },
+  {
+    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Kw0oH67ErFjtg8oa4DyFJ7t2en/hf_20261205_130739_b404888d-ae57-45fe-9a96-afa091955c6d.png",
+    "title": "Smart Roads — 17-element lattice, lane-scaled road",
+    "system": "02",
+    "state": "HIGGSFIELD RENDER",
+    "generation": "b404888d-ae57-45fe-9a96-afa091955c6d"
+  },
+  {
+    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Kw0oH67ErFjtg8oa4DyFJ7t2en/hf_20261205_123321_47cb8364-d9df-42b3-82a4-8267f407c546.png",
+    "title": "Smart Roads — piezo layer and predictive maintenance loop",
+    "system": "02",
+    "state": "HIGGSFIELD RENDER",
+    "generation": "47cb8364-d9df-42b3-82a4-8267f407c546"
+  },
+  {
+    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Kw0oH67ErFjtg8oa4DyFJ7t2en/hf_20261205_122629_832e03d7-3c3a-4f03-8a2b-fcb6d6d7ed78.png",
+    "title": "Smart Roads — opacity layer, fail-to-opaque degradation",
+    "system": "02",
+    "state": "HIGGSFIELD RENDER",
+    "generation": "832e03d7-3c3a-4f03-8a2b-fcb6d6d7ed78"
+  },
+  {
+    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Kw0oH67ErFjtg8oa4DyFJ7t2en/hf_20261205_135711_e9eca65b-2abb-427e-868a-85bd5ed2473e.png",
+    "title": "Underground Data Centers — hardened vaults",
+    "system": "03",
+    "state": "HIGGSFIELD RENDER",
+    "generation": "e9eca65b-2abb-427e-868a-85bd5ed2473e"
+  },
+  {
+    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Kw0oH67ErFjtg8oa4DyFJ7t2en/hf_20261205_193211_c0bd29ca-1755-4872-970a-af8300f12541.png",
+    "title": "Data Centers — underground AI hall",
+    "system": "03",
+    "state": "HIGGSFIELD RENDER",
+    "generation": "c0bd29ca-1755-4872-970a-af8300f12541"
+  },
+  {
+    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Kw0oH67ErFjtg8oa4DyFJ7t2en/hf_20261205_193928_61861734-3d76-46e0-b1d3-a400ea097325.png",
+    "title": "Data Centers — sealed row loop",
+    "system": "03",
+    "state": "HIGGSFIELD RENDER",
+    "generation": "61861734-3d76-46e0-b1d3-a400ea097325"
+  },
+  {
+    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Kw0oH67ErFjtg8oa4DyFJ7t2en/hf_20261205_194541_786e74e2-3980-4524-aeb7-5484f02aca55.png",
+    "title": "Data Centers — rack cooling hardware",
+    "system": "03",
+    "state": "HIGGSFIELD RENDER",
+    "generation": "786e74e2-3980-4524-aeb7-5484f02aca55"
+  },
+  {
+    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Kw0oH67ErFjtg8oa4DyFJ7t2en/hf_20261205_195253_e5edbe20-1dce-4818-a756-abaa9fcf4e6f.png",
+    "title": "Data Centers — segment options and earth sync",
+    "system": "03",
+    "state": "HIGGSFIELD RENDER",
+    "generation": "e5edbe20-1dce-4818-a756-abaa9fcf4e6f"
+  }
 ]

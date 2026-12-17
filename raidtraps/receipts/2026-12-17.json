@@ -1,0 +1,90 @@
+{
+ "run_id": "raidspray-20261217-navtile-aegis",
+ "source_access_decision": {
+  "decision": "granted",
+  "basis": "full clone plus operator packages"
+ },
+ "scope": {
+  "included": [
+   "navigation on 23 routes and the Forge hub",
+   "Containment Gate, Dossiers, Warning Hub layout",
+   "AEGIS Explorer tab",
+   "Gate Closing scraper"
+  ],
+  "excluded": [
+   {
+    "surface": "perfect-storm-build and assets/perfect-storm files",
+    "reason": "frozen; only the shared navigation loads there"
+   },
+   {
+    "surface": "inside the preserved AEGIS builds",
+    "reason": "unmodified copies"
+   },
+   {
+    "surface": "Higgsfield image checklist",
+    "reason": "operator deferred it"
+   }
+  ],
+  "sample_mode": false
+ },
+ "phases": [
+  {
+   "phase": "scope to inventory",
+   "result": "done; intent taken from the operator's message and 375cc6d"
+  },
+  {
+   "phase": "requirement diff",
+   "result": "all requested items mapped; nothing open"
+  },
+  {
+   "phase": "static",
+   "result": "done"
+  },
+  {
+   "phase": "primary",
+   "result": "local Chrome: art_lanes 23 routes x 5 widths, nav_tile 47/47, aegis_explorer 74/74, scraper e2e 32"
+  },
+  {
+   "phase": "second path",
+   "result": "deployed site opened in a separate cloud browser at 768px (gate, AEGIS system 04 with flood); GitHub Actions run 50109589976 fetched 21 of 21 sources"
+  },
+  {
+   "phase": "negative, boundary, failure injection",
+   "result": "bad links, corrupt settings, blocked storage, unreachable system file, edited ledger rows, spent API quota"
+  },
+  {
+   "phase": "bugs",
+   "result": "7 found, 7 fixed, recorded as TRAP-0001 to TRAP-0007"
+  },
+  {
+   "phase": "retest and regression",
+   "result": "green after the last edit to each file"
+  }
+ ],
+ "not_verified": [
+  "the operator's own phone",
+  "the second run of the scraper with pipeline v3 on live sources (covered by e2e and full replay)"
+ ],
+ "terminal_state": "PASS",
+ "evidence_sha256": {
+  "assets/js/hub-navigation-v2.js": "1017d4ff707c3df0b00fb71ab6d38ac3982ce28f7b46e557e2f578775d269d9f",
+  "assets/js/hamburger-everywhere.js": "fd0a054f1b642756581bb33fd70996a0329020b258004a2587ac96ea01dd14ff",
+  "assets/js/reader-display.js": "f49f4ae532d30c8dd70bf8aa41c3d6e7101c3050f24f00815cc2d0fe79cb1ff7",
+  "assets/js/data-registry.js": "b359b98c2cea40ec2f320652f0e8f4a37eb4bbc73de543d9c04a189c52219a0b",
+  "aegis-explorer/index.html": "1c94e31aa7defd75791ac95d46a3177c9f1d0836e2d52cdadbc463415fe8e89e",
+  "assets/aegis/MANIFEST.json": "1cb33e3019ff270b7003387f704ebded00d9f0da3c738f7ab78ba8a85dff987c",
+  "lokivelli-hub/pages/containment-gate.html": "4e795081af9ab33117b32aa534ef0fd3f7cdb3a9b5d9e11ad0d6f7336f00076e",
+  "lokivelli-hub/pages/dossiers.html": "618f27ae02210bf9bd1ccdf09ae2d6ff82f63ae05f0850373f72708356cc655d",
+  "lokivelli-hub/pages/warning-hub.html": "1fcb89c24e6368d59f44b250b69d78d98552269f975eb769fb34f5ebca360b7e",
+  "ticker-build/scraper/lib.js": "2d0d68225c95b5eade98d5243f3c4535fb16e5820b172b81499fa6497fd02aa5",
+  "ticker-build/scraper/run.js": "3110cdc949bc3800899cbc90134873b490d9dc10321762667de56919890e580d",
+  "ticker-build/scraper/review.js": "caec241d323ce64d210f9cb5cba9c8541aa86578a43a58cdb7704baf20e6a11c",
+  "ticker-build/scraper/sources.json": "a1397712702c218effb0156652740ad6dab2636c58293e4deb666e8287c9807b",
+  "ticker-build/scraper/test/e2e.sh": "56e75d5a228a74798c4ed1bdcf49da627e387b66480c05df5792569b0bac8a3e",
+  "raidtraps/checks/art_lanes.py": "646b220ce0bcd600f47513c76812dc73e933f5e7dc03b91d795148f9ff97d5a2",
+  "raidtraps/checks/nav_tile.py": "313faa4f4721520c3f4ba857d5031bf9c266c323c4c6dbe57e42f253a9c89cae",
+  "raidtraps/checks/aegis_explorer.py": "01f242aef2bd2f893f158dffd4f3abfce6d02642b6262a26db79ebe0a51e6bb6"
+ },
+ "base_commit": "0a577ce",
+ "receipt_hash": "71ea5928303df21a3fa127bf663d60f4f1ea2808fbe44ab1713bea2c82772e55"
+}

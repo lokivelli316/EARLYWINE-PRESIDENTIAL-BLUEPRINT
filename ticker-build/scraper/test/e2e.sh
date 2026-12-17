@@ -86,6 +86,10 @@ node "$SCR/replay.js" --wipe-test >/dev/null && pass "restored state replays cle
 echo "== config edits never rewrite history; noise filters work"
 node -e 'const fs=require("fs"),p=process.argv[1],c=JSON.parse(fs.readFileSync(p));const s=c.sources.find(x=>x.id==="t-policy");s.keep_lines=["zzz-nothing-matches"];fs.writeFileSync(p,JSON.stringify(c))' "$GC_SOURCES"
 node "$SCR/replay.js" --wipe-test >/dev/null && pass "adding keep_lines later leaves old rows replaying exactly" || failx "keep_lines leaked into old rows"
+N0=$(node -e 'console.log(require(process.argv[1]).events.length)' "$T/j/gate-closing-journal.json"); snap; node "$SCR/run.js" >/dev/null; guard
+N1=$(node -e 'console.log(require(process.argv[1]).events.length)' "$T/j/gate-closing-journal.json")
+[ "$(row t-policy change)" = REFILTERED ] && [ "$(row t-policy route)" = NONE ] && [ "$N0" = "$N1" ] && pass "a filter edit is not reported as a change" || failx "filter edit reported as change: $(row t-policy change)"
+node "$SCR/replay.js" --wipe-test >/dev/null && pass "refiltered row replays exactly" || failx "refiltered replay"
 node -e 'const L=require(process.argv[1]);const b=o=>Buffer.from(JSON.stringify(o));const f={json:{fields:["id"],sort:true}};
 if(L.normalize("json",b([{id:"b"},{id:"a"}]),f).text!==L.normalize("json",b([{id:"a"},{id:"b"}]),f).text)process.exit(1);
 if(L.normalize("json",b([{id:"b"},{id:"a"}]),{json:{fields:["id"]}}).text!=="id=b\nid=a")process.exit(2);

@@ -17,7 +17,8 @@ const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const E = require('../gate-closing-engine.js');
 
 const EXTRACTOR_VERSION = 'gc-extract/1.1.0'; // 1.1.0 adds opt-in json.sort and keep_lines. Both live in the row's source_cfg, so rows written under 1.0.0 replay byte-for-byte.
-const PIPELINE_VERSION = 2; // v2: hash change with zero added/removed lines (reorder only) → review, not board. Rows without pipeline_version replay under v1 rules.
+const PIPELINE_VERSION = 3; // v3: when a source's filters change, the previous raw page is re-read with the new filters first, so a settings edit is never reported as a change.
+// v2: hash change with zero added/removed lines (reorder only) → review, not board. Rows without pipeline_version replay under v1 rules.
 const SCRAPER_ACTOR = 'gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)';
 const AUTO_AUDIT_STATUS = 'PROPOSED'; // constant on purpose. See boundary 1.
 const BAD_HEALTH_NOT_DARK = new Set(['ROBOTS_DISALLOWED', 'RATE_LIMITED']); // config/politeness problems, not a vanishing source
@@ -292,7 +293,11 @@ function applyRow(S, row, ctx) {
       const re = robotsVerdict(S.robots[new URL(row.url).host], row.user_agent || ctx.userAgent, row.url);
       if (re.allowed !== robots.allowed) throw new Error(row.fetch_id + ': robots verdict does not reproduce from the stored robots.txt snapshot');
     }
-    const prevGoodText = ss.last_good ? readSnapshot(P, ss.last_good.norm_path).toString('utf8') : null;
+    let prevGoodText = ss.last_good ? readSnapshot(P, ss.last_good.norm_path).toString('utf8') : null;
+    const filterSig = canonical([cfg.region || null, cfg.ignore_lines || null, cfg.keep_lines || null, cfg.json || null]);
+    const refiltered = !!((row.pipeline_version || 1) >= 3 && ss.last_good && ss.last_good.raw_path && ss.last_good.filter_sig !== filterSig);
+    let prevSha = ss.last_good && ss.last_good.norm_sha, prevDates = ss.last_good && ss.last_good.date_sig;
+    if (refiltered) { const pn = normalize(cfg.kind, readSnapshot(P, ss.last_good.raw_path), cfg); prevGoodText = pn.text; prevSha = sha256(pn.text); prevDates = canonical((pn.date_fields || []).map(d => [d.field, d.value])); }
     const cl = classify({ ...row, robots }, norm, rawStr, S.probes[new URL(row.url).host], prevGoodText);
     out.health = cl.health; out.warnings = cl.warnings;
     ss.last_health = cl.health; ss.last_fetch_id = row.fetch_id;
@@ -308,9 +313,9 @@ function applyRow(S, row, ctx) {
       const normPath = row.normalized_snapshot_path;
       const dsig = canonical((norm.date_fields || []).map(d => [d.field, d.value]));
       if (!ss.last_good) { out.change = 'BASELINE'; }
-      else if (ss.last_good.norm_sha === row.normalized_sha256) {
-        if (ss.last_good.date_sig !== dsig) { out.change = 'DATE_FIELD_CHANGED'; out.review_id = openReview(S, row, cfg, 'DATE_FIELD_CHANGED_ONLY', { before: JSON.parse(ss.last_good.date_sig), after: (norm.date_fields || []).map(d => [d.field, d.value]), date_candidates: norm.date_fields, note: 'Text unchanged; a document date moved. Document date ≠ event date.' }); out.route = 'REVIEW'; }
-        else out.change = 'UNCHANGED';
+      else if (prevSha === row.normalized_sha256) {
+        if (prevDates !== dsig) { out.change = 'DATE_FIELD_CHANGED'; out.review_id = openReview(S, row, cfg, 'DATE_FIELD_CHANGED_ONLY', { before: JSON.parse(prevDates), after: (norm.date_fields || []).map(d => [d.field, d.value]), date_candidates: norm.date_fields, note: 'Text unchanged; a document date moved. Document date ≠ event date.' }); out.route = 'REVIEW'; }
+        else out.change = refiltered ? 'REFILTERED' : 'UNCHANGED';
       } else {
         out.change = 'CHANGED';
         const diff = lineDiff(prevGoodText, norm.text);
@@ -327,7 +332,7 @@ function applyRow(S, row, ctx) {
         else { out.event_id = buildAutoEvent(S, cfg, row, diff, norm.date_fields || [], null); out.route = 'EVENT'; }
       }
       ss.recent_changes = [...ss.recent_changes, out.change === 'CHANGED'].slice(-config.flap_window);
-      ss.last_good = { norm_sha: row.normalized_sha256, norm_path: normPath, date_sig: dsig, length: norm.text.length };
+      ss.last_good = { norm_sha: row.normalized_sha256, norm_path: normPath, date_sig: dsig, length: norm.text.length, raw_path: row.raw_snapshot_path, filter_sig: filterSig };
     }
   } else if (row.type === 'REVIEW_RESOLUTION') {
     const item = S.review.find(r => r.review_id === row.review_id); if (!item) throw new Error(row.fetch_id + ': unknown review ' + row.review_id);

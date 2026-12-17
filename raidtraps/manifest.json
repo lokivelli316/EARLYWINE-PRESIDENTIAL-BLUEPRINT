@@ -68,6 +68,17 @@
     "aegis-explorer/index.html"
    ],
    "regression_added": "raidtraps/checks/aegis_explorer.py"
+  },
+  {
+   "trap_id": "TRAP-0007",
+   "title": "Filter edit reported as a change to the source",
+   "bug_family": "migration",
+   "state": "RESOLVED",
+   "severity": "medium",
+   "affected_components": [
+    "ticker-build/scraper/lib.js"
+   ],
+   "regression_added": "ticker-build/scraper/test/e2e.sh (a filter edit is not reported as a change)"
   }
  ]
 }

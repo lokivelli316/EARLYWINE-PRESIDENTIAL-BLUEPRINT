@@ -23,3 +23,7 @@
 {"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "fix_recorded", "trap_id": "TRAP-0006"}
 {"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "regression_added", "trap_id": "TRAP-0006", "path": "raidtraps/checks/aegis_explorer.py"}
 {"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "false_positive_classified", "trap_id": "TRAP-0003"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-live", "kind": "dedup_decision", "trap_id": "TRAP-0007", "note": "related to TRAP-0004, different root cause"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-live", "kind": "trap_created", "trap_id": "TRAP-0007", "note": null}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-live", "kind": "fix_recorded", "trap_id": "TRAP-0007", "note": null}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-live", "kind": "regression_added", "trap_id": "TRAP-0007", "note": null}

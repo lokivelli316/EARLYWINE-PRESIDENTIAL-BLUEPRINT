@@ -1,0 +1,51 @@
+{
+ "trap_id": "TRAP-0007",
+ "title": "Filter edit reported as a change to the source",
+ "bug_family": "migration",
+ "root_cause": "New text was compared with the previous text read under the old filters.",
+ "affected_components": [
+  "ticker-build/scraper/lib.js"
+ ],
+ "severity": "medium",
+ "impact": "Three false PROPOSED entries on an append-only board.",
+ "origin": "raidspray-20261217-live",
+ "reproduction": "Change region, ignore_lines, keep_lines or json on a source with history, then run.",
+ "expected": "A settings edit writes nothing to the board.",
+ "observed": "Run 50109589976 wrote three PROPOSED AUTO events (EU AI framework, two Spotify pages) caused only by the 2026-12-17 filter edits.",
+ "evidence": [
+  "ticker-build/scraper/test/e2e.sh (a filter edit is not reported as a change)",
+  "workflow run 50109589976"
+ ],
+ "provenance": "DETERMINISTICALLY_VERIFIED",
+ "source_locations": [
+  "lib.js applyRow refiltered branch"
+ ],
+ "shared_mechanism": "Comparing values produced under different rules.",
+ "likely_sibling_locations": [],
+ "bug_hop_search_history": [
+  "date-only comparison uses the re-read page too"
+ ],
+ "fix_history": [
+  {
+   "run_id": "raidspray-20261217-live",
+   "date": "2026-12-17",
+   "fix": "The previous raw page is re-read with the new filters before comparing. A real change made at the same time is still caught."
+  }
+ ],
+ "original_failure_retest": "pass",
+ "neighbor_retest": "pass",
+ "regression_added": "ticker-build/scraper/test/e2e.sh (a filter edit is not reported as a change)",
+ "false_positive_history": [],
+ "last_verified_version": "2026-12-17",
+ "last_verified_commit": "commit that adds this file",
+ "run_ids": [
+  "raidspray-20261217-live"
+ ],
+ "created_at": "2026-12-17",
+ "updated_at": "2026-12-17",
+ "uncertainty": "The three entries remain on the board until Rob rejects them.",
+ "state": "RESOLVED",
+ "related": [
+  "TRAP-0004"
+ ]
+}

@@ -12,16 +12,17 @@
    "id": "spotify-newsroom-home", "name": "Spotify Newsroom (front page)", "url": "https://newsroom.spotify.com/", "kind": "html",
    "entity_id": "ENT-SPOTIFY", "mechanism_id": null, "market": "Music", "route_changes": "review", "enabled": true,
    "tos": { "status": "CLEARED", "checked_at": "2026-10-30", "basis": "Rob cleared Spotify newsroom. robots.txt (2026-10-30): User-agent: * / Disallow: */feed/ — so the RSS feed is OFF-LIMITS and the HTML front page is used instead." },
-   "note": "Broad page: every new post changes it. Changes go to the review queue, not the board."
+   "keep_lines": ["\\b(AI|API|ban|bans|banned|fee|fees|rights|terms|policy|policies|rules?)\\b", "artificial|generative|synthetic|deepfake|voice clon|impersonat|\\bpersonas?\\b|\\bspam|fraud|royalt|payout|moneti[sz]|eligib|threshold|licens|copyright|takedown|remov(al|ing)|verif(y|ied|ication)|label|disclos|protect|distribut|pric(e|ing)|developer|transparen"],
+   "note": "Broad page. Since 2026-12-17 only headlines about AI, rights, money, rules or distribution count as a change (25 of 72 open reviews were playlist and Wrapped posts). Changes still go to the review queue, not the board."
   },
   {
    "id": "spotify-ai-persona-20260811", "name": "Spotify Newsroom — AI Persona badges (2026-08-11)", "url": "https://newsroom.spotify.com/2026-08-11/ai-persona-badges-transparency/", "kind": "html",
-   "entity_id": "ENT-SPOTIFY", "mechanism_id": "MECH-IDENTITY", "market": "Music", "enabled": true,
+   "entity_id": "ENT-SPOTIFY", "mechanism_id": "MECH-IDENTITY", "market": "Music", "enabled": true, "ignore_lines": ["^20\\d\\d Wrapped$"],
    "tos": { "status": "CLEARED", "checked_at": "2026-10-30", "basis": "as spotify-newsroom-home" }
   },
   {
    "id": "spotify-human-artistry-20261020", "name": "Spotify Newsroom — One Year In: Human Artistry (2026-10-20)", "url": "https://newsroom.spotify.com/2026-10-20/prioritizing-human-artistry/", "kind": "html",
-   "entity_id": "ENT-SPOTIFY", "mechanism_id": "MECH-DISCOVERY", "market": "Music", "enabled": true,
+   "entity_id": "ENT-SPOTIFY", "mechanism_id": "MECH-DISCOVERY", "market": "Music", "enabled": true, "ignore_lines": ["^20\\d\\d Wrapped$"],
    "tos": { "status": "CLEARED", "checked_at": "2026-10-30", "basis": "as spotify-newsroom-home" }
   },
   {
@@ -57,19 +58,242 @@
   },
   {
    "id": "hf-stabilityai-stable-audio", "name": "Hugging Face API — stabilityai stable-audio models (availability)", "url": "https://huggingface.co/api/models?author=stabilityai&search=stable-audio&full=true", "kind": "json",
-   "json": { "fields": ["id", "private", "gated", "disabled", "sha", "lastModified"] },
+   "json": { "fields": ["id", "private", "gated", "disabled", "sha", "lastModified"], "sort": true },
    "entity_id": "ENT-STABILITY", "mechanism_id": "MECH-DISTRIBUTION", "market": "Music", "enabled": true,
    "tos": { "status": "CLEARED", "checked_at": "2026-10-30", "basis": "Official Hugging Face API. huggingface.co robots.txt (2026-10-30): User-agent: * / Allow: /. HF terms contain no clause on automated access. Tracks whether weights stay public, ungated, enabled — the EVT-0010 durability question." }
   },
   {
    "id": "eu-ai-act-article-50", "name": "EU AI Act Service Desk — Article 50", "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50", "kind": "html",
-   "entity_id": "ENT-EUAIACT", "mechanism_id": "MECH-PROVENANCE", "market": "Cross-cutting", "enabled": true,
+   "entity_id": "ENT-EUAIACT", "mechanism_id": "MECH-PROVENANCE", "market": "Cross-cutting", "enabled": true, "region": { "start": "About this text:", "end": "Relevant recitals" },
    "tos": { "status": "CLEARED", "checked_at": "2026-10-30", "basis": "European Commission content; Commission reuse policy (Decision 2011/833/EU) permits reuse. robots.txt honored at runtime." }
   },
   {
    "id": "eu-regulatory-framework-ai", "name": "European Commission — Regulatory framework on AI", "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai", "kind": "html",
-   "entity_id": "ENT-EUAIACT", "mechanism_id": "MECH-PROVENANCE", "market": "Cross-cutting", "enabled": true,
+   "entity_id": "ENT-EUAIACT", "mechanism_id": "MECH-PROVENANCE", "market": "Cross-cutting", "enabled": true, "region": { "start": "The AI Act is the first-ever legal framework on AI", "end": "DigitalEU on Mastodon" },
    "tos": { "status": "CLEARED", "checked_at": "2026-10-30", "basis": "As above. digital-strategy.ec.europa.eu robots.txt (2026-10-30) disallows PDFs and any URL with a query string — this clean page URL is allowed." }
+  },
+
+  {
+   "id": "ota-stability-terms",
+   "name": "Open Terms Archive — Stability AI terms",
+   "url": "https://api.github.com/repos/OpenTermsArchive/genai-versions/commits?path=Stability%20AI&per_page=20",
+   "kind": "json",
+   "json": {
+    "fields": [
+     "sha",
+     "commit.committer.date",
+     "commit.message|firstline",
+     "html_url"
+    ]
+   },
+   "entity_id": "ENT-STABILITY",
+   "mechanism_id": "MECH-LICENSING",
+   "market": "Music",
+   "route_changes": "review",
+   "enabled": true,
+   "tos": {
+    "status": "CLEARED",
+    "checked_at": "2026-12-17",
+    "basis": "Open Terms Archive (genai-versions), a public open-data record of every version of these terms (ODC-BY 1.0), read through the GitHub REST API as arxiv-docs-commits is. The company's own site is never fetched."
+   },
+   "note": "Each new line is one recorded version; html_url opens the exact wording diff. Some versions are boilerplate, so a human reads the diff before it means anything."
+  },
+  {
+   "id": "ota-spotify-monetisation",
+   "name": "Open Terms Archive — Spotify content monetisation policy",
+   "url": "https://api.github.com/repos/OpenTermsArchive/pga-versions/commits?path=Spotify%2FContent%20Monetisation%20Policy.md&per_page=20",
+   "kind": "json",
+   "json": {
+    "fields": [
+     "sha",
+     "commit.committer.date",
+     "commit.message|firstline",
+     "html_url"
+    ]
+   },
+   "entity_id": "ENT-SPOTIFY",
+   "mechanism_id": "MECH-MONETIZATION",
+   "market": "Music",
+   "route_changes": "review",
+   "enabled": true,
+   "tos": {
+    "status": "CLEARED",
+    "checked_at": "2026-12-17",
+    "basis": "Open Terms Archive (pga-versions), a public open-data record of every version of these terms (ODC-BY 1.0), read through the GitHub REST API as arxiv-docs-commits is. The company's own site is never fetched."
+   },
+   "note": "Each new line is one recorded version; html_url opens the exact wording diff. Some versions are boilerplate, so a human reads the diff before it means anything."
+  },
+  {
+   "id": "ota-spotify-terms",
+   "name": "Open Terms Archive — Spotify terms of service",
+   "url": "https://api.github.com/repos/OpenTermsArchive/pga-versions/commits?path=Spotify%2FTerms%20of%20Service.md&per_page=20",
+   "kind": "json",
+   "json": {
+    "fields": [
+     "sha",
+     "commit.committer.date",
+     "commit.message|firstline",
+     "html_url"
+    ]
+   },
+   "entity_id": "ENT-SPOTIFY",
+   "mechanism_id": "MECH-LICENSING",
+   "market": "Music",
+   "route_changes": "review",
+   "enabled": true,
+   "tos": {
+    "status": "CLEARED",
+    "checked_at": "2026-12-17",
+    "basis": "Open Terms Archive (pga-versions), a public open-data record of every version of these terms (ODC-BY 1.0), read through the GitHub REST API as arxiv-docs-commits is. The company's own site is never fetched."
+   },
+   "note": "Each new line is one recorded version; html_url opens the exact wording diff. Some versions are boilerplate, so a human reads the diff before it means anything."
+  },
+  {
+   "id": "ota-spotify-community",
+   "name": "Open Terms Archive — Spotify community guidelines",
+   "url": "https://api.github.com/repos/OpenTermsArchive/pga-versions/commits?path=Spotify%2FCommunity%20Guidelines.md&per_page=20",
+   "kind": "json",
+   "json": {
+    "fields": [
+     "sha",
+     "commit.committer.date",
+     "commit.message|firstline",
+     "html_url"
+    ]
+   },
+   "entity_id": "ENT-SPOTIFY",
+   "mechanism_id": "MECH-MODERATION",
+   "market": "Music",
+   "route_changes": "review",
+   "enabled": true,
+   "tos": {
+    "status": "CLEARED",
+    "checked_at": "2026-12-17",
+    "basis": "Open Terms Archive (pga-versions), a public open-data record of every version of these terms (ODC-BY 1.0), read through the GitHub REST API as arxiv-docs-commits is. The company's own site is never fetched."
+   },
+   "note": "Each new line is one recorded version; html_url opens the exact wording diff. Some versions are boilerplate, so a human reads the diff before it means anything."
+  },
+  {
+   "id": "ota-youtube-monetisation",
+   "name": "Open Terms Archive — YouTube monetisation policy",
+   "url": "https://api.github.com/repos/OpenTermsArchive/pga-versions/commits?path=YouTube%2FContent%20Monetisation%20Policy.md&per_page=20",
+   "kind": "json",
+   "json": {
+    "fields": [
+     "sha",
+     "commit.committer.date",
+     "commit.message|firstline",
+     "html_url"
+    ]
+   },
+   "entity_id": null,
+   "mechanism_id": "MECH-MONETIZATION",
+   "market": "Music",
+   "route_changes": "review",
+   "enabled": true,
+   "tos": {
+    "status": "CLEARED",
+    "checked_at": "2026-12-17",
+    "basis": "Open Terms Archive (pga-versions), a public open-data record of every version of these terms (ODC-BY 1.0), read through the GitHub REST API as arxiv-docs-commits is. The company's own site is never fetched."
+   },
+   "note": "Each new line is one recorded version; html_url opens the exact wording diff. Some versions are boilerplate, so a human reads the diff before it means anything."
+  },
+  {
+   "id": "ota-distrokid-terms",
+   "name": "Open Terms Archive — DistroKid terms of service",
+   "url": "https://api.github.com/repos/OpenTermsArchive/contrib-versions/commits?path=DistroKid%2FTerms%20of%20Service.md&per_page=20",
+   "kind": "json",
+   "json": {
+    "fields": [
+     "sha",
+     "commit.committer.date",
+     "commit.message|firstline",
+     "html_url"
+    ]
+   },
+   "entity_id": null,
+   "mechanism_id": "MECH-DISTRIBUTION",
+   "market": "Music",
+   "route_changes": "review",
+   "enabled": true,
+   "tos": {
+    "status": "CLEARED",
+    "checked_at": "2026-12-17",
+    "basis": "Open Terms Archive (contrib-versions), a public open-data record of every version of these terms (ODC-BY 1.0), read through the GitHub REST API as arxiv-docs-commits is. The company's own site is never fetched."
+   },
+   "note": "Each new line is one recorded version; html_url opens the exact wording diff. Some versions are boilerplate, so a human reads the diff before it means anything."
+  },
+  {
+   "id": "ota-soundcloud-terms",
+   "name": "Open Terms Archive — SoundCloud terms of service",
+   "url": "https://api.github.com/repos/OpenTermsArchive/contrib-versions/commits?path=SoundCloud%2FTerms%20of%20Service.md&per_page=20",
+   "kind": "json",
+   "json": {
+    "fields": [
+     "sha",
+     "commit.committer.date",
+     "commit.message|firstline",
+     "html_url"
+    ]
+   },
+   "entity_id": null,
+   "mechanism_id": "MECH-DISTRIBUTION",
+   "market": "Music",
+   "route_changes": "review",
+   "enabled": true,
+   "tos": {
+    "status": "CLEARED",
+    "checked_at": "2026-12-17",
+    "basis": "Open Terms Archive (contrib-versions), a public open-data record of every version of these terms (ODC-BY 1.0), read through the GitHub REST API as arxiv-docs-commits is. The company's own site is never fetched."
+   },
+   "note": "Each new line is one recorded version; html_url opens the exact wording diff. Some versions are boilerplate, so a human reads the diff before it means anything."
+  },
+  {
+   "id": "eu-ai-news",
+   "name": "European Commission — AI Act page, latest news",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+   "kind": "html",
+   "region": {
+    "start": "Latest News",
+    "end": "Report / Study"
+   },
+   "entity_id": "ENT-EUAIACT",
+   "mechanism_id": "MECH-COMPLIANCE",
+   "market": "Cross-cutting",
+   "route_changes": "review",
+   "enabled": true,
+   "tos": {
+    "status": "CLEARED",
+    "checked_at": "2026-12-17",
+    "basis": "as eu-regulatory-framework-ai"
+   },
+   "note": "The news and legislation lists split off the policy page, so headlines stop showing up as changes to the law."
+  },
+  {
+   "id": "us-copyright-office-register",
+   "name": "Federal Register — U.S. Copyright Office notices and rules",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest&conditions%5Bagencies%5D%5B%5D=copyright-office-library-of-congress&fields%5B%5D=document_number&fields%5B%5D=publication_date&fields%5B%5D=type&fields%5B%5D=title&fields%5B%5D=html_url",
+   "kind": "json",
+   "json": {
+    "array_path": "results",
+    "fields": [
+     "document_number",
+     "publication_date",
+     "type",
+     "title",
+     "html_url"
+    ]
+   },
+   "entity_id": null,
+   "mechanism_id": "MECH-LICENSING",
+   "market": "Cross-cutting",
+   "route_changes": "review",
+   "enabled": true,
+   "tos": {
+    "status": "CLEARED",
+    "checked_at": "2026-12-17",
+    "basis": "Official U.S. government API; its documentation says no key is needed. robots.txt does not list /api/. Checked again at runtime."
+   }
   },
 
   {

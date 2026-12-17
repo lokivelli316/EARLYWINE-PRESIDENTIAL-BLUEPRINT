@@ -18,7 +18,7 @@ const UA = cfg.user_agent;
 const ALLOW_HTTP = process.env.GC_ALLOW_HTTP === '1';
 const MIN_INTERVAL = Number(process.env.GC_MIN_INTERVAL_MS || cfg.min_domain_interval_ms);
 const PROBE_PATH = '/gc-ledger-soft404-probe-7f3a9c2e';
-const HEADER_KEEP = ['content-type', 'content-length', 'content-encoding', 'last-modified', 'etag', 'server', 'cf-ray', 'cf-mitigated', 'location', 'retry-after', 'x-robots-tag'];
+const HEADER_KEEP = ['content-type', 'content-length', 'content-encoding', 'last-modified', 'etag', 'server', 'cf-ray', 'cf-mitigated', 'location', 'retry-after', 'x-robots-tag', 'x-ratelimit-remaining'];
 const now = () => process.env.GC_FAKE_NOW || new Date().toISOString();
 
 function die(msg) { console.error('ABORT: ' + msg); process.exit(1); }
@@ -108,7 +108,7 @@ async function fetchFollow(url, { onHop } = {}) {
     }
 
     const v = verdictFor(src.url);
-    const sourceCfg = { url: src.url, name: src.name, kind: src.kind, entity_id: src.entity_id || null, mechanism_id: src.mechanism_id || null, market: src.market || null, region: src.region || null, ignore_lines: src.ignore_lines || null, json: src.json || null, route_changes: src.route_changes || 'board' };
+    const sourceCfg = { url: src.url, name: src.name, kind: src.kind, entity_id: src.entity_id || null, mechanism_id: src.mechanism_id || null, market: src.market || null, region: src.region || null, ignore_lines: src.ignore_lines || null, ...(src.keep_lines ? { keep_lines: src.keep_lines } : {}), json: src.json || null, route_changes: src.route_changes || 'board' };
     const base = { type: 'FETCH', source_id: src.id, url: src.url, kind: src.kind, source_cfg: sourceCfg, user_agent: UA, robots_ref: robotsThisRun[host].fetch_id, robots_verdict: v, extractor_version: L.EXTRACTOR_VERSION, pipeline_version: L.PIPELINE_VERSION };
     if (!v.allowed) { append({ ...base, fetched_at: now(), http_status: null, final_url: src.url, redirect_chain: [], content_sha256: null, normalized_sha256: null, raw_snapshot_path: null, normalized_snapshot_path: null, parser_warnings: ['not fetched: robots.txt ' + v.rule] }); continue; }
 

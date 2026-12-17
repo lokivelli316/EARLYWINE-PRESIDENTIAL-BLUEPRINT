@@ -16,7 +16,7 @@
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const E = require('../gate-closing-engine.js');
 
-const EXTRACTOR_VERSION = 'gc-extract/1.0.0';
+const EXTRACTOR_VERSION = 'gc-extract/1.1.0'; // 1.1.0 adds opt-in json.sort and keep_lines. Both live in the row's source_cfg, so rows written under 1.0.0 replay byte-for-byte.
 const PIPELINE_VERSION = 2; // v2: hash change with zero added/removed lines (reorder only) → review, not board. Rows without pipeline_version replay under v1 rules.
 const SCRAPER_ACTOR = 'gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)';
 const AUTO_AUDIT_STATUS = 'PROPOSED'; // constant on purpose. See boundary 1.
@@ -129,6 +129,7 @@ function normalize(kind, buf, src) {
       const j = JSON.parse(raw); const spec = src.json || {}; let arr = spec.array_path ? getPath(j, spec.array_path) : j;
       if (!Array.isArray(arr)) arr = [arr];
       text = arr.map(it => (spec.fields || Object.keys(it).sort()).map(f => { const [p, mod] = f.split('|'); let v = getPath(it, p); if (v != null && typeof v === 'object') v = canonical(v); v = v == null ? '' : String(v); if (mod === 'firstline') v = v.split('\n')[0]; return p + '=' + v; }).join(' | ')).join('\n');
+      if (spec.sort) text = text.split('\n').sort().join('\n'); // API result order is not evidence
       if (!arr.length) warnings.push('JSON_EMPTY_ARRAY');
     } catch (e) { parseError = 'JSON parse failed: ' + e.message; }
   } else if (kind === 'pdf') {
@@ -138,6 +139,10 @@ function normalize(kind, buf, src) {
     text = buf.toString('utf8').split('\n').map(l => l.trim()).filter(Boolean).join('\n');
   }
   if (src.ignore_lines && kind !== 'pdf') { const res = src.ignore_lines.map(r => new RegExp(r, 'i')); text = text.split('\n').filter(l => !res.some(r => r.test(l))).join('\n'); }
+  if (src.keep_lines && kind !== 'pdf') { // broad pages: keep only lines about the thing being watched. The raw bytes are still stored in full.
+    const res = src.keep_lines.map(r => new RegExp(r, 'i')); const hit = text.split('\n').filter(l => !l.startsWith('TITLE: ') && res.some(r => r.test(l)));
+    text = [...(title ? ['TITLE: ' + title] : []), ...(hit.length ? [...new Set(hit)].sort() : []), 'FILTER: keep_lines applied; every other line is in the raw snapshot only'].join('\n');
+  }
   return { text, title, h1, warnings, parseError, date_fields: documentDates(text, raw, kind) };
 }
 
@@ -155,7 +160,7 @@ function classify(facts, norm, rawStr, probe, prevGood) {
   if (facts.too_large) return { health: 'TOO_LARGE', warnings };
   const h = facts.headers || {}, st = facts.http_status;
   const wallish = !!(h['cf-mitigated'] || (rawStr && WALL_MARKERS.test(rawStr.slice(0, 20000))));
-  if (st === 429) return { health: 'RATE_LIMITED', warnings };
+  if (st === 429 || (st === 403 && h['x-ratelimit-remaining'] === '0')) return { health: 'RATE_LIMITED', warnings }; // a spent API quota is not a vanished source
   if ([401, 403, 503].includes(st) && wallish) return { health: 'WALL', warnings };
   if (st === 404 || st === 410) return { health: 'GONE', warnings };
   if (st < 200 || st >= 300) return { health: 'HTTP_' + st, warnings };
@@ -278,6 +283,7 @@ function applyRow(S, row, ctx) {
   } else if (row.type === 'FETCH') {
     const src = sourcesById[row.source_id] || { id: row.source_id, url: row.url, kind: row.kind, name: row.source_id };
     const cfg = { ...src, ...(row.source_cfg || {}) }; // the row carries the cfg used at fetch time → replay independent of later edits
+    if (row.source_cfg && !('keep_lines' in row.source_cfg)) delete cfg.keep_lines; // an option added to sources.json later must never reach back into older rows
     const ss = srcState(S, row.source_id);
     let norm = null, rawStr = null;
     if (row.raw_snapshot_path) { const buf = readSnapshot(P, row.raw_snapshot_path); if (sha256(buf) !== row.content_sha256) throw new Error(row.fetch_id + ': raw snapshot hash mismatch'); norm = normalize(cfg.kind, buf, cfg); rawStr = buf.toString(cfg.kind === 'pdf' ? 'latin1' : 'utf8'); if (row.normalized_sha256 && sha256(norm.text) !== row.normalized_sha256) throw new Error(row.fetch_id + `: normalized hash mismatch under ${EXTRACTOR_VERSION} (row says ${row.extractor_version})`); }

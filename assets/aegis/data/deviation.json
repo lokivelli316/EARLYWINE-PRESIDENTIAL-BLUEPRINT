@@ -1,0 +1,68 @@
+[
+  {
+    "section": "1",
+    "requirement": "Interactive engineering geometry",
+    "verdict": "PARTIAL",
+    "evidence_and_blockers": "3D coordinate projection, orbit, zoom, 9 camera presets, section polygon clipping, schematic material/wireframe/blueprint/transparent/X-ray modes, hide/isolate, explode and fullscreen. No source-exact CAD, photorealism, nested assembly explosions, true interior walkthrough or complete material-level visibility."
+  },
+  {
+    "section": "2",
+    "requirement": "Every scale \u2014 tiny pieces to the large",
+    "verdict": "PARTIAL",
+    "evidence_and_blockers": "253 distinct source/derived records; 1104 references across applications. Grouped component tree and individual selection. Exhaustive micro-component geometry and complete parent-child hierarchy not recovered."
+  },
+  {
+    "section": "3",
+    "requirement": "Live interactive system flows",
+    "verdict": "PARTIAL",
+    "evidence_and_blockers": "Animated edges between mapped component coordinates, independently selectable media. Conceptual links are explicitly identified. Full physical routing and every flow domain not implemented."
+  },
+  {
+    "section": "4",
+    "requirement": "Engineering simulation laboratory",
+    "verdict": "PARTIAL",
+    "evidence_and_blockers": "Manual failures/repair, maintenance isolation, mapped immediate downstream effects, scenario presets, play/pause/step/reset and state export/import. Numerical physics, full propagation, actual failover, all system-specific scenarios and history replay missing."
+  },
+  {
+    "section": "5",
+    "requirement": "Interactive production and maintenance workbench",
+    "verdict": "PARTIAL",
+    "evidence_and_blockers": "Record-order navigation, source evidence, viewport focus, component BOM export. Not validated construction/repair sequence; actual manufacturing/clearance and tooling simulation missing."
+  },
+  {
+    "section": "6",
+    "requirement": "Source-powered engineering intelligence",
+    "verdict": "PARTIAL",
+    "evidence_and_blockers": "Searchable embedded master record pages, labeled prior derived notes, local file import/hash/export, source files and source SHA-256 manifest. Full archival indexing, bidirectional links for all source files, persistent imported corpus, source comparison, exhaustive placement search and automated package ingestion missing."
+  },
+  {
+    "section": "7",
+    "requirement": "Federated cross-system interfaces",
+    "verdict": "PARTIAL",
+    "evidence_and_blockers": "Shared aegis-interface/1.0 schema and peer manifest import, local state import/export. No live distributed cross-system execution or fully specified typed ports."
+  },
+  {
+    "section": "8",
+    "requirement": "SSS+ premium engineering interface",
+    "verdict": "PARTIAL",
+    "evidence_and_blockers": "Offline dark workstation, controls, phone layout, source/engineering panels, persistence where localStorage available. Photorealism, resizable dashboard system, RGBW channels, measurement tooling and full accessibility audit missing."
+  },
+  {
+    "section": "9",
+    "requirement": "Image-to-code reconstruction",
+    "verdict": "OPERATOR OVERRIDE / DEFERRED",
+    "evidence_and_blockers": "Four future image upload slots per app, 104 total. User explicitly deferred image generation and requested placeholders. No claim of completed image-to-code reconstruction."
+  },
+  {
+    "section": "10",
+    "requirement": "Contract differential and verification",
+    "verdict": "PARTIAL",
+    "evidence_and_blockers": "Prior road application and previous rebuild retained byte-exact. Chromium embedded-content checks 338/338, with earlier blocked navigation receipts retained. No exhaustive historical HTML differential, numerical validation, real-device testing or full export/import behavioral suite."
+  },
+  {
+    "section": "11",
+    "requirement": "Mandatory deliverables",
+    "verdict": "PARTIAL",
+    "evidence_and_blockers": "26 self-contained HTMLs, editable template and model JSON, no external dependencies, 104 slots, selected original documents, registries, interface schema, scenario definitions, ledger, tests, receipts, SHA-256 and ZIP. Entire source corpus and all original independently implemented software rebuilds not completed."
+  }
+]

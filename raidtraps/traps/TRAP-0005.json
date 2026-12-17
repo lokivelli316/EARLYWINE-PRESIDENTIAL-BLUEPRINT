@@ -1,0 +1,50 @@
+{
+ "trap_id": "TRAP-0005",
+ "title": "Reordering and sidebars reported as evidence",
+ "bug_family": "validation_input",
+ "root_cause": "Unordered API rows, rotating news lists and site menus were hashed as content.",
+ "affected_components": [
+  "ticker-build/scraper/sources.json"
+ ],
+ "severity": "medium",
+ "impact": "40 of 72 open reviews added and removed nothing; 25 were front-page rotation.",
+ "origin": "raidspray-20261217-navtile-aegis",
+ "reproduction": "Re-normalize all stored snapshots under old and new settings.",
+ "expected": "A change means the watched text changed.",
+ "observed": "40 of 72 open reviews added and removed nothing; 25 were front-page rotation.",
+ "evidence": [
+  "ticker-build/scraper/test/e2e.sh (sort, keep_lines and API-quota handling)"
+ ],
+ "provenance": "DETERMINISTICALLY_VERIFIED",
+ "source_locations": [
+  "sources.json",
+  "lib.js normalize"
+ ],
+ "shared_mechanism": "Hashing a whole response when only part of it is being watched.",
+ "likely_sibling_locations": [
+  "other ota-* and html sources"
+ ],
+ "bug_hop_search_history": [
+  "all seven noisy sources re-run against 76 to 78 stored fetches each"
+ ],
+ "fix_history": [
+  {
+   "run_id": "raidspray-20261217-navtile-aegis",
+   "date": "2026-12-17",
+   "fix": "json.sort, region, ignore_lines and keep_lines per source; review.js clear-noise for the backlog."
+  }
+ ],
+ "original_failure_retest": "pass",
+ "neighbor_retest": "pass",
+ "regression_added": "ticker-build/scraper/test/e2e.sh (sort, keep_lines and API-quota handling)",
+ "false_positive_history": [],
+ "last_verified_version": "2026-12-17",
+ "last_verified_commit": "commit that adds this file",
+ "run_ids": [
+  "raidspray-20261217-navtile-aegis"
+ ],
+ "created_at": "2026-12-17",
+ "updated_at": "2026-12-17",
+ "uncertainty": "keep_lines can miss a headline worded in a way the filter does not expect. The raw page is always stored.",
+ "state": "RESOLVED"
+}

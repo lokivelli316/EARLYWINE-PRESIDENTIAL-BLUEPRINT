@@ -83,5 +83,17 @@ node -e 'const L=require(process.argv[1]); const e={audit_status:"POSTED",kind:"
 cp "$T/j/gate-closing-journal.json" "$T/jb.json"; node -e 'const fs=require("fs");const j=JSON.parse(fs.readFileSync(process.argv[1]));const E=require(process.argv[2]);const r=E.appendEvent(j,{event_id:"EVT-0999",kind:"evidence",title:"x",entity_id:"ENT-SUNO",mechanism_id:"MECH-METERING",market:"Music",date:"2026-10-30",posted_at:"2026-10-30",direction:"supports",source_refs:["SRC-KDP-LIMIT-202609"],proposed_by:{actor:"gc-scraper/1 (automated fetch-hash-diff; not an adjudicator)",role:"model"},audit_status:"PROPOSED"});fs.writeFileSync(process.argv[3],JSON.stringify(r.journal))' "$T/jb.json" "$TB/gate-closing-engine.js" "$T/ja.json"
 node "$SCR/guard.js" "$T/jb.json" "$T/ja.json" "$T/mb.jsonl" "$GC_DATA_DIR/manifest.jsonl" >/dev/null 2>&1 && failx "guard let a SUPPORT auto event through" || pass "CI guard blocks auto SUPPORT/dated event"
 node "$SCR/replay.js" --wipe-test >/dev/null && pass "restored state replays clean" || failx restore
+echo "== config edits never rewrite history; noise filters work"
+node -e 'const fs=require("fs"),p=process.argv[1],c=JSON.parse(fs.readFileSync(p));const s=c.sources.find(x=>x.id==="t-policy");s.keep_lines=["zzz-nothing-matches"];fs.writeFileSync(p,JSON.stringify(c))' "$GC_SOURCES"
+node "$SCR/replay.js" --wipe-test >/dev/null && pass "adding keep_lines later leaves old rows replaying exactly" || failx "keep_lines leaked into old rows"
+node -e 'const L=require(process.argv[1]);const b=o=>Buffer.from(JSON.stringify(o));const f={json:{fields:["id"],sort:true}};
+if(L.normalize("json",b([{id:"b"},{id:"a"}]),f).text!==L.normalize("json",b([{id:"a"},{id:"b"}]),f).text)process.exit(1);
+if(L.normalize("json",b([{id:"b"},{id:"a"}]),{json:{fields:["id"]}}).text!=="id=b\nid=a")process.exit(2);
+const h=t=>Buffer.from("<html><title>T</title><body>"+t.map(x=>"<p>"+x+"</p>").join("")+"</body></html>"),k={keep_lines:["royalt"]};
+const n=x=>L.normalize("html",h(x),k).text;if(n(["Song of the week","New royalty rules"])!==n(["Another playlist","New royalty rules"]))process.exit(3);
+if(n(["a","New royalty rules"])===n(["a","Royalty rules withdrawn"]))process.exit(4);
+const c=(st,hd)=>L.classify({http_status:st,headers:hd,url:"https://a.b/c",final_url:"https://a.b/c",bytes:1},null,"x",null,null).health;
+if(c(403,{"x-ratelimit-remaining":"0"})!=="RATE_LIMITED"||c(403,{})!=="HTTP_403")process.exit(5)' "$SCR/lib.js" && pass "sort, keep_lines and API-quota handling" || failx "noise filters"
+
 echo; cat "$GC_DATA_DIR/digests/"*.md | head -8
 echo "ALL E2E CHECKS PASSED"

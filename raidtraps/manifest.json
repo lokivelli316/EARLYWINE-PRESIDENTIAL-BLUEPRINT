@@ -1,0 +1,73 @@
+{
+ "schema": "raidtraps/1",
+ "updated_at": "2026-12-17",
+ "traps": [
+  {
+   "trap_id": "TRAP-0001",
+   "title": "Art repair gated behind a phone-only breakpoint",
+   "bug_family": "regression",
+   "state": "RESOLVED",
+   "severity": "high",
+   "affected_components": [
+    "lokivelli-hub/pages/containment-gate.html"
+   ],
+   "regression_added": "raidtraps/checks/art_lanes.py"
+  },
+  {
+   "trap_id": "TRAP-0002",
+   "title": "Menu button hunted for a gap instead of owning a lane",
+   "bug_family": "ui_backend_wiring",
+   "state": "RESOLVED",
+   "severity": "high",
+   "affected_components": [
+    "assets/js/hub-navigation-v2.js"
+   ],
+   "regression_added": "raidtraps/checks/nav_tile.py"
+  },
+  {
+   "trap_id": "TRAP-0003",
+   "title": "Checker excluded the whole page and passed",
+   "bug_family": "regression",
+   "state": "RESOLVED",
+   "severity": "high",
+   "affected_components": [
+    "raidtraps/checks/art_lanes.py",
+    "assets/js/reader-display.js"
+   ],
+   "regression_added": "raidtraps/checks/art_lanes.py"
+  },
+  {
+   "trap_id": "TRAP-0004",
+   "title": "New scraper option rewrote old rows on replay",
+   "bug_family": "historical",
+   "state": "RESOLVED",
+   "severity": "critical",
+   "affected_components": [
+    "ticker-build/scraper/lib.js"
+   ],
+   "regression_added": "ticker-build/scraper/test/e2e.sh (config edits never rewrite history)"
+  },
+  {
+   "trap_id": "TRAP-0005",
+   "title": "Reordering and sidebars reported as evidence",
+   "bug_family": "validation_input",
+   "state": "RESOLVED",
+   "severity": "medium",
+   "affected_components": [
+    "ticker-build/scraper/sources.json"
+   ],
+   "regression_added": "ticker-build/scraper/test/e2e.sh (sort, keep_lines and API-quota handling)"
+  },
+  {
+   "trap_id": "TRAP-0006",
+   "title": "Failed frame covered its own retry button",
+   "bug_family": "ui_backend_wiring",
+   "state": "RESOLVED",
+   "severity": "medium",
+   "affected_components": [
+    "aegis-explorer/index.html"
+   ],
+   "regression_added": "raidtraps/checks/aegis_explorer.py"
+  }
+ ]
+}

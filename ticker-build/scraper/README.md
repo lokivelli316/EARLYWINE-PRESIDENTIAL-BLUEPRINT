@@ -57,12 +57,21 @@ A scheduled job (`.github/workflows/gate-closing-scraper.yml`) runs 4 times a da
 node ticker-build/scraper/replay.js --wipe-test           # rebuild everything from manifest + snapshots, compare byte-for-byte
 node ticker-build/scraper/replay.js --to FETCH-000123     # exact ticker state as of that row → <out>/ticker-state.json
 node ticker-build/scraper/review.js list
+node ticker-build/scraper/review.js clear-noise              # list open items where nothing was added or removed
+node ticker-build/scraper/review.js clear-noise --by "Rob"   # dismiss them, one recorded row each
 node ticker-build/scraper/review.js resolve REV-000004 dismiss --by "Rob"
 node ticker-build/scraper/review.js resolve REV-000004 emit    --by "Rob"   # still PROPOSED, still date null
 bash ticker-build/scraper/test/e2e.sh                      # full test against a local fake web (no network)
 ```
 
 Every live run replays the whole manifest first. It refuses to append if anything fails to reproduce.
+
+## Cutting noise (per source, in `sources.json`)
+
+- `json.sort: true` sorts API rows, so a list that comes back in a different order is not a change.
+- `region: {start, end}` reads only the part of a page between two lines.
+- `ignore_lines` drops lines that match. `keep_lines` keeps only lines that match. The raw page is stored in full either way.
+- Each manifest row stores the settings it was read with. Changing them never changes how older rows replay.
 
 ## Turning sources on
 
@@ -71,7 +80,7 @@ A source is fetched only if both of these are true:
 - `tos.status: "CLEARED"`
 
 The terms-of-service check from 2026-10-30 is recorded per source in `sources.json`:
-- **BLOCKED:** Suno and Stability AI. Their terms prohibit scraping.
+- **BLOCKED:** Suno and Stability AI. Their terms prohibit scraping. Stability's terms are followed through Open Terms Archive instead (`ota-*` sources, added 2026-12-17). Suno and Amazon KDP are not in that archive.
 - **NEEDS_ROB:** KDP, KDP Community, ACX, IngramSpark PDF, CourtListener.
 - **UNREVIEWED:** Udio.
 

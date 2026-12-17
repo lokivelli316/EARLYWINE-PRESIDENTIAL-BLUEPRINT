@@ -1,0 +1,47 @@
+{
+ "trap_id": "TRAP-0006",
+ "title": "Failed frame covered its own retry button",
+ "bug_family": "ui_backend_wiring",
+ "root_cause": "The error panel was inserted before the iframe, so the dead frame painted over it.",
+ "affected_components": [
+  "aegis-explorer/index.html"
+ ],
+ "severity": "medium",
+ "impact": "Button visible but not clickable.",
+ "origin": "raidspray-20261217-navtile-aegis",
+ "reproduction": "Block systems/07.html and open #system-07.",
+ "expected": "Try again can be tapped.",
+ "observed": "Button visible but not clickable.",
+ "evidence": [
+  "raidtraps/checks/aegis_explorer.py"
+ ],
+ "provenance": "DETERMINISTICALLY_VERIFIED",
+ "source_locations": [
+  ".wait rule in aegis-explorer/index.html"
+ ],
+ "shared_mechanism": "Absolute siblings with no stacking order.",
+ "likely_sibling_locations": [],
+ "bug_hop_search_history": [
+  "corrupt settings, blocked storage and malformed links injected; all recover"
+ ],
+ "fix_history": [
+  {
+   "run_id": "raidspray-20261217-navtile-aegis",
+   "date": "2026-12-17",
+   "fix": "Error panel stacks above the frame and paints its own background."
+  }
+ ],
+ "original_failure_retest": "pass",
+ "neighbor_retest": "pass",
+ "regression_added": "raidtraps/checks/aegis_explorer.py",
+ "false_positive_history": [],
+ "last_verified_version": "2026-12-17",
+ "last_verified_commit": "commit that adds this file",
+ "run_ids": [
+  "raidspray-20261217-navtile-aegis"
+ ],
+ "created_at": "2026-12-17",
+ "updated_at": "2026-12-17",
+ "uncertainty": "none",
+ "state": "RESOLVED"
+}

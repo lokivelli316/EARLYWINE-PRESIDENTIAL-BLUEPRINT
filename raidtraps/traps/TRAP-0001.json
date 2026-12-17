@@ -1,0 +1,52 @@
+{
+ "trap_id": "TRAP-0001",
+ "title": "Art repair gated behind a phone-only breakpoint",
+ "bug_family": "regression",
+ "root_cause": "The repair lived inside @media (max-width:639px). The operator browses zoomed out at about 768 CSS px, so it never ran.",
+ "affected_components": [
+  "lokivelli-hub/pages/containment-gate.html"
+ ],
+ "severity": "high",
+ "impact": "Headline, body text and gate controls printed over two artworks; 375cc6d was reported as fixed.",
+ "origin": "raidspray-20261217-navtile-aegis",
+ "reproduction": "Open the gate at 768px wide.",
+ "expected": "No text over artwork at any width.",
+ "observed": "Headline, body text and gate controls printed over two artworks; 375cc6d was reported as fixed.",
+ "evidence": [
+  "raidtraps/checks/art_lanes.py"
+ ],
+ "provenance": "DETERMINISTICALLY_VERIFIED",
+ "source_locations": [
+  "ART LANES block in containment-gate.html"
+ ],
+ "shared_mechanism": "Assuming a phone is always narrower than 640 CSS px.",
+ "likely_sibling_locations": [
+  "lokivelli-hub/pages/dossiers.html",
+  "lokivelli-hub/pages/warning-hub.html"
+ ],
+ "bug_hop_search_history": [
+  "dossiers.html: cover headline collided with the tagline box from 768 to 1099px (fixed)",
+  "warning-hub.html: selected card title was dark ink on a dark plate in light mode (fixed)",
+  "all 23 routes scanned at 384, 600, 768, 1024, 1280"
+ ],
+ "fix_history": [
+  {
+   "run_id": "raidspray-20261217-navtile-aegis",
+   "date": "2026-12-17",
+   "fix": "Artwork has its own uncropped lane at every width; no text layer is positioned over an image."
+  }
+ ],
+ "original_failure_retest": "pass",
+ "neighbor_retest": "pass",
+ "regression_added": "raidtraps/checks/art_lanes.py",
+ "false_positive_history": [],
+ "last_verified_version": "2026-12-17",
+ "last_verified_commit": "commit that adds this file",
+ "run_ids": [
+  "raidspray-20261217-navtile-aegis"
+ ],
+ "created_at": "2026-12-17",
+ "updated_at": "2026-12-17",
+ "uncertainty": "Width was inferred from the menu button in the screenshot (68 of 1080 px), then reproduced at 768.",
+ "state": "RESOLVED"
+}

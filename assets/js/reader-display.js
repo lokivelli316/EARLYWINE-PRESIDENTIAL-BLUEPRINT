@@ -62,7 +62,7 @@
 
   // Classify the page's painted surfaces, including literal colors in older
   // page templates. Use CSS for painting so NIGHT/STD restores authored styles.
-  const ignore = 'script,style,link,template,noscript,svg,canvas,img,video,iframe,[data-ew-access],.ew2-d,.ew2-b,.ew2-s,#drawer.drawer,#scrim';
+  const ignore = 'script,style,link,template,noscript,svg,canvas,img,video,iframe,[data-ew-access],.ew2-tile,.ew2-d,.ew2-b,.ew2-s,#drawer.drawer,#scrim';
   const swatch = document.createElement('canvas').getContext('2d');
   const colors = new Map();
   function rgb(value) {

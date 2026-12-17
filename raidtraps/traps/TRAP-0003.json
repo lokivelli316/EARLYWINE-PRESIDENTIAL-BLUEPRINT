@@ -1,0 +1,57 @@
+{
+ "trap_id": "TRAP-0003",
+ "title": "Checker excluded the whole page and passed",
+ "bug_family": "regression",
+ "root_cause": "The scan skipped anything inside [data-ew-navtile], and the same attribute had been put on <html>.",
+ "affected_components": [
+  "raidtraps/checks/art_lanes.py",
+  "assets/js/reader-display.js"
+ ],
+ "severity": "high",
+ "impact": "Zero hits everywhere, including known texture layers.",
+ "origin": "raidspray-20261217-navtile-aegis",
+ "reproduction": "Run the first version of the scan after adding the tile.",
+ "expected": "A clean scan means the page is clean.",
+ "observed": "Zero hits everywhere, including known texture layers.",
+ "evidence": [
+  "raidtraps/checks/art_lanes.py"
+ ],
+ "provenance": "DETERMINISTICALLY_VERIFIED",
+ "source_locations": [
+  "art_lanes.py planted-overlay control",
+  "reader-display.js ignore list"
+ ],
+ "shared_mechanism": "One attribute used both as a state flag on <html> and as a component marker.",
+ "likely_sibling_locations": [
+  "reader-display.js ignore list (same slip, would have disabled day mode in framed pages)"
+ ],
+ "bug_hop_search_history": [
+  "reader-display.js fixed and day mode retested"
+ ],
+ "fix_history": [
+  {
+   "run_id": "raidspray-20261217-navtile-aegis",
+   "date": "2026-12-17",
+   "fix": "Exclusions use component classes; the scan must catch a planted overlay or it fails."
+  }
+ ],
+ "original_failure_retest": "pass",
+ "neighbor_retest": "pass",
+ "regression_added": "raidtraps/checks/art_lanes.py",
+ "false_positive_history": [
+  {
+   "date": "2026-12-17",
+   "item": "film-grain textures, closed <details>, video fallback and screen-reader-only text were reported as overlays",
+   "resolution": "excluded by opacity, open state and clip checks"
+  }
+ ],
+ "last_verified_version": "2026-12-17",
+ "last_verified_commit": "commit that adds this file",
+ "run_ids": [
+  "raidspray-20261217-navtile-aegis"
+ ],
+ "created_at": "2026-12-17",
+ "updated_at": "2026-12-17",
+ "uncertainty": "none",
+ "state": "RESOLVED"
+}

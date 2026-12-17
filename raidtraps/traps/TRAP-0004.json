@@ -1,0 +1,49 @@
+{
+ "trap_id": "TRAP-0004",
+ "title": "New scraper option rewrote old rows on replay",
+ "bug_family": "historical",
+ "root_cause": "applyRow merged current sources.json under each row, so a key added today (keep_lines) applied to rows written before it existed.",
+ "affected_components": [
+  "ticker-build/scraper/lib.js"
+ ],
+ "severity": "critical",
+ "impact": "Replay aborted at FETCH-000024; the next scheduled run would have refused to start.",
+ "origin": "raidspray-20261217-navtile-aegis",
+ "reproduction": "Add keep_lines to a source with history, then run replay.js --wipe-test.",
+ "expected": "Old rows replay byte-for-byte.",
+ "observed": "Replay aborted at FETCH-000024; the next scheduled run would have refused to start.",
+ "evidence": [
+  "ticker-build/scraper/test/e2e.sh (config edits never rewrite history)"
+ ],
+ "provenance": "DETERMINISTICALLY_VERIFIED",
+ "source_locations": [
+  "lib.js applyRow cfg merge"
+ ],
+ "shared_mechanism": "Live config used as a fallback for recorded config.",
+ "likely_sibling_locations": [
+  "any future key added to sourceCfg in run.js"
+ ],
+ "bug_hop_search_history": [
+  "json.sort checked: it lives inside the json object, which the row overrides whole"
+ ],
+ "fix_history": [
+  {
+   "run_id": "raidspray-20261217-navtile-aegis",
+   "date": "2026-12-17",
+   "fix": "An option absent from the row is removed before normalizing."
+  }
+ ],
+ "original_failure_retest": "pass",
+ "neighbor_retest": "pass",
+ "regression_added": "ticker-build/scraper/test/e2e.sh (config edits never rewrite history)",
+ "false_positive_history": [],
+ "last_verified_version": "2026-12-17",
+ "last_verified_commit": "commit that adds this file",
+ "run_ids": [
+  "raidspray-20261217-navtile-aegis"
+ ],
+ "created_at": "2026-12-17",
+ "updated_at": "2026-12-17",
+ "uncertainty": "Each new top-level option needs the same guard.",
+ "state": "RESOLVED"
+}

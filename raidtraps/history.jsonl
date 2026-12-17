@@ -1,0 +1,25 @@
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "dedup_decision", "trap_id": "TRAP-0001", "note": "store was empty; no root-cause match"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "trap_created", "trap_id": "TRAP-0001"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "fix_recorded", "trap_id": "TRAP-0001"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "regression_added", "trap_id": "TRAP-0001", "path": "raidtraps/checks/art_lanes.py"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "dedup_decision", "trap_id": "TRAP-0002", "note": "store was empty; no root-cause match"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "trap_created", "trap_id": "TRAP-0002"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "fix_recorded", "trap_id": "TRAP-0002"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "regression_added", "trap_id": "TRAP-0002", "path": "raidtraps/checks/nav_tile.py"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "dedup_decision", "trap_id": "TRAP-0003", "note": "store was empty; no root-cause match"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "trap_created", "trap_id": "TRAP-0003"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "fix_recorded", "trap_id": "TRAP-0003"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "regression_added", "trap_id": "TRAP-0003", "path": "raidtraps/checks/art_lanes.py"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "dedup_decision", "trap_id": "TRAP-0004", "note": "store was empty; no root-cause match"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "trap_created", "trap_id": "TRAP-0004"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "fix_recorded", "trap_id": "TRAP-0004"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "regression_added", "trap_id": "TRAP-0004", "path": "ticker-build/scraper/test/e2e.sh (config edits never rewrite history)"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "dedup_decision", "trap_id": "TRAP-0005", "note": "store was empty; no root-cause match"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "trap_created", "trap_id": "TRAP-0005"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "fix_recorded", "trap_id": "TRAP-0005"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "regression_added", "trap_id": "TRAP-0005", "path": "ticker-build/scraper/test/e2e.sh (sort, keep_lines and API-quota handling)"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "dedup_decision", "trap_id": "TRAP-0006", "note": "store was empty; no root-cause match"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "trap_created", "trap_id": "TRAP-0006"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "fix_recorded", "trap_id": "TRAP-0006"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "regression_added", "trap_id": "TRAP-0006", "path": "raidtraps/checks/aegis_explorer.py"}
+{"ts": "2026-12-17", "run_id": "raidspray-20261217-navtile-aegis", "kind": "false_positive_classified", "trap_id": "TRAP-0003"}

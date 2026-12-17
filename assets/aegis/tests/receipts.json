@@ -1,0 +1,522 @@
+[
+  {
+    "app": "01.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "02.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "03.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "04.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "05.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "06.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "07.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "08.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "09.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "10.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "11.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "12.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "13.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "14.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "15.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "16.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "17.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "18.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "19.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "20.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "21.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "22.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "23.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "24.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "25.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  },
+  {
+    "app": "26.html",
+    "checks": {
+      "loaded": true,
+      "selection": true,
+      "controls": true,
+      "isolate": true,
+      "fail": true,
+      "step": true,
+      "repair": true,
+      "assembly": true,
+      "search": true,
+      "interfaces": true,
+      "slots": true,
+      "mobile_width": true,
+      "canvas_size": true
+    },
+    "errors": [],
+    "method": "Chromium set_content; no navigation or external dependencies"
+  }
+]

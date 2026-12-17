@@ -1,0 +1,153 @@
+{
+ "files": {
+  "data/deviation.json": {
+   "bytes": 4258,
+   "sha256": "da04340b766beffde8112f23e518839f463735aaec79ff9bffcfa91176781288"
+  },
+  "data/estate.json": {
+   "bytes": 3710,
+   "sha256": "2b53572c82fd35299ed274ac6a5e06be4ee96a7926aa483e9ced7eb822bfcfeb"
+  },
+  "data/source-manifest.json": {
+   "bytes": 24627,
+   "sha256": "a556920ba775d19f3c1bcc263da4b64ca79c367af5cc6fcfc40f70880a0443fe"
+  },
+  "explorer/v1.html": {
+   "bytes": 90213,
+   "sha256": "289375cbc7d34e7ddc268496d1d6acf2a50033a79f6a53961b422a8c91a4e01b"
+  },
+  "explorer/v1_1.html": {
+   "bytes": 109251,
+   "sha256": "d67ed6c942101e29ff93a1d543af858467dbbe5dddc44e4e081b0799b07a1c87"
+  },
+  "explorer/v1_2.html": {
+   "bytes": 953497,
+   "sha256": "3aa85061badc11c2d9430817bdb924841ec3c9241e071a05711caff2b64609ff"
+  },
+  "index.html": {
+   "bytes": 500,
+   "sha256": "aba6682675c66a2e5ba0a2b53faa36318b659dd560ebeb62502979738840e59c"
+  },
+  "plates/leg-01-original-eight-view-regeneration-pack-01.webp": {
+   "bytes": 924446,
+   "sha256": "3a7c4016d18f1dec97070675b6da745d29a8424b2122958cc47219919067b152"
+  },
+  "plates/plates.json": {
+   "bytes": 211,
+   "sha256": "ac559465af68b44f79b06b237d4e5faff4e44777a81a5e5482eb9bc1ff1bebb1"
+  },
+  "systems/01.html": {
+   "bytes": 118572,
+   "sha256": "d369e925e6ad36420c45adadfbd03b83424ad861bdded449821e14c973229103"
+  },
+  "systems/02.html": {
+   "bytes": 108536,
+   "sha256": "8ace35696626696942125c01760fcf729c64df7812f8f82b4d658a509ba894c0"
+  },
+  "systems/03.html": {
+   "bytes": 110803,
+   "sha256": "51bff157221517bbb19e1edb05b8acbbeccd0c2d021ef35121651e8cbb7c2621"
+  },
+  "systems/04.html": {
+   "bytes": 48955,
+   "sha256": "b8367f428dbfce3fb0e8110e6e62ed88ecb6705ff7b2a13fc4bdaf69319287a0"
+  },
+  "systems/05.html": {
+   "bytes": 59773,
+   "sha256": "a8264267c322972be222894c951c80dd99b9e62007f793adb4fbf982db74bd5c"
+  },
+  "systems/06.html": {
+   "bytes": 41293,
+   "sha256": "807be7f38fea918da056fc520ab8626e6bab2d46d0a3a804ea348a28fbe8b68e"
+  },
+  "systems/07.html": {
+   "bytes": 60585,
+   "sha256": "a637b96b5353f372bc2a75e64b3526ccd47ef0f650fcd73d214fcd72579ad2d6"
+  },
+  "systems/08.html": {
+   "bytes": 43086,
+   "sha256": "dbcd6b4430647ad9493cbefbc4c878b05717e42ba35bbb6af5eaba9fc4952b6a"
+  },
+  "systems/09.html": {
+   "bytes": 197235,
+   "sha256": "2288a11fdac54b1f3fe7438e09cdf6bdeaa6fefe6b06c58463a94679836ee97f"
+  },
+  "systems/10.html": {
+   "bytes": 83416,
+   "sha256": "a69747417533fa3ead5634cc770d84a331312ef99a7b808061c95318bf14babc"
+  },
+  "systems/11.html": {
+   "bytes": 57823,
+   "sha256": "453bd022df52b972545ff92f5123379065a4f9cdcdfc9d85735c597e1c987abe"
+  },
+  "systems/12.html": {
+   "bytes": 69722,
+   "sha256": "f0017ff2d6b3d43e2c845149370ddc971a2293b7211112a612b7561ebac5ac02"
+  },
+  "systems/13.html": {
+   "bytes": 64421,
+   "sha256": "42c60fb86478f8ad6f4a173515fd5373e8a395080e2246618fb1e4b40831cd19"
+  },
+  "systems/14.html": {
+   "bytes": 123876,
+   "sha256": "bc12006f6c3e07d1e2c1db5e87d170b4da7e0bccc1c2b239b3a845c0f2b422a2"
+  },
+  "systems/15.html": {
+   "bytes": 117425,
+   "sha256": "054fc1db856dc2b9188dca2e5b0856278e18c7d6210b93e384b982dfbbf57cef"
+  },
+  "systems/16.html": {
+   "bytes": 172005,
+   "sha256": "519c87f272ccf74db91a675914c3c00e95c6bfd92a2dde664ac7f72dc734c1fc"
+  },
+  "systems/17.html": {
+   "bytes": 188162,
+   "sha256": "58e70ac7a9b5e8252e7043783743a56df2eb5beb2434c853667967c6a0e6e970"
+  },
+  "systems/18.html": {
+   "bytes": 179214,
+   "sha256": "f8748221ae6912231f5cbe89470a853d6fc49612e509c2df2edb68c7eadb5c85"
+  },
+  "systems/19.html": {
+   "bytes": 172113,
+   "sha256": "f8dbb27497dc14acd6dfe50b820ee95d0e49f69b9576303d394839b93d1853e5"
+  },
+  "systems/20.html": {
+   "bytes": 178126,
+   "sha256": "38e6ecce4e67361d7da47678b61379214c5e2d18615533b6ca01fa6327d4499d"
+  },
+  "systems/21.html": {
+   "bytes": 157414,
+   "sha256": "77406764216e4f7bbce2a2824432639d0f6b6055ff9b964dfc2d47141f570da6"
+  },
+  "systems/22.html": {
+   "bytes": 170468,
+   "sha256": "08d12fda880d3ac64b1fc9d3c6c8d0ec6a2813b0b77e6f6584d04c581fcd5dbd"
+  },
+  "systems/23.html": {
+   "bytes": 151477,
+   "sha256": "0b2d41065847b9ed21befe889fe28be4b5a6053b172ab03b7bbfb131b972ab45"
+  },
+  "systems/24.html": {
+   "bytes": 63573,
+   "sha256": "21d7c6872942b9adec03d7a9ea2d628eef02c970c84215ec14129321558ca969"
+  },
+  "systems/25.html": {
+   "bytes": 134398,
+   "sha256": "3405a6ff76e7f6ac0acecf957e6e3532533d44ac5074f8580a9bf86e7025208f"
+  },
+  "systems/26.html": {
+   "bytes": 82706,
+   "sha256": "ee21573214c558d2eda904fbab37fccbb7ff5e3fb7d7f0d97e086bc541fd6db4"
+  },
+  "tests/receipts.json": {
+   "bytes": 11754,
+   "sha256": "219b535ebbaa100dd63e45d1b65fefb564e102ca8d5fa74820a3e995b3273574"
+  },
+  "workstation.html": {
+   "bytes": 3950230,
+   "sha256": "44b5b237dd56f9de96296609a5cb6e068df95e74824abf507a6ccc3fa14fec5c"
+  }
+ },
+ "note": "SHA-256 of every file published under assets/aegis. Systems, explorers and workstation are unmodified copies from the operator packages."
+}

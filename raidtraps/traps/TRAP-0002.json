@@ -1,0 +1,49 @@
+{
+ "trap_id": "TRAP-0002",
+ "title": "Menu button hunted for a gap instead of owning a lane",
+ "bug_family": "ui_backend_wiring",
+ "root_cause": "dockBurger() moved a floating button down in 56px steps until it missed page controls. It ignored text and images.",
+ "affected_components": [
+  "assets/js/hub-navigation-v2.js"
+ ],
+ "severity": "high",
+ "impact": "Four positions (10, 66, 122, 178px) across the site, covering titles and artwork.",
+ "origin": "raidspray-20261217-navtile-aegis",
+ "reproduction": "Load each route at 768px and read the button position.",
+ "expected": "Menu in one fixed place, covering nothing.",
+ "observed": "Four positions (10, 66, 122, 178px) across the site, covering titles and artwork.",
+ "evidence": [
+  "raidtraps/checks/nav_tile.py"
+ ],
+ "provenance": "DETERMINISTICALLY_VERIFIED",
+ "source_locations": [
+  "hub-navigation-v2.js tile + seat()"
+ ],
+ "shared_mechanism": "Positioning shared chrome by measuring page content.",
+ "likely_sibling_locations": [
+  "any page with its own fixed or sticky header"
+ ],
+ "bug_hop_search_history": [
+  "sticky and fixed page headers on 22 routes x 2 widths x 3 scroll depths"
+ ],
+ "fix_history": [
+  {
+   "run_id": "raidspray-20261217-navtile-aegis",
+   "date": "2026-12-17",
+   "fix": "A navigation tile reserves its own space above the page; pinned page elements are seated below it."
+  }
+ ],
+ "original_failure_retest": "pass",
+ "neighbor_retest": "pass",
+ "regression_added": "raidtraps/checks/nav_tile.py",
+ "false_positive_history": [],
+ "last_verified_version": "2026-12-17",
+ "last_verified_commit": "commit that adds this file",
+ "run_ids": [
+  "raidspray-20261217-navtile-aegis"
+ ],
+ "created_at": "2026-12-17",
+ "updated_at": "2026-12-17",
+ "uncertainty": "Elements a page pins later through inline style only (no class or DOM change) are not re-seated until resize.",
+ "state": "RESOLVED"
+}

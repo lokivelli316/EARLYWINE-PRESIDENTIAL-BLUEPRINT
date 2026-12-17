@@ -1,0 +1,536 @@
+[
+  {
+    "file": "source/0060__db7821fcece4__0193__db7821fcece4__AEGIS_GENESIS_Integrated_Corridor_Explorer_v1_1_MOTION_SITE_PACKAGE__LVX_CAPS_V1.html",
+    "bytes": 45640,
+    "sha256": "efba92a7442c61a659adb4ac74de93e09ebb72c66cfaf086101b978ae20c7c9e",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/0061__d67ed6c94210__0192__d67ed6c94210__AEGIS_GENESIS_Integrated_Corridor_Explorer_v1_1_MOTION_SITE_PACKAGE.zip_index__LVX_.html",
+    "bytes": 141697,
+    "sha256": "5e229ef4b18d661f6973039ff379d4443425a90b5a6ad1407420681b66f52d31",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/0062__0f42d9ea857c__0194__0f42d9ea857c__AEGIS_GENESIS_Integrated_Corridor_Explorer_v1_1_MOTION_SITE_PACKAGE.zip_shell__LVX_.html",
+    "bytes": 68671,
+    "sha256": "e3b4f2f5ce18d43055a8804eaa39c5459dc5e5df353b856564919e388a8588a8",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/0063__289375cbc7d3__0195__289375cbc7d3__AEGIS_GENESIS_Integrated_Corridor_Explorer_v1_SITE_PACKAGE.zip_index__LVX_CAPS_V1.html",
+    "bytes": 122639,
+    "sha256": "d6b30f8fcd428669a06a7bcf5e98a2a9b34581de3c1a35ee4f4e00ca64525bdc",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/0064__c1d4730c4ae8__0196__c1d4730c4ae8__AEGIS_GENESIS_Integrated_Corridor_Explorer_v1_SITE_PACKAGE.zip_shell__LVX_CAPS_V1.html",
+    "bytes": 60570,
+    "sha256": "afa1ebd6827d69c69747e4d3f504108b4ec0e910b4594f3f83c5f6827cb21852",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/00_READ_ME_ASSETS_ADDED.md",
+    "bytes": 3060,
+    "sha256": "ce56abfccec6efd2d3cd3deaf9f18d07a335af1039865d7395c0dbf1427f4947",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/00_READ_ME_FIRST.md",
+    "bytes": 2743,
+    "sha256": "e18caca3ec50ca47692bcce4ba836d6e079241743b5a99296327d1f107614d82",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/00_READ_ME_FIRST_PART_07.md",
+    "bytes": 2415,
+    "sha256": "31d8915e27d1f543dae074f91961574e05e431f1952c219270f307b1426d2d7d",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/01_Aegis_PreLattice_Recovery.docx",
+    "bytes": 19757,
+    "sha256": "f153ded53ef5a32f1d8d89cd6a018efe32cb2a7a3a94f33b4809bddceb535882",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/01_CONTRACT_AMENDMENT_A1.md",
+    "bytes": 9571,
+    "sha256": "c79dc7d7f0995d637230782734178027673e79f393885750b6d64cd67b89af62",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/01_KIMI_EXECUTION_CONTRACT_FULL.md",
+    "bytes": 41830,
+    "sha256": "1163a86063d46490bb14bf27461dcba22c68692802f7ce4a60070a0375ebdcf6",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/01_airflow.svg",
+    "bytes": 26931,
+    "sha256": "7f68ebeee490452bfd71ea0a0d8e6d3dec16d34a1401099b5b559d8962324883",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/02_Aegis_17_Layer_Lattice.docx",
+    "bytes": 18931,
+    "sha256": "448d04dbc49d8cfe20dd855f2faf0f1e2f286e9e022eaa2d12e21cd24dae0d9f",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/02_OPERATOR_DECISIONS_O020_O028.md",
+    "bytes": 2815,
+    "sha256": "9e1b88d1f5acf7c29a896dfe16997b1d0177b6ce232275c1dd33c588a7127a72",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/02_thermal_flow.svg",
+    "bytes": 9675,
+    "sha256": "1958d80543eae0aa142f5a2911b7aa281bc389323d371e466b0166600646ab45",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/03_Aegis_Cooling_Lattice_Addendum.docx",
+    "bytes": 18662,
+    "sha256": "84d2dfac0d36e050dab2ac9e62aff8419046fe6c4a84adfc1a1de27539a71a5f",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/03_DERIVED_ENGINEERING_REFERENCE.json",
+    "bytes": 7348,
+    "sha256": "8f0ccbfe32fbd6f31a0f77ccf57d38ad0310462371ab67f4d12731a46ea24331",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/03_DERIVED_ENGINEERING_REFERENCE.md",
+    "bytes": 5402,
+    "sha256": "cf8905337a0999fdaba9464e3e15190d1bc031a43d1e5cf473906368b448ed5c",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/03_gas_flow.svg",
+    "bytes": 9604,
+    "sha256": "85653d2d09ce9d6627d1a11b3fb3d1eb139c89b7da6a93702829a8b1066e56b1",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/04_wiring_diagram.svg",
+    "bytes": 8728,
+    "sha256": "03954eae8562cd9e373d036ee4551f31e348a81e813c801a68c8ee047d9ed719",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/05_FORGE_WATCHERS_INTEGRATION.md",
+    "bytes": 8329,
+    "sha256": "0b53bd0c4511b67693de567e1532170ed98262d7d554f424919fb0744ec4ebea",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/05_construction_specs.svg",
+    "bytes": 8470,
+    "sha256": "4015e34a262e2b61280420c7e29638d8a55b29d0668f8594c83eed43cc14be20",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/06_CHAT_AND_SOURCE_LINEAGE.md",
+    "bytes": 9072,
+    "sha256": "c80af0f779e46ab9366b95ce03e3f778776e68e4971bd707ecbb97f05dec595d",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/06_measurements.svg",
+    "bytes": 9460,
+    "sha256": "e6155aa4818b10f48481db74bcd6e222891d82b5ae88a5d66f83dda38c3a94ce",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/07_3d_exploded.svg",
+    "bytes": 12187,
+    "sha256": "e5eb81274cc9306f223b802ff58e8dd2a490ebd1a004403d02e7d51d7d8399d6",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/07_SHA256SUMS.txt",
+    "bytes": 2249,
+    "sha256": "e38bd5443d96c411db5b0a5a16ebcb3fc52142e05eb29fc433df9f2276a395fc",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/08_KIMI_PASTE_COMPLETE_CONTRACT.md",
+    "bytes": 59559,
+    "sha256": "30b4c5248de71345d7e69e92dcf7189df4e0a34629ae4c38ad0c84ea9e115e05",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/409ce4c099_README_FIRST.md",
+    "bytes": 4344,
+    "sha256": "409ce4c099ecc487453d8037d5ced68786474c877ddc7ed8b9622cfcdbffad90",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/5e920cfb94_README_FIRST.md",
+    "bytes": 1787,
+    "sha256": "5e920cfb944c2ee4eed332d08998f81aa04777306ac6b1e9f150f13abdd9486b",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_CAMPUS_UNDERGROUND_10_PLATES.pdf",
+    "bytes": 230033,
+    "sha256": "ad4f0d8a0b20798ee7e729904f152d46a963411cd00e56e4183d1ed54ecc3eba",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_CEILING_VENT_8_PLATES.pdf",
+    "bytes": 177378,
+    "sha256": "0f65b671454bbaa17203d801ebe82c5295ad2e0834ee9c0d511e03d21bc23b6d",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_CLOSET_COMPACT_8_PLATES.pdf",
+    "bytes": 211664,
+    "sha256": "cba8095058b1abec996ebdf2346a976c1ec6d33c54f9580c0fc748071221e275",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_Climate_Intake_Original_Path_SHA256_2026-10-10.csv",
+    "bytes": 16487,
+    "sha256": "2e58f32708ad55ac4b907c6f847932f128b61806b4ece219dab99b7c5d3aa8c5",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_GENESIS_BIPV_ROOFSKIN_ADDENDUM_2026-10-20.pdf",
+    "bytes": 94888,
+    "sha256": "e2dab254ca1644e61f12910f70c3f816221acaa171188bae638f2645e923ca90",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_GENESIS_DEEP_SYSTEMS_MASTER_v2_0_2026-10-20.pdf",
+    "bytes": 3806125,
+    "sha256": "461f7e85e42225e141faad8a75a094de134a33739198f3a98023521a548d96f8",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_GENESIS_DEEP_SYSTEMS_MASTER_v2_1_ADDITIVE_RECOVERY_LAYER_2026-10-29.docx",
+    "bytes": 69108,
+    "sha256": "24d7df819b1bd8a5d69eb9d57aae9eb6298c0ff82ed42b4d0776d405171e5f84",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_GENESIS_DEEP_SYSTEMS_MASTER_v2_1_BOUND_WORKING_MASTER_2026-10-29.pdf",
+    "bytes": 2075840,
+    "sha256": "14b733271d07ad7e2f7a2843470f6d7ee16f8c3673d6242c05be5cb022348777",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_GENESIS_DEEP_SYSTEMS_MASTER_v2_2_FULL_UNFLATTENED_SOURCE_BOUND_2026-10-29.pdf",
+    "bytes": 7249376,
+    "sha256": "67489106ec5918c4a31103a228638eea0b59b82da5c7963f57ebc6c797795163",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_GENESIS_Doctoral_Visual_Defense_Deck.pdf",
+    "bytes": 5211432,
+    "sha256": "fbbfadcf296a411efc99cf1475ef7d626d13bb3c0d6895634bf2bf5d96d20d51",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_GENESIS_Integrated_Corridor_Explorer_v1.html",
+    "bytes": 90213,
+    "sha256": "289375cbc7d34e7ddc268496d1d6acf2a50033a79f6a53961b422a8c91a4e01b",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_GENESIS_Integrated_Corridor_Explorer_v1_1_MOTION.html",
+    "bytes": 109251,
+    "sha256": "d67ed6c942101e29ff93a1d543af858467dbbe5dddc44e4e081b0799b07a1c87",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_GENESIS_SYSTEMS_MASTER_PIECE_TO_NETWORK_v1_0_2026-10-20(1).PDF",
+    "bytes": 1753872,
+    "sha256": "3c06c8b17b1841a47d638b2419fd3ed55482383af519c0c476c43feeb400058d",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_GENESIS_SYSTEMS_MASTER_PIECE_TO_NETWORK_v1_0_2026-10-20.PDF",
+    "bytes": 1632013,
+    "sha256": "7a24158b16e3f00a4f0b32457a5b36ecff82dc78960a92613e20b16402399276",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_GENESIS_v2_2_SOURCE_CARRY_FORWARD_RECEIPT_2026-10-29.txt",
+    "bytes": 1992,
+    "sha256": "07b34245bffde3c843b7113a813ff884567c0a85b158658e16fa5ec79e2bacc8",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_GENESIS_v2_2_SOVEREIGN_SOURCE_CARRY_FORWARD_LAYER_2026-10-29.docx",
+    "bytes": 42640,
+    "sha256": "6f52235bb9325dbdc912511490e8942c06861970cec393d0733848180bb6aee8",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_GENESIS_v2_2_SOVEREIGN_SOURCE_CARRY_FORWARD_LAYER_OPERATOR_INTENT_RECOVERY_2026-10-31.docx",
+    "bytes": 44111,
+    "sha256": "5db00fee95063ecbfba6ff8f3715878598a286e2195b5a126d26867d96c70055",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_GRID_ALL_SYSTEMS_CHAIN_9_PLATES.pdf",
+    "bytes": 250881,
+    "sha256": "090916b20ea6ccb30f95df0622a08af850d3e8c7cc52eb236950ba782fd513de",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_IMAGE_PROMPTS_2026-10-10.md",
+    "bytes": 7175,
+    "sha256": "a19f7696031872e7f4d6e88b79edd61b75c25619691712e0a5d1bf1c357609d9",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_INTEGRATED_ASSET_INDEX.csv",
+    "bytes": 40073,
+    "sha256": "f23e6b7ee49488e41204e6c99daa40aba18c35154f0bbcee02e9eece87d25fd9",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_INTEGRATED_ASSET_MANIFEST.json",
+    "bytes": 56672,
+    "sha256": "badd404d3bc6d863aae1ec056d2dfcedc3db0d7c4b2d0d2d1b6a91ba6b6cab97",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_LOCAL_ARCHIVE_STATUS.json",
+    "bytes": 2036,
+    "sha256": "de87601038fbde9864fa52f5358fd6ce661907bc92dbad8bc9e772b9f02dcdfd",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_LOKIVELLI_DELUXE_PATENT_STYLE_FIGURES.pdf",
+    "bytes": 153699,
+    "sha256": "b6a99b433ca88d1872aa7a22ebc43439ce9e4256b396c4a945d2d17cd8160b84",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_MASTER_PLATES_2026-10-10.pdf",
+    "bytes": 1195481,
+    "sha256": "000dec46319ffd72f6a48257765c60ebf103a4e9fd62303d8766276714c7bdd4",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_MASTER_PLATES_v2_2026-10-10.pdf",
+    "bytes": 1427005,
+    "sha256": "e2d2ef3363aecaa51872ca7b34665d0ae5bfe4fd9fe418791ce6b60737f76c5c",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_Prototype_Image_Arsenal_and_Builder_Contract_v1.pdf",
+    "bytes": 37323,
+    "sha256": "435901bae4f5dc5af4f3122c987a1dbe7c2795f531f5acefe774bdc8df977950",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_RACK_7_PLATES_2026-10-10-1.pdf",
+    "bytes": 163331,
+    "sha256": "97e57bda352ddfbf4be20ad1c189a59cc0a32b8321f0c5416b69338750c6add9",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_RACK_7_PLATES_2026-10-10.pdf",
+    "bytes": 163331,
+    "sha256": "97e57bda352ddfbf4be20ad1c189a59cc0a32b8321f0c5416b69338750c6add9",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_RACK_PLATES_08-12.pdf",
+    "bytes": 137684,
+    "sha256": "d586c9582b7c22d72b552edfbc5362d1b34e24f21eb1624c959e51b7d5967057",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_SKY_EARTH_PRIME_8_PLATES.pdf",
+    "bytes": 206292,
+    "sha256": "b264a8e388ca857928a9a0d00b7bcd277438f51d6754ab9d4e981fe52da45ffb",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_SMART_ROADS_PROMPT_DIFFERENTIAL_REBUILD_PLUS_IMAGE_TO_CODE_2026-11-29.md",
+    "bytes": 73429,
+    "sha256": "1991ef7a828d67fd14ced30a29f8649496c7f4ecd647e220f53105bd34a24c74",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_SOURCE_INTAKE_ALL_OCCURRENCES.csv",
+    "bytes": 23360,
+    "sha256": "234c0373f7e7c27225640def6bd016ce790221599cc44052729222ecf610d236",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/AEGIS_WINDOW_ECONOMY_8_PLATES.pdf",
+    "bytes": 203512,
+    "sha256": "f3b0e276896bebb1678f2b5f3b3de8c5deb1872b3a41d5ba4aa77a86f4aa3c54",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/CASCADE_REACTOR_FORGE_4_CONCEPTS.pdf",
+    "bytes": 115855,
+    "sha256": "075aa59b275591a3bdcebad8ddfca3d3e5f809cda6829a234b8065702ef6d670",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/Comprehensive Analysis and Optimization of Aegis Climate System Absorption Core Design.PDF",
+    "bytes": 132949,
+    "sha256": "71ff193eab2f64a477a97b3a969910e843f7b0da8953015d5d33271e30ea17d9",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/EARLYWINE_AEGIS_MASTER_COMPENDIUM_ADDITIVE_UNFLATTENED_2026-09-06.docx",
+    "bytes": 14114985,
+    "sha256": "e1aa83a609b8a4fa5279526a030c34dc4c1c6f9ece0b7dc1d62cc5a09eefba61",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/EARLYWINE_AEGIS_SMART_ROADS_BLUEPRINT_MASTER_ADDITIVE_UNFLATTENED_2026-09-06.docx",
+    "bytes": 8092230,
+    "sha256": "fe84339c0f91930fcb0ca26c319996c12cfc2d80e7e1c8fc30acb0fc7ba9a5dd",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/FIG_01_whole_site_thermal_architecture.svg",
+    "bytes": 8391,
+    "sha256": "2dbeab563f2d3ee6993c6608c27facd5581a3c224704554a27a966aecf8d0342",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/FIG_02_rack_top_cooling___lower_extraction.svg",
+    "bytes": 5569,
+    "sha256": "b9160117b52bacdc3f1dd9b821df6da52763564e85ce8b895b586141b8ee1b4d",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/FIG_03_row-level_shared_suction.svg",
+    "bytes": 10243,
+    "sha256": "c67d1a77b793bd8a57d4b8637fcf3791a75e4e06dcd5fd656cda488131ab06de",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/FIG_04_top_module_exploded_assembly.svg",
+    "bytes": 5581,
+    "sha256": "20c769ca605fb00a24ae5d4bb3ba36a9d958c50a597b9a0cc727f463f46cc6ff",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/FIG_05_separate_thermal___fluid_circuits.svg",
+    "bytes": 5465,
+    "sha256": "2c0812a9dae58a3f786eb48fef5ff2ecc5beec9006f06149d654f2ab55ef09b8",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/FIG_06_earth_sync_geothermal_interface.svg",
+    "bytes": 4218,
+    "sha256": "b1c9631a885f50f66f1b69b413ea18e958c995d2af359bd973a480fd36bdaf70",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/FIG_07_control___interlock_blocks.svg",
+    "bytes": 5543,
+    "sha256": "e34fb513bc4f3a3731523b3fb53bb1e911fb06fa5a8ee18c5750d59196af75ac",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/FIG_08_two_refrigerant-location_embodiments.svg",
+    "bytes": 6707,
+    "sha256": "1df32161ee090d594d518616816b6d3845f490c9d21834b65a1343c21be30499",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/Handoff document for weeding.md",
+    "bytes": 6785,
+    "sha256": "83d87264ffc280823921c6d93c562de0cbde44eed0fdcd7268cde58b5a63c4c8",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/MANIFEST_OF_ORIGINAL_MEMBERS.json",
+    "bytes": 48381,
+    "sha256": "29d63ab728f8baed42a543093668bcd5fbc26fc18b6ed34b6a6ca0710446fe30",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/MEASUREMENT_LOG_TEMPLATE.csv",
+    "bytes": 485,
+    "sha256": "48fc7a22fcb34a28e382b30eb1558a8ab9a571bc7fb7203f415d97c08efbd64f",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/OPEN_ISSUES_AND_ACCEPTANCE.md",
+    "bytes": 2178,
+    "sha256": "e76d10956b17de1f83bedcf5cf35328cd845f1f4f84d56dc00a12c54174f23f6",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/Project_Aegis_Lattice_Reconciliation_Working_Master_v2.docx",
+    "bytes": 55463,
+    "sha256": "ee435a53ac189013d0a9e0b5d9b93791c09565d3c7d4a4affd6fba52cc204db3",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/Project_Aegis_VersionC_Technical_Both_Systems.md",
+    "bytes": 11059,
+    "sha256": "689b9700af22c64ab858deb110cf48caed8a9c6a1c542cc89738e07077db175a",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/README_FIRST.md",
+    "bytes": 3254,
+    "sha256": "2c7eeda6831abc148538c44ca4ed73fed5092bfc5f1a41994b023c7738fc1d28",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/SHA256SUMS.txt",
+    "bytes": 2492,
+    "sha256": "22f1be36e3bf00109fb9689cd942e6ed675192e031249d554329966cc24e7bfc",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/SOURCE_AND_SCOPE.md",
+    "bytes": 183,
+    "sha256": "4cfc0b35f38ae9d239cbbeaf010d7ca93adb70d65ec0c92c15bd1a20823c1329",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/V6-SP-MVTA Full Conversation Archive \u2022 Complete Technical Record(1).PDF",
+    "bytes": 104162,
+    "sha256": "331d32520519cbaedeac32e0c52f4e9e0ef1f28ad5f246f5b0537a7fc37061a8",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/V6-SP-MVTA_Full_Conversation_Export2.html",
+    "bytes": 5757,
+    "sha256": "7ac2371c69d2a5c412ac9db5f1848bc0818e3a367b14b8d93fbc293d489165c5",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/aegis_climate_system_v4_2.PDF",
+    "bytes": 461773,
+    "sha256": "0400334a0e3611a4c909833c4a279ce34322de66fea39027efeba44ccf4c0dfb",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/index.html",
+    "bytes": 5582,
+    "sha256": "f2a1dabd5fc43717e0d9ea52fc85ca75bcffe49b970d6ea9a5777d045bb7963d",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/power system.md",
+    "bytes": 17994,
+    "sha256": "c8a4d38f0939282b1b784e764686ba065238b9849e267956996b65ae8d82988b",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  },
+  {
+    "file": "source/weeding.md",
+    "bytes": 8480,
+    "sha256": "14f34618abf909a5ad7bb31ef29a257900c98d2efbaaf40e06d31ca204857be3",
+    "state": "original extracted archive member or mounted source; not necessarily fully indexed"
+  }
+]

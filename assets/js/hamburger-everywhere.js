@@ -11,7 +11,7 @@ if (document.querySelector('script[data-ew-hub-v2-loader]')) return;
 for (const file of ['reader-display.js','hub-navigation-v2.js']) {
   const script = document.createElement('script');
   script.async = false;
-  script.src = ROOT + 'assets/js/' + file + '?reader=20261203';
+  script.src = ROOT + 'assets/js/' + file + '?v=20261217-navtile';
   script.dataset.ewHubV2Loader = 'true';
   document.head.appendChild(script);
 }

@@ -2377,6 +2377,14 @@ summary {
     font-size: 40px;
   }
 }
+
+/* Cover plate: three fixed-width columns collide below 1100px — stack them instead of overlapping. */
+@media (max-width:1099px){
+  header>div>div.flex.items-start{flex-direction:column!important;align-items:stretch!important}
+  header>div>div.flex.items-start>div{width:100%!important}
+  header>div>div.flex.items-start>div:first-child{align-self:center;width:auto!important}
+  header h1{overflow-wrap:normal}
+}
 </style>
 </head>
 <body>

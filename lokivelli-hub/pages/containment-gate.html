@@ -1471,21 +1471,27 @@ details>summary::-webkit-details-marker{
   overflow-x:clip
 }
 
-/* PUBLIC TAB MOBILE REPAIR — artwork and text use separate readable lanes */
-@media (max-width:639px){
-  html,body,#root{width:100%;max-width:100%;overflow-x:hidden}
-  main{width:100%;max-width:none!important}
-  .hero-grid,.stack{grid-template-columns:1fr!important;display:block!important}
-  .hero-grid>div,.stack>section,.stack>aside{width:100%;max-width:100%;margin-bottom:12px}
-  .hero-grid>div:first-child{min-height:0!important;height:auto!important;overflow:visible!important;display:flex!important;flex-direction:column!important}
-  .hero-grid>div:first-child>img{position:relative!important;inset:auto!important;order:0;width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important}
-  .hero-grid>div:first-child>div.absolute.inset-0{display:none!important}
-  .hero-grid>div:first-child>div.relative{order:1;min-height:0!important;height:auto!important;background:#080b0c!important;padding:16px!important}
-  aside img,aside figure img{width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important}
-  .text-\[10px\]{font-size:12px!important;line-height:1.35!important}
-  .text-\[11px\]{font-size:12px!important;line-height:1.4!important}
-  .text-\[12px\]{font-size:13px!important;line-height:1.4!important}
-  button,input,summary{min-height:44px}
+/* ART LANES — artwork is never a backdrop. Every picture gets its own uncropped lane and the
+   words sit beside or below it. Deliberately NOT inside a width media query: the previous repair
+   only ran at 639px and under, so any wider or zoomed-out phone still got text over the art. */
+html,body,#root{width:100%;max-width:100%;overflow-x:clip}
+.hero-grid{grid-template-columns:minmax(0,1fr)!important}
+.hero-grid>div:first-child{display:flex!important;flex-direction:column;min-height:0!important;overflow:visible!important}
+.hero-grid>div:first-child>img{position:static!important;inset:auto!important;width:100%!important;height:auto!important;max-height:78vh;object-fit:contain!important;background:#000}
+.hero-grid>div:first-child>div.absolute.inset-0{display:none!important}
+.hero-grid>div:first-child>div.relative{min-height:0!important;height:auto!important;background:#080b0c;border-top:3px solid var(--yellow)}
+.hero-grid h1{font-size:clamp(34px,7vw,60px)!important;line-height:.95!important;overflow-wrap:normal}
+section[aria-label="Containment gate"]>img{position:static!important;inset:auto!important;width:100%!important;height:auto!important;object-fit:contain!important;opacity:1!important;border-bottom:3px solid var(--mint)}
+aside img{width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;background:#000}
+.text-\[10px\],.text-\[11px\]{font-size:13px!important;line-height:1.4!important}
+.text-\[12px\]{font-size:14px!important;line-height:1.4!important}
+.text-\[13px\]{font-size:15px!important;line-height:1.6!important}
+button,input,summary{min-height:48px}
+@media (min-width:640px){
+  .hero-grid>div:first-child{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+  .hero-grid>div:first-child>img{align-self:center}
+  .hero-grid>div:first-child>div.relative{border-top:0;border-left:3px solid var(--yellow);justify-content:center!important}
+  .hero-grid h1{font-size:clamp(34px,5vw,60px)!important}
 }
 
 @media (max-width:900px){

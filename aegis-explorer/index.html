@@ -111,7 +111,7 @@ footer{padding:18px clamp(10px,3vw,36px);border-top:1px solid var(--rule);color:
       <button class="door" data-view="systems"><b>Open the 26 systems</b><span>3D schematic assemblies you can explode, cut, fail and repair.</span></button>
       <button class="door" data-view="builds"><b>See earlier builds</b><span>Every explorer version kept as it was built.</span></button>
     </div>
-    <h2 id="platesHead" hidden>Image plates</h2>
+    <h2 id="platesHead" hidden>Image plates · Smart Roads + Data Centers</h2>
     <div id="plates"></div>
     <p class="note">Design intent, not construction-approved. The simulations show how parts depend on each other; they are not engineering validation.</p>
   </section>
@@ -218,7 +218,7 @@ function grid(){const q=$('find').value.trim().toLowerCase(),hit=SYS.filter(s=>!
  $('grid').replaceChildren(...hit.map(s=>{const p=Object.keys(WIRE).some(k=>WIRE[k].includes(s.id));const b=make('button',{className:'sys',onclick:()=>location.hash='system-'+s.id},make('i',{textContent:s.id}),make('b',{textContent:s.title}),make('span',{textContent:s.n+' parts, '+s.links+' connections'}));if(p)b.append(make('em',{textContent:'In the corridor'}));return b}))}
 $('find').oninput=grid;grid();
 $('builds').append(...BUILDS.map(b=>make('button',{className:'sys',onclick:()=>location.hash=b.id==='v1_1'?'corridor':'build/'+b.id},make('i',{textContent:b.id==='offline'?'26':b.id.replace('_','.')}),make('b',{textContent:b.name}),make('span',{textContent:b.about}))));
-fetch(BASE+'plates/plates.json').then(r=>r.ok?r.json():[]).then(ps=>{if(!ps.length)return;$('platesHead').hidden=false;$('plates').append(...ps.map(p=>{const im=make('img',{src:BASE+'plates/'+p.file,alt:p.title,loading:'lazy',width:p.w,height:p.h}),a=make('a',{href:BASE+'plates/'+p.file,target:'_blank',rel:'noopener'},im),s=sys(p.system),c=make('figcaption',{},make('b',{textContent:p.title}),' · '+p.state.toLowerCase()+' · tap to open full size');a.setAttribute('aria-label','Open full size: '+p.title);const f=make('figure',{},a,c);if(s)c.append(make('div',{style:'margin-top:10px'},make('button',{className:'btn',textContent:'Open system '+s.id+' '+s.short,onclick:()=>location.hash='system-'+s.id})));return f}))}).catch(()=>{});
+fetch(BASE+'plates/plates.json').then(r=>r.ok?r.json():[]).then(ps=>{if(!ps.length)return;$('platesHead').hidden=false;$('plates').append(...ps.map(p=>{const src=p.url||BASE+'plates/'+p.file,props={src,alt:p.title,loading:'lazy'};if(p.w&&p.h){props.width=p.w;props.height=p.h}const im=make('img',props),a=make('a',{href:src,target:'_blank',rel:'noopener'},im),s=sys(p.system),c=make('figcaption',{},make('b',{textContent:p.title}),' · '+p.state.toLowerCase()+' · tap to open full size');a.setAttribute('aria-label','Open full size: '+p.title);const f=make('figure',{},a,c);if(s)c.append(make('div',{style:'margin-top:10px'},make('button',{className:'btn',textContent:'Open system '+s.id+' '+s.short,onclick:()=>location.hash='system-'+s.id})));return f}))}).catch(()=>{});
 paint();route();
 })();
 </script>

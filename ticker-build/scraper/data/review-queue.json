@@ -2217,6 +2217,30 @@
     }
    ],
    "note": "Text unchanged; a document date moved. Document date ≠ event date."
+  },
+  {
+   "review_id": "REV-000078",
+   "fetch_id": "FETCH-002056",
+   "source_id": "arxiv-docs-commits",
+   "source_url": "https://api.github.com/repos/arXiv/arxiv-docs/commits?per_page=30",
+   "entity_id": "ENT-ARXIV",
+   "mechanism_id": "MECH-PUBLICATION",
+   "reason": "CHANGE_NEEDS_REVIEW",
+   "created_at": "2026-12-21T21:45:54.091Z",
+   "status": "OPEN",
+   "why": [
+    "broad feed: all changes go to human review by config"
+   ],
+   "added": [
+    "sha=8ac718b6978d68f7c66a88361524f2b5ecd736d9 | commit.committer.date=2026-12-21T21:34:15Z | commit.message=Merge pull request #1590 from arXiv/katboboris-patch-2",
+    "sha=da1f2ac9974e02af36c883dd47a86fe4db3c85be | commit.committer.date=2026-12-21T21:02:01Z | commit.message=Update supporters.md"
+   ],
+   "removed": [
+    "sha=395d59a35b4921aea195f2d3eae06dd199f5b888 | commit.committer.date=2026-10-19T19:51:15Z | commit.message=Add real funder logos to Major Funders page",
+    "sha=b8423085e95f0a044b154e51f6b03329979a0d4b | commit.committer.date=2026-10-19T19:41:07Z | commit.message=Add draft Major Funders page with logo card styles"
+   ],
+   "ratio": 0.06666666666666667,
+   "date_candidates": []
   }
  ]
 }

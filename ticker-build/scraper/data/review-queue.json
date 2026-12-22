@@ -2241,6 +2241,63 @@
    ],
    "ratio": 0.06666666666666667,
    "date_candidates": []
+  },
+  {
+   "review_id": "REV-000079",
+   "fetch_id": "FETCH-002107",
+   "source_id": "spotify-newsroom-home",
+   "source_url": "https://newsroom.spotify.com/",
+   "entity_id": "ENT-SPOTIFY",
+   "mechanism_id": null,
+   "reason": "DATE_FIELD_CHANGED_ONLY",
+   "created_at": "2026-12-22T07:42:12.913Z",
+   "status": "OPEN",
+   "before": [
+    [
+     "jsonld:dateModified",
+     "2026-12-18T16:32:22+00:00"
+    ],
+    [
+     "jsonld:datePublished",
+     "2024-09-12T18:37:47+00:00"
+    ],
+    [
+     "meta:article:modified_time",
+     "2026-12-18T16:32:22+00:00"
+    ]
+   ],
+   "after": [
+    [
+     "jsonld:dateModified",
+     "2026-12-21T21:48:56+00:00"
+    ],
+    [
+     "jsonld:datePublished",
+     "2024-09-12T18:37:47+00:00"
+    ],
+    [
+     "meta:article:modified_time",
+     "2026-12-21T21:48:56+00:00"
+    ]
+   ],
+   "date_candidates": [
+    {
+     "field": "jsonld:dateModified",
+     "value": "2026-12-21T21:48:56+00:00",
+     "context": "JSON-LD"
+    },
+    {
+     "field": "jsonld:datePublished",
+     "value": "2024-09-12T18:37:47+00:00",
+     "context": "JSON-LD"
+    },
+    {
+     "field": "meta:article:modified_time",
+     "value": "2026-12-21T21:48:56+00:00",
+     "context": "HTML meta tag"
+    }
+   ],
+   "note": "Text unchanged; a document date moved. Document date ≠ event date."
   }
  ]
 }

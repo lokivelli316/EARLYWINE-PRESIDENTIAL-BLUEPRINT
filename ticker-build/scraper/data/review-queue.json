@@ -2398,6 +2398,30 @@
    ],
    "ratio": 0.1,
    "date_candidates": []
+  },
+  {
+   "review_id": "REV-000083",
+   "fetch_id": "FETCH-002211",
+   "source_id": "arxiv-docs-commits",
+   "source_url": "https://api.github.com/repos/arXiv/arxiv-docs/commits?per_page=30",
+   "entity_id": "ENT-ARXIV",
+   "mechanism_id": "MECH-PUBLICATION",
+   "reason": "CHANGE_NEEDS_REVIEW",
+   "created_at": "2026-12-24T07:32:40.515Z",
+   "status": "OPEN",
+   "why": [
+    "broad feed: all changes go to human review by config"
+   ],
+   "added": [
+    "sha=60f353f12fce8d68bcd378909f2715499b2d124d | commit.committer.date=2026-12-23T20:43:30Z | commit.message=Merge pull request #1592 from arXiv/orcid-link-url",
+    "sha=2a93fd1c705f4cd0dc015d87a52b40733c384adc | commit.committer.date=2026-12-23T20:41:30Z | commit.message=Update ORCID linking URL"
+   ],
+   "removed": [
+    "sha=7aa4762ad2c7983d142fcf559581d3ee47195d3e | commit.committer.date=2026-10-19T20:30:44Z | commit.message=Update staff.md",
+    "sha=115b9d9a05abc579d2eb172a15cc9ea4dced0a98 | commit.committer.date=2026-10-19T20:25:08Z | commit.message=add TA"
+   ],
+   "ratio": 0.06666666666666667,
+   "date_candidates": []
   }
  ]
 }

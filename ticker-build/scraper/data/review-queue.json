@@ -2422,6 +2422,28 @@
    ],
    "ratio": 0.06666666666666667,
    "date_candidates": []
+  },
+  {
+   "review_id": "REV-000084",
+   "fetch_id": "FETCH-002643",
+   "source_id": "arxiv-blog-feed",
+   "source_url": "https://blog.arxiv.org/feed/",
+   "entity_id": "ENT-ARXIV",
+   "mechanism_id": "MECH-PUBLICATION",
+   "reason": "CHANGE_NEEDS_REVIEW",
+   "created_at": "2026-12-29T20:53:01.825Z",
+   "status": "OPEN",
+   "why": [
+    "broad feed: all changes go to human review by config"
+   ],
+   "added": [
+    "Tue, 29 Dec 2026 19:23:24 +0000 | Notice Regarding Recent arXiv Account Security Incident | https://blog.arxiv.org/2026/12/29/account-security-incident/"
+   ],
+   "removed": [
+    "Tue, 01 Sep 2026 16:59:07 +0000 | We’re Hiring! Associate Production Editor | https://blog.arxiv.org/2026/09/01/were-hiring-associate-production-editor/"
+   ],
+   "ratio": 0.1,
+   "date_candidates": []
   }
  ]
 }

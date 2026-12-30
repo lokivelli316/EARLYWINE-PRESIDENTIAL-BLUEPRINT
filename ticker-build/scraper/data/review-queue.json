@@ -2444,6 +2444,34 @@
    ],
    "ratio": 0.1,
    "date_candidates": []
+  },
+  {
+   "review_id": "REV-000085",
+   "fetch_id": "FETCH-002707",
+   "source_id": "arxiv-docs-commits",
+   "source_url": "https://api.github.com/repos/arXiv/arxiv-docs/commits?per_page=30",
+   "entity_id": "ENT-ARXIV",
+   "mechanism_id": "MECH-PUBLICATION",
+   "reason": "CHANGE_NEEDS_REVIEW",
+   "created_at": "2026-12-30T20:20:24.280Z",
+   "status": "OPEN",
+   "why": [
+    "broad feed: all changes go to human review by config"
+   ],
+   "added": [
+    "sha=6c0c279d07e7bdddd82708f2f1398f531048bce9 | commit.committer.date=2026-12-30T19:35:07Z | commit.message=Merge pull request #1595 from arXiv/ampersands-to-and",
+    "sha=e9b0b76a6bbe677788de7e4a4c017d08c549d5c7 | commit.committer.date=2026-12-30T19:31:59Z | commit.message=Replace \"&\" with \"and\" on four pages",
+    "sha=cd101e1da7277b6ddd7aa79fe6b06676db6aa93a | commit.committer.date=2026-12-30T19:16:34Z | commit.message=Merge pull request #1594 from arXiv/katboboris-patch-2",
+    "sha=8d99be210aacede03806e2f66c3a3c889b12deea | commit.committer.date=2026-12-30T18:56:36Z | commit.message=Update staff.md"
+   ],
+   "removed": [
+    "sha=5f8fa026a7d9819a65c85e0d6dde6616f321bc55 | commit.committer.date=2026-10-20T16:11:06Z | commit.message=Merge pull request #1568 from arXiv/ARXIVCE-4501-brand-templates",
+    "sha=1eba75b915317c7048fef07239c170e321e4d2f6 | commit.committer.date=2026-10-20T01:09:32Z | commit.message=Header, footer and banner from the design system",
+    "sha=b71da3df2c0565907a34c691e389f24380e51b4f | commit.committer.date=2026-10-19T22:22:14Z | commit.message=Merge pull request #1567 from arXiv/develop",
+    "sha=f07d7ecd3eefa814ca2d80b144f030836a8ec1ec | commit.committer.date=2026-10-19T20:55:14Z | commit.message=Merge pull request #1566 from arXiv/staff_update20261019"
+   ],
+   "ratio": 0.13333333333333333,
+   "date_candidates": []
   }
  ]
 }
